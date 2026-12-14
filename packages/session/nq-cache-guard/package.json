@@ -1,7 +1,7 @@
 {
   "name": "@deepseek-ai/dsh-nq-cache-guard",
   "description": "NQ prompt-prefix cache guard: per-session cache-hit accounting and prefix-break attribution",
-  "version": "2.3.6",
+  "version": "2.3.7",
   "publishConfig": {
     "access": "public"
   },

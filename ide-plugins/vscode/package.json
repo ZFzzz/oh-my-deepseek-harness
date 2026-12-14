@@ -2,7 +2,7 @@
   "name": "nousquest-vscode",
   "displayName": "Nous·Quest 念起",
   "description": "独立运行的 Nous·Quest（念起）VS Code 编程助手：像 Claude Code 一样常驻右侧分屏窗口，无需安装桌面端即可对话、读写代码、排查报错与评审变更。",
-  "version": "2.3.6",
+  "version": "2.3.7",
   "publisher": "nousquest",
   "icon": "media/nousquest-logo.png",
   "engines": {

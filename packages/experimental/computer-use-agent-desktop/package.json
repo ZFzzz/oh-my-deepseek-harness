@@ -1,7 +1,7 @@
 {
   "name": "@deepseek-ai/dsh-experimental-computer-use-agent-desktop",
   "description": "Computer-use provider backed by the pinned agent-desktop MCP CLI",
-  "version": "2.3.6",
+  "version": "2.3.7",
   "type": "module",
   "main": "lib/index.js",
   "types": "lib/types/index.d.ts",

@@ -1,7 +1,7 @@
 {
   "name": "@deepseek-ai/dsh-nq-startup",
   "description": "NQ unified startup-animation bundle: brand splash plus the intro clip library, with custom clips",
-  "version": "2.3.6",
+  "version": "2.3.7",
   "publishConfig": {
     "access": "public"
   },

@@ -1,7 +1,7 @@
 {
   "name": "@deepseek-ai/dsh-nq-startup-screen",
   "description": "NQ managed bundle for the vendored dsh-startup-screen boot sequence (off by default)",
-  "version": "2.3.6",
+  "version": "2.3.7",
   "publishConfig": {
     "access": "public"
   },

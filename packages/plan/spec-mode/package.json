@@ -1,7 +1,7 @@
 {
   "name": "@deepseek-ai/dsh-spec-mode",
   "description": "Logged per-Session Spec mode that admits the project's Spec Kit /speckit-* skills and reports the official initialization steps",
-  "version": "2.3.6",
+  "version": "2.3.7",
   "publishConfig": {
     "access": "public"
   },

@@ -18,12 +18,12 @@
 
 | 平台 / 形态 | 推荐下载文件 | 安装与首次启动说明 |
 | :--- | :--- | :--- |
-| **macOS (Apple Silicon M1/M2/M3/M4)** | [`nousquest-2.3.6-mac-arm64-unsigned.dmg`](https://github.com/ZFzzz/oh-my-deepseek-harness/releases/latest/download/nousquest-2.3.6-mac-arm64-unsigned.dmg) | 双击挂载后拖入 `Applications`。若首次打开提示未签名/已损坏，终端执行一次 `xattr -cr /Applications/Nous·Quest.app` 即可正常打开 |
-| **macOS (Intel x64)** | [`nousquest-2.3.6-mac-x64-unsigned.dmg`](https://github.com/ZFzzz/oh-my-deepseek-harness/releases/latest/download/nousquest-2.3.6-mac-x64-unsigned.dmg) | 同上，适用于 Intel 芯片 Mac |
-| **Windows (x64)** | [`nousquest-2.3.6-win-x64-unsigned.exe`](https://github.com/ZFzzz/oh-my-deepseek-harness/releases/latest/download/nousquest-2.3.6-win-x64-unsigned.exe) | 双击运行安装器；若弹出 Windows SmartScreen 拦截，点击「更多信息 → 仍要运行」即可 |
-| **VS Code 独立插件** | [`nousquest-vscode-2.3.6.vsix`](https://github.com/ZFzzz/oh-my-deepseek-harness/releases/latest/download/nousquest-vscode-2.3.6.vsix) | **完全独立运行，无需安装桌面端**！在 VS Code 扩展栏右上角 `... → 从 VSIX 安装`，安装后点击编辑器右上角念起图标即可在右侧分屏对话写代码 |
-| **JetBrains / Android Studio 插件** | [`nousquest-jetbrains-2.3.6.zip`](https://github.com/ZFzzz/oh-my-deepseek-harness/releases/latest/download/nousquest-jetbrains-2.3.6.zip) | `Settings → Plugins → ⚙️ → Install Plugin from Disk` 选择该 zip 安装 |
-| **Chrome 浏览器伴侣扩展** | [macOS](https://github.com/ZFzzz/oh-my-deepseek-harness/releases/latest/download/nousquest-chrome-2.3.6-mac-universal.zip) / [Windows](https://github.com/ZFzzz/oh-my-deepseek-harness/releases/latest/download/nousquest-chrome-2.3.6-win-x64.zip) | 解压后在 Chrome 扩展页开启开发者模式加载，用于桌面端浏览器联动 |
+| **macOS (Apple Silicon M1/M2/M3/M4)** | [`nousquest-2.3.7-mac-arm64-unsigned.dmg`](https://github.com/ZFzzz/oh-my-deepseek-harness/releases/latest/download/nousquest-2.3.7-mac-arm64-unsigned.dmg) | 双击挂载后拖入 `Applications`。若首次打开提示未签名/已损坏，终端执行一次 `xattr -cr /Applications/Nous·Quest.app` 即可正常打开 |
+| **macOS (Intel x64)** | [`nousquest-2.3.7-mac-x64-unsigned.dmg`](https://github.com/ZFzzz/oh-my-deepseek-harness/releases/latest/download/nousquest-2.3.7-mac-x64-unsigned.dmg) | 同上，适用于 Intel 芯片 Mac |
+| **Windows (x64)** | [`nousquest-2.3.7-win-x64-unsigned.exe`](https://github.com/ZFzzz/oh-my-deepseek-harness/releases/latest/download/nousquest-2.3.7-win-x64-unsigned.exe) | 双击运行安装器；若弹出 Windows SmartScreen 拦截，点击「更多信息 → 仍要运行」即可 |
+| **VS Code 独立插件** | [`nousquest-vscode-2.3.7.vsix`](https://github.com/ZFzzz/oh-my-deepseek-harness/releases/latest/download/nousquest-vscode-2.3.7.vsix) | **完全独立运行，无需安装桌面端**！在 VS Code 扩展栏右上角 `... → 从 VSIX 安装`，安装后点击编辑器右上角念起图标即可在右侧分屏对话写代码 |
+| **JetBrains / Android Studio 插件** | [`nousquest-jetbrains-2.3.7.zip`](https://github.com/ZFzzz/oh-my-deepseek-harness/releases/latest/download/nousquest-jetbrains-2.3.7.zip) | `Settings → Plugins → ⚙️ → Install Plugin from Disk` 选择该 zip 安装 |
+| **Chrome 浏览器伴侣扩展** | [macOS](https://github.com/ZFzzz/oh-my-deepseek-harness/releases/latest/download/nousquest-chrome-2.3.7-mac-universal.zip) / [Windows](https://github.com/ZFzzz/oh-my-deepseek-harness/releases/latest/download/nousquest-chrome-2.3.7-win-x64.zip) | 解压后在 Chrome 扩展页开启开发者模式加载，用于桌面端浏览器联动 |
 | **完整性校验** | [`SHA256SUMS`](https://github.com/ZFzzz/oh-my-deepseek-harness/releases/latest/download/SHA256SUMS) | 校验下载包哈希值 |
 
 > **与原版 DeepSeek Harness 无缝共存**：念起所有数据、配置、记忆库与知识库均独立存放在 **`~/.nqh`**（可通过 `NQH_HOME` 自定义），**绝不读写或迁移 `~/.dsh`**，两款产品可以在同一台电脑上放心同时安装。

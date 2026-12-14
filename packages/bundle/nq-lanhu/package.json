@@ -1,7 +1,7 @@
 {
   "name": "@deepseek-ai/dsh-nq-lanhu",
   "description": "NQ built-in Lanhu design-to-code context: registers the vendored lanhu-context-mcp server over the MCP manager",
-  "version": "2.3.6",
+  "version": "2.3.7",
   "publishConfig": {
     "access": "public"
   },

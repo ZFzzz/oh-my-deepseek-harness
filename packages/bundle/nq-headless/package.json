@@ -1,7 +1,7 @@
 {
   "name": "@deepseek-ai/dsh-nq-headless",
   "description": "NQ headless customization layer over dsh-base and dsh-headless: layered durable memory, prompt-cache diagnostics, global session search, conversation-following titles, and the session-stats host projection",
-  "version": "2.3.6",
+  "version": "2.3.7",
   "publishConfig": {
     "access": "public"
   },

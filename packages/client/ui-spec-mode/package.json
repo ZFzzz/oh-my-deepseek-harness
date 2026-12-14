@@ -1,7 +1,7 @@
 {
   "name": "@deepseek-ai/dsh-client-ui-spec-mode",
   "description": "Composer Spec mode switch over the session spec projection and the /spec command",
-  "version": "2.3.6",
+  "version": "2.3.7",
   "publishConfig": {
     "access": "public"
   },

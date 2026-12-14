@@ -1,7 +1,7 @@
 {
   "name": "@deepseek-ai/dsh-nq-kb",
   "description": "Nous·Quest local document directory knowledge base with SQLite FTS5, auto-watch, and optional Embedding hybrid search",
-  "version": "2.3.6",
+  "version": "2.3.7",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",

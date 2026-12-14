@@ -1,7 +1,7 @@
 {
   "name": "@deepseek-ai/dsh-nq-docs",
   "description": "NQ built-in document processing: read, create, edit, and convert Excel, Word, PowerPoint, and PDF files without external runtimes",
-  "version": "2.3.6",
+  "version": "2.3.7",
   "publishConfig": {
     "access": "public"
   },

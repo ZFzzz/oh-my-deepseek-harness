@@ -1,7 +1,7 @@
 {
   "name": "@deepseek-ai/dsh-client-ui-memory-center",
   "description": "Memory center main panel: review, search, create, correct, and forget durable layered memory",
-  "version": "2.3.6",
+  "version": "2.3.7",
   "type": "module",
   "main": "lib/index.js",
   "types": "lib/types/index.d.ts",

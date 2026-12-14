@@ -1,7 +1,7 @@
 {
   "name": "@deepseek-ai/dsh-nq-pic-rope",
   "description": "NQ picture rope: an image-only screenshot clipboard with durable storage, hashed dedupe, and a Typert Remote for the browser page",
-  "version": "2.3.6",
+  "version": "2.3.7",
   "publishConfig": {
     "access": "public"
   },

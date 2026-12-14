@@ -1,7 +1,7 @@
 {
   "name": "@deepseek-ai/dsh-client-ui-code-review",
   "description": "Code review main panel: run open-code-review over a workspace change set, browse findings by file, severity, and category",
-  "version": "2.3.6",
+  "version": "2.3.7",
   "publishConfig": {
     "access": "public"
   },

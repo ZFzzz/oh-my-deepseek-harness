@@ -1,7 +1,7 @@
 {
   "name": "@deepseek-ai/dsh-nq-code-review",
   "description": "NQ code review: freeze a local change set, validate reviewer findings against source, run configured checks, and publish durable evidence-checked reports",
-  "version": "2.3.6",
+  "version": "2.3.7",
   "publishConfig": {
     "access": "public"
   },

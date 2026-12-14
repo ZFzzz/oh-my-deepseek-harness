@@ -1,7 +1,7 @@
 {
   "name": "@deepseek-ai/dsh-nq-rea",
   "description": "NQ REA integration: opt-in registration of the rea-agents MCP server plus the bundled reverse-engineer-anything skill",
-  "version": "2.3.6",
+  "version": "2.3.7",
   "publishConfig": {
     "access": "public"
   },

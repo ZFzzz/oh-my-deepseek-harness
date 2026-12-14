@@ -1,7 +1,7 @@
 {
   "name": "@deepseek-ai/dsh-nq-context",
   "description": "NQ managed bundle for the vendored dsh-context insight panel",
-  "version": "2.3.6",
+  "version": "2.3.7",
   "publishConfig": {
     "access": "public"
   },

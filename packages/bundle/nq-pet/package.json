@@ -1,7 +1,7 @@
 {
   "name": "@deepseek-ai/dsh-nq-pet",
   "description": "NQ managed bundle for the vendored dsh-pet desktop pet: corner overlay, settings page, sounds and wallet companion",
-  "version": "2.3.6",
+  "version": "2.3.7",
   "publishConfig": {
     "access": "public"
   },

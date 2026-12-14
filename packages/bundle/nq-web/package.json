@@ -1,7 +1,7 @@
 {
   "name": "@deepseek-ai/dsh-nq-web",
   "description": "NQ Web composition layer over dsh-base and dsh-web-app: NQ standard preset, layered memory, permission display text, daily heartbeat with schedule failure alerts, prompt-cache diagnostics, global session search, conversation-following titles, and the usage statistics view",
-  "version": "2.3.6",
+  "version": "2.3.7",
   "publishConfig": {
     "access": "public"
   },

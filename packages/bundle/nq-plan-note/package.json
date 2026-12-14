@@ -1,7 +1,7 @@
 {
   "name": "@deepseek-ai/dsh-nq-plan-note",
   "description": "NQ managed bundle for the vendored dsh-plan-note plan review annotations",
-  "version": "2.3.6",
+  "version": "2.3.7",
   "publishConfig": {
     "access": "public"
   },

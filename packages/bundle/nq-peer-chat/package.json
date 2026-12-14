@@ -1,7 +1,7 @@
 {
   "name": "@deepseek-ai/dsh-nq-peer-chat",
   "description": "Optional Nous Quest peer chat and self-hosted signaling",
-  "version": "2.3.6",
+  "version": "2.3.7",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",

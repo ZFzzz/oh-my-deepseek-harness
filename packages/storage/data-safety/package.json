@@ -1,7 +1,7 @@
 {
   "name": "@deepseek-ai/dsh-data-safety",
   "description": "Host data-safety capability: layered ~/.dsh backup/restore, layered clear, privacy mode, and credential-storage reporting",
-  "version": "2.3.6",
+  "version": "2.3.7",
   "publishConfig": {
     "access": "public"
   },

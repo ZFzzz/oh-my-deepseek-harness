@@ -1,7 +1,7 @@
 {
   "name": "@deepseek-ai/dsh-tool-executor-native",
   "description": "Native tool execution plugin",
-  "version": "2.3.6",
+  "version": "2.3.7",
   "publishConfig": {
     "access": "public"
   },

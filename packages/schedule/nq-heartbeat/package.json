@@ -1,7 +1,7 @@
 {
   "name": "@deepseek-ai/dsh-nq-heartbeat",
   "description": "NQ daily heartbeat: seeds one bounded daily inspection reminder and alerts on overdue schedule deliveries over the Host Schedule service",
-  "version": "2.3.6",
+  "version": "2.3.7",
   "publishConfig": {
     "access": "public"
   },
