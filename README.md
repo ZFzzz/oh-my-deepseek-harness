@@ -2,39 +2,96 @@
 
 English | [中文](README.zh.md)
 
-**Nous·Quest (念起)** is a batteries-included, local-first AI Agent desktop & IDE workbench **built on [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)** (`dsh`) and its **everything-is-a-plugin** [Cordis](https://github.com/cordiverse/cordis) architecture.
+> **Nous·Quest (念起)** is a batteries-included, local-first AI Agent desktop & IDE workbench **built on [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)** (`dsh`) and its **everything-is-a-plugin** [Cordis](https://github.com/cordiverse/cordis) architecture.
+> It keeps DeepSeek Harness's composable plugin kernel and agent loop, removes vendor lock-in and built-in promos, and ships a full engineering productivity suite out of the box: **open multi-protocol model hub, local hybrid-retrieval knowledge base, persistent memory center, offline code review workbench, composable work modes, standalone automation, P2P peer chat, LKG self-recovery, and standalone VS Code / JetBrains IDE extensions**.
 
-While preserving DeepSeek Harness's composable plugin kernel and agent loop, **Oh My DeepSeek Harness (Nous·Quest)** removes vendor lock-in and adds a complete suite of out-of-the-box engineering productivity capabilities: local hybrid-retrieval knowledge bases, persistent cross-session memory, an offline code review workbench, composable engineering work modes, standalone scheduled automation, encrypted P2P peer chat, and standalone IDE extensions.
-
-> **Upstream attribution**: This project is based on [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) by DeepSeek AI (MIT License). All upstream architecture, plugin runtime, and credits belong to DeepSeek AI; Nous·Quest builds on top of it as an enhanced distribution and runs in its own isolated `~/.nqh` home directory so it can coexist side-by-side with DeepSeek Harness (`~/.dsh`) with zero conflicts.
-
----
-
-## Why Oh My DeepSeek Harness (Nous·Quest)?
-
-| Capability | Highlights |
-| :--- | :--- |
-| **Open Multi-Protocol Model Hub** | Powered by `llm-pi-ai` with zero hardcoded vendor lock-in: connect any OpenAI Completions, OpenAI Responses, or Anthropic Messages endpoint (Ollama, vLLM, SiliconFlow, Zhipu, DeepSeek, Claude, OpenAI, etc.). Supports **live model list discovery**, **automatic multi-API-key failover**, per-role vision/subagent model routing, and **context-window overflow binary-shrink self-rescue** during compaction. |
-| **Local Directory Knowledge Base (`nq-kb`)** | Mount any local documentation folder or code repository with **SQLite WAL + FTS5** full-text search, optional **Embedding + Rerank** hybrid retrieval (local Ollama or remote OpenAI-compatible APIs), real-time directory auto-watch, non-blocking transactional indexing, **AI Q&A with clickable citations**, **Wiki auto-organization**, and non-destructive index cleanup (never touches source files). |
-| **Persistent Memory Center (`nq-memory`)** | Cross-session layered memory (`short` / `long`) integrated with message thumbs-up/thumbs-down feedback, trash-can retention lifecycle (manual cleanup or auto-purge toggle), and select-all bulk management. |
-| **Offline Code Review Workbench** | Dedicated side-rail workbench with `Review Branch → Base Branch` diff comparison, expandable file-level diffs, a full-screen split **Diff Preview Workspace**, a dedicated **Review List** page tracking running and completed audits, **Ponytail lean-code auditing**, and Python/Node dual-runtime scripts for restricted corporate environments. |
-| **Composable Work Modes** | Switch between `Standard`, `Grill-me` (relentless requirements & design interview), `Spec` (`specify → plan → tasks → implement`), and `REA` (Reverse-Engineer-Anything) — plus composable **`Ponytail`** (minimal-diff, anti-over-engineering discipline) that stacks cleanly with any mode. |
-| **Standalone Automation & Schedules** | Independent scheduled tasks (not tied to a chat window), one-click manual trigger, structured run-history list with a full detail modal (API/tool call cards + Markdown result view), non-intrusive live run toast notifications, and bulk management. |
-| **Peer Chat & Cross-Network P2P** | Built-in LAN discovery and simplified pairing-code cross-network encrypted P2P direct chat for multi-agent / teammate collaboration. |
-| **Self-Configuration & LKG Recovery** | Ask Nous·Quest in plain language to inspect or toggle its own features/settings, backed by automatic **Last-Known-Good (LKG)** config snapshots and one-click rollback if a config breaks startup. |
-| **Standalone IDE Extensions** | Ships a completely standalone **VS Code extension** (`ide-plugins/vscode`, Claude-Code-style right-side split coding panel with multi-protocol streaming, multi-key failover, and 8 workspace tools) plus a **JetBrains / Android Studio plugin** (`ide-plugins/jetbrains`). |
-| **Enterprise & Side-by-Side Ready** | Clean `~/.nqh` isolation (never touches or migrates `~/.dsh`), Git Bash / CMD / Node fallbacks for restricted Windows cloud desktops without PowerShell/Python, full light & dark theme parity, and ad-free workspace UI. |
+[![GitHub Release](https://img.shields.io/github/v/release/ZFzzz/oh-my-deepseek-harness?label=Download%20Latest&color=2563eb)](https://github.com/ZFzzz/oh-my-deepseek-harness/releases/latest)
+[![Based on DeepSeek Harness](https://img.shields.io/badge/Based%20on-DeepSeek%20Harness-0f172a)](https://github.com/deepseek-ai/deepseek-harness)
+[![License: MIT](https://img.shields.io/badge/License-MIT-16a34a.svg)](LICENSE)
 
 ---
 
-## Quick Start
+## 📦 Download Prebuilt Installers (Recommended)
+
+No Node.js setup or source build required — grab the ready-to-run installer from **[GitHub Releases](https://github.com/ZFzzz/oh-my-deepseek-harness/releases/latest)**:
+
+| Platform / Integration | Download | Install Notes |
+| :--- | :--- | :--- |
+| **macOS (Apple Silicon M1–M4)** | [`nousquest-2.3.6-mac-arm64-unsigned.dmg`](https://github.com/ZFzzz/oh-my-deepseek-harness/releases/latest/download/nousquest-2.3.6-mac-arm64-unsigned.dmg) | Drag into `Applications`. Since builds are unsigned, run `xattr -cr /Applications/Nous·Quest.app` once if Gatekeeper blocks first launch |
+| **macOS (Intel x64)** | [`nousquest-2.3.6-mac-x64-unsigned.dmg`](https://github.com/ZFzzz/oh-my-deepseek-harness/releases/latest/download/nousquest-2.3.6-mac-x64-unsigned.dmg) | Same as above for Intel Macs |
+| **Windows (x64)** | [`nousquest-2.3.6-win-x64-unsigned.exe`](https://github.com/ZFzzz/oh-my-deepseek-harness/releases/latest/download/nousquest-2.3.6-win-x64-unsigned.exe) | Run installer; click **More info → Run anyway** if SmartScreen prompts |
+| **Standalone VS Code Extension** | [`nousquest-vscode-2.3.6.vsix`](https://github.com/ZFzzz/oh-my-deepseek-harness/releases/latest/download/nousquest-vscode-2.3.6.vsix) | **Works 100% standalone without Desktop!** In VS Code Extensions view, choose `... → Install from VSIX...`, then click the top-right Nous·Quest icon to open the right-side split coding panel |
+| **JetBrains / Android Studio Plugin** | [`nousquest-jetbrains-2.3.6.zip`](https://github.com/ZFzzz/oh-my-deepseek-harness/releases/latest/download/nousquest-jetbrains-2.3.6.zip) | `Settings → Plugins → ⚙️ → Install Plugin from Disk` |
+| **Chrome Companion Extension** | [macOS](https://github.com/ZFzzz/oh-my-deepseek-harness/releases/latest/download/nousquest-chrome-2.3.6-mac-universal.zip) / [Windows](https://github.com/ZFzzz/oh-my-deepseek-harness/releases/latest/download/nousquest-chrome-2.3.6-win-x64.zip) | Load unpacked in Chrome Developer Mode for browser-bridge workflows |
+| **Checksums** | [`SHA256SUMS`](https://github.com/ZFzzz/oh-my-deepseek-harness/releases/latest/download/SHA256SUMS) | Verify SHA-256 hashes of all artifacts |
+
+> **Zero-Conflict Coexistence with DeepSeek Harness**: Nous·Quest keeps all data, profiles, sessions, memories, and knowledge bases in **`~/.nqh`** (overridable via `NQH_HOME`) and **never reads, modifies, or migrates `~/.dsh`**. Both apps can be installed side-by-side on the same machine with zero conflict.
+
+---
+
+## ✨ Product & UI Walkthrough
+
+Nous·Quest uses a clean **Left Primary Rail + Focused Main Workbench + Right Context / Preview Sidebar** layout with full native **Light & Dark Theme** support:
+
+### 1. 💬 Conversation Workbench & Composable Work Modes
+- **Multi-Workspace Session Tree**: Organize sessions by project directory with search, pin, archive, quick switch, and one-click **rewind to any historical turn**.
+- **4+1 Composable Engineering Work Modes** (right above the composer):
+  - **Standard**: everyday coding, debugging, and terminal execution.
+  - **Grill-me**: relentless requirements & design interview before writing code.
+  - **Spec**: structured specification-driven workflow (`specify → plan → tasks → implement`).
+  - **REA (Reverse-Engineer-Anything)**: structured reverse-engineering & architecture recovery for unfamiliar codebases.
+  - **Ponytail (Composable / Stackable)**: can be toggled **alongside any mode above** to enforce minimal-diff, anti-over-engineering discipline.
+- **Context Inspector & Overflow Self-Rescue**: Full-width context usage breakdown with zero promotional banners. If a configured context window exceeds the model's real limit (`CONTEXT_WINDOW_EXCEEDED`), compaction automatically **binary-shrinks the compaction span** and prunes oversized tool results to recover deadlocked conversations.
+- **Agent Team Routing & Instant Stop**: Route vision/subagent roles to dedicated models; stopping a conversation immediately aborts running subagents too.
+
+### 2. 📚 Local Directory Knowledge Base (Left Rail → Knowledge Base)
+- **Mount Any Local Docs or Code Repo**: Built on **SQLite WAL + FTS5** offline full-text indexing (no 5,000-file cap) with optional **Embedding + Rerank** hybrid retrieval (local Ollama like `bge-m3` or any OpenAI / SiliconFlow-compatible endpoint) and one-click connection tests.
+- **Auto-Watch & Non-Blocking Indexing**: Live filesystem watchers incrementally sync changes using batched SQLite transactions and event-loop yielding so indexing huge repos never stalls chat.
+- **AI Q&A, Citations & Wiki Organization**:
+  - Switch between pure search and **AI Q&A** with clickable source citation chips;
+  - One-click **Wiki auto-organization** and per-document summary cards with extracted key points & tags;
+  - Remove a collection or document at any time — **only internal SQLite index tables are deleted; source files are never modified**.
+
+### 3. 🛡️ Offline Code Review Workbench (Left Rail → Code Review)
+- **Intuitive Branch Comparison**: Automatic current-branch diff or manual **`Review Branch → Base Branch`** comparison with branch search and one-click swap.
+- **Expandable & Full-Screen Diff Workspace**: Click any changed file to inspect inline unified diffs, or click **Expand Workspace** for a full-screen split diff viewer (full-path file tree + full-height syntax diff).
+- **Dedicated Review List Page**: Starting a review keeps you in the workbench — track **active** and **completed** reviews, progress bars, stop running reviews, open HTML audit reports, or jump to the backing session.
+- **Ponytail Lean Audit & Restricted-Env Support**: Bundled `private-code-review` skill includes Ponytail simplicity auditing and ships dual **Python + Node.js** offline scripts for corporate environments without Python.
+
+### 4. 🧠 Persistent Memory Center (Left Rail → Memory)
+- **Feedback-Driven Learning**: Thumbs-up / thumbs-down on assistant responses feeds directly into cross-session `short` / `long` memories.
+- **Trash-Can Lifecycle & Bulk Management**: Forgotten memories move to a reversible **Trash** bin (with manual cleanup or optional auto-delete toggle) plus select-all bulk delete & restore.
+
+### 5. ⏰ Standalone Automation & Schedules (Left Rail → Automation)
+- **Truly Independent Execution**: Create standalone scheduled tasks (no chat window required) or project-bound tasks, with Cron/interval schedules and **one-click Run Now**.
+- **Structured Run History & Detail Modal**: Browse runs in a clean list and open a large detail modal with structured API/tool-call cards and Markdown-rendered results.
+- **Non-Intrusive Live Notifications**: Subtle toast notifications when background tasks start or finish, clicking straight into the task detail; full select-all bulk delete on tasks and run history.
+
+### 6. 🔗 Peer Chat & Cross-Network P2P (Left Rail → Peer Chat)
+- LAN auto-discovery plus simplified pairing-code encrypted cross-network P2P direct chat for teammate and multi-agent collaboration without a relay server.
+
+### 7. ⚙️ Open Model Hub, Self-Configuration & LKG Recovery
+- **Zero Lock-In (`llm-pi-ai`)**: Fresh installs start clean with no hardcoded commercial default — add any OpenAI Completions, OpenAI Responses, or Anthropic Messages provider.
+- **Live Model Discovery & Multi-Key Failover**: Pull live model catalogs directly from your configured base URL; add multiple backup API keys per provider for automatic failover on rate-limit or auth errors.
+- **Self-Configuration + Last-Known-Good (LKG) Rollback**: Ask Nous·Quest in plain language to inspect or toggle its own features; every healthy boot saves an LKG config snapshot for one-click startup recovery without losing sessions, memories, or knowledge bases.
+
+### 8. 🧩 Standalone IDE Extensions (VS Code & JetBrains / Android Studio)
+- **VS Code Extension (100% Standalone)**: Claude-Code-style right-side split coding panel that runs independently of Desktop, auto-imports `~/.nqh` providers/keys, supports multi-protocol streaming + multi-key failover, Grill-me / Ponytail modes, live editor selection chips, and 8 workspace coding tools.
+- **JetBrains / Android Studio Plugin**: Connect IntelliJ IDEA / WebStorm / Android Studio directly to Nous·Quest.
+
+### 9. 🏢 Enterprise Cloud Desktop Ready
+- Automatic Windows shell fallback (**Git Bash / CMD** when PowerShell is restricted) and **Python → Node.js** fallback for scripts & code review.
+- Accelerated cold session loading with directory hint caching, parallel project lookup, and larger prepared-session caches.
+
+---
+
+## 🛠️ Run from Source & Development
 
 ### Prerequisites
-
 - **Node.js** `>= 22`
 - **pnpm** `>= 10`
 
-### Run from Source (Web UI)
+### Start Web Workbench
 
 ```sh
 git clone https://github.com/ZFzzz/oh-my-deepseek-harness.git
@@ -44,9 +101,9 @@ pnpm run build
 pnpm dsh web
 ```
 
-The Web UI starts at `http://127.0.0.1:3080` by default.
+Opens at `http://127.0.0.1:3080` by default.
 
-### Run Desktop App (Electron)
+### Start Electron Desktop Dev Preview
 
 ```sh
 pnpm --filter @deepseek-ai/dsh-desktop dev
@@ -62,16 +119,9 @@ node scripts/package-vsix.mjs
 
 ---
 
-## Coexistence with DeepSeek Harness
+## 🙏 Upstream Attribution & Citation
 
-- Nous·Quest stores all user data, profiles, sessions, memories, and knowledge bases in **`~/.nqh`** (overridable via `NQH_HOME`).
-- It **never reads, modifies, or renames** DeepSeek Harness's `~/.dsh` directory, allowing both applications to be installed and used on the same machine without conflict.
-
----
-
-## Upstream Attribution & Citation
-
-Nous·Quest is built on top of **[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)** by DeepSeek AI:
+Nous·Quest is built on top of **[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)** by DeepSeek AI ([paper](https://arxiv.org/abs/2608.25512)):
 
 ```bibtex
 @misc{deepseek-harness2026,
