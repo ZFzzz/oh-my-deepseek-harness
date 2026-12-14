@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>桌宠设计器</title><link rel="stylesheet" href="studio.css"><script src="studio.js" defer></script>
+</head>
+<body><main>
+<header><h1 data-t="title"></h1><output id="status" role="status" aria-live="polite"></output></header>
+<fieldset id="editor" disabled>
+<section class="library">
+<label><span data-t="library"></span><select id="library"></select></label>
+<div class="buttons"><button id="lulu" data-t="newLulu"></button><button id="lumei" data-t="newLumei"></button><button id="import" data-t="importWork"></button></div>
+<input type="file" id="workFile" accept=".json,application/json" hidden>
+</section>
+<section class="workspace">
+<div class="preview"><video id="video" autoplay muted loop playsinline controls></video><label><span data-t="tempo"></span><select id="rate"></select></label></div>
+<div class="fields">
+<label><span data-t="name"></span><input id="name" maxlength="80"></label>
+<label><span data-t="slot"></span><select id="slot"></select></label>
+<label><span data-t="source"></span><select id="source"></select></label>
+<button id="upload" data-t="upload"></button><input type="file" id="clipFile" accept=".webm,video/webm" hidden>
+<div id="companion" hidden><div class="buttons"><button id="uploadMov" data-t="uploadMov"></button><button id="removeMov" data-t="removeMov" hidden></button></div><p id="movHint"></p></div>
+<input type="file" id="movFile" accept=".mov,video/quicktime" hidden>
+</div></section>
+<section><h2 data-t="rules"></h2><p data-t="ruleHint"></p>
+<div class="rule"><label><span data-t="solo"></span><select id="solo"></select></label><label><span data-t="interval"></span><input id="soloSeconds" type="number" min="1" max="3600" step="1"></label></div>
+<div class="rule"><label><span data-t="pair"></span><select id="pair"></select></label><label><span data-t="interval"></span><input id="pairSeconds" type="number" min="1" max="3600" step="1"></label></div>
+</section>
+<section class="publish"><div class="buttons"><button id="save" data-t="save"></button><button id="export" data-t="exportWork"></button></div>
+<label><span data-t="surface"></span><select id="display"><option value="web" data-t="web"></option><option value="desktop" data-t="desktop"></option><option value="both" data-t="both"></option></select></label>
+<button id="apply" class="primary" data-t="apply"></button></section>
+</fieldset><button id="retry" hidden data-t="retry"></button>
+</main></body></html>
