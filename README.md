@@ -34,6 +34,9 @@ No Node.js setup or source build required — grab the ready-to-run installer fr
 Nous·Quest uses a clean **Left Primary Rail + Focused Main Workbench + Right Context / Preview Sidebar** layout with full native **Light & Dark Theme** support:
 
 ### 1. 💬 Conversation Workbench & Composable Work Modes
+
+![Conversation Workbench](docs/assets/screenshots/chat-workbench.png)
+
 - **Multi-Workspace Session Tree**: Organize sessions by project directory with search, pin, archive, quick switch, and one-click **rewind to any historical turn**.
 - **4+1 Composable Engineering Work Modes** (right above the composer):
   - **Standard**: everyday coding, debugging, and terminal execution.
@@ -45,6 +48,9 @@ Nous·Quest uses a clean **Left Primary Rail + Focused Main Workbench + Right Co
 - **Agent Team Routing & Instant Stop**: Route vision/subagent roles to dedicated models; stopping a conversation immediately aborts running subagents too.
 
 ### 2. 📚 Local Directory Knowledge Base (Left Rail → Knowledge Base)
+
+![Local Directory Knowledge Base](docs/assets/screenshots/knowledge-base.png)
+
 - **Mount Any Local Docs or Code Repo**: Built on **SQLite WAL + FTS5** offline full-text indexing (no 5,000-file cap) with optional **Embedding + Rerank** hybrid retrieval (local Ollama like `bge-m3` or any OpenAI / SiliconFlow-compatible endpoint) and one-click connection tests.
 - **Auto-Watch & Non-Blocking Indexing**: Live filesystem watchers incrementally sync changes using batched SQLite transactions and event-loop yielding so indexing huge repos never stalls chat.
 - **AI Q&A, Citations & Wiki Organization**:
@@ -53,24 +59,39 @@ Nous·Quest uses a clean **Left Primary Rail + Focused Main Workbench + Right Co
   - Remove a collection or document at any time — **only internal SQLite index tables are deleted; source files are never modified**.
 
 ### 3. 🛡️ Offline Code Review Workbench (Left Rail → Code Review)
+
+![Offline Code Review Workbench](docs/assets/screenshots/code-review.png)
+
 - **Intuitive Branch Comparison**: Automatic current-branch diff or manual **`Review Branch → Base Branch`** comparison with branch search and one-click swap.
 - **Expandable & Full-Screen Diff Workspace**: Click any changed file to inspect inline unified diffs, or click **Expand Workspace** for a full-screen split diff viewer (full-path file tree + full-height syntax diff).
 - **Dedicated Review List Page**: Starting a review keeps you in the workbench — track **active** and **completed** reviews, progress bars, stop running reviews, open HTML audit reports, or jump to the backing session.
 - **Ponytail Lean Audit & Restricted-Env Support**: Bundled `private-code-review` skill includes Ponytail simplicity auditing and ships dual **Python + Node.js** offline scripts for corporate environments without Python.
 
 ### 4. 🧠 Persistent Memory Center (Left Rail → Memory)
+
+![Persistent Memory Center](docs/assets/screenshots/memory-center.png)
+
 - **Feedback-Driven Learning**: Thumbs-up / thumbs-down on assistant responses feeds directly into cross-session `short` / `long` memories.
 - **Trash-Can Lifecycle & Bulk Management**: Forgotten memories move to a reversible **Trash** bin (with manual cleanup or optional auto-delete toggle) plus select-all bulk delete & restore.
 
 ### 5. ⏰ Standalone Automation & Schedules (Left Rail → Automation)
+
+![Standalone Automation & Schedules](docs/assets/screenshots/automation-tasks.png)
+
 - **Truly Independent Execution**: Create standalone scheduled tasks (no chat window required) or project-bound tasks, with Cron/interval schedules and **one-click Run Now**.
 - **Structured Run History & Detail Modal**: Browse runs in a clean list and open a large detail modal with structured API/tool-call cards and Markdown-rendered results.
 - **Non-Intrusive Live Notifications**: Subtle toast notifications when background tasks start or finish, clicking straight into the task detail; full select-all bulk delete on tasks and run history.
 
 ### 6. 🔗 Peer Chat & Cross-Network P2P (Left Rail → Peer Chat)
+
+![Peer Chat & Cross-Network P2P](docs/assets/screenshots/peer-chat.png)
+
 - LAN auto-discovery plus simplified pairing-code encrypted cross-network P2P direct chat for teammate and multi-agent collaboration without a relay server.
 
 ### 7. ⚙️ Open Model Hub, Self-Configuration & LKG Recovery
+
+![Open Multi-Protocol Model Hub](docs/assets/screenshots/model-settings.png)
+
 - **Zero Lock-In (`llm-pi-ai`)**: Fresh installs start clean with no hardcoded commercial default — add any OpenAI Completions, OpenAI Responses, or Anthropic Messages provider.
 - **Live Model Discovery & Multi-Key Failover**: Pull live model catalogs directly from your configured base URL; add multiple backup API keys per provider for automatic failover on rate-limit or auth errors.
 - **Self-Configuration + Last-Known-Good (LKG) Rollback**: Ask Nous·Quest in plain language to inspect or toggle its own features; every healthy boot saves an LKG config snapshot for one-click startup recovery without losing sessions, memories, or knowledge bases.
