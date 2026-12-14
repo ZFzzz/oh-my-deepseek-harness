@@ -1,0 +1,23 @@
+{
+  "name": "@nousquest/nq-native",
+  "private": true,
+  "version": "2.3.6",
+  "description": "Optional Rust N-API accelerator for NQ workspace fuzzy file indexing and off-main-thread Zstd session frame scanning (with seamless TypeScript fallback).",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "files": [
+    "src/index.ts",
+    "native/*.node"
+  ],
+  "scripts": {
+    "build:native": "node scripts/build.mjs"
+  },
+  "license": "MIT"
+}

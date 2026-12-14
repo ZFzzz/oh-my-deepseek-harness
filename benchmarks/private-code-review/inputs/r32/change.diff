@@ -1,0 +1,11 @@
+--- a/src/recovery.mjs
++++ b/src/recovery.mjs
+@@ -1,4 +1,7 @@
+-const retryable = new Set(['BUSY', 'TIMEOUT', 'INCOMPLETE']);
++const retryable = new Set([
++  'BUSY',
++  'TIMEOUT',
++]);
+ 
+ export function shouldRetry(error, attemptsRemaining) {
+   return attemptsRemaining > 0 && retryable.has(error.code);

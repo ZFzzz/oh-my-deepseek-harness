@@ -1,0 +1,11 @@
+{
+  "name": "dsh-plan-note",
+  "version": "0.1.2",
+  "source": "https://github.com/0-0-user/dsh-plan-note",
+  "license": "MIT",
+  "notes": [
+    "Runtime payload copied from the upstream repository at the pinned source.",
+    "Workspace manifest normalizes @deepseek-ai peer ranges to workspace protocol and drops upstream lifecycle scripts.",
+    "NQ build-time defaults are adjusted in the vendored copy where documented by the bundle README."
+  ]
+}

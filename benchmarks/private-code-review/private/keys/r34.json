@@ -1,0 +1,8 @@
+{
+  "id": "r34",
+  "host": "Flutter",
+  "split": "development",
+  "kind": "insufficient",
+  "rationale": "Ask whether the picker can return an empty path and what that means to the consumer. Values other than empty string retain behavior.",
+  "findings": []
+}

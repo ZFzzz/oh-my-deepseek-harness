@@ -1,0 +1,55 @@
+# Bilingual-pair consistency record for nous-quest.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/user/guide/nous-quest.md
+/nous-quest-guide:
+  en: 517d6102a558321d
+  zh: d016c29b9f3c69f2
+/nous-quest-guide/start-and-stop:
+  en: 1c4bca0fcff00ba1
+  zh: e5c84b98ba5daf0c
+/nous-quest-guide/configure-models:
+  en: e6b87c69f7394fc0
+  zh: 87b91e0743e89850
+/nous-quest-guide/permission-presets:
+  en: f8a17f02abe4812a
+  zh: 6b03dfc01a4aadaa
+/nous-quest-guide/built-in-plugins:
+  en: 89c5a4c627af4a21
+  zh: a4c932c8e13afc12
+/nous-quest-guide/three-layer-memory:
+  en: e05a8ade0cb5b79a
+  zh: 160791404228c07e
+/nous-quest-guide/daily-heartbeat:
+  en: 4233c92ca739606e
+  zh: 54d294a368b69ac6
+/nous-quest-guide/document-workbench:
+  en: 412d1b0d174b140e
+  zh: d772bae0402f6047
+/nous-quest-guide/skill-store:
+  en: 6c2dc2f7587d7e7b
+  zh: 35cb05e057574cee
+/nous-quest-guide/plugin-development:
+  en: 0d6fe5992388fbdc
+  zh: 4c3c72c037035841
+/nous-quest-guide/lanhu-design-context:
+  en: 7a7b10b308e0ff3e
+  zh: ce64d5e9ef5926a6
+/nous-quest-guide/environment-variables-and-profile-templates:
+  en: 07197c1809fb8261
+  zh: 076803f0c2ff79e4
+/nous-quest-guide/troubleshooting:
+  en: e0c65c6daa7dd70a
+  zh: ad442664910b58f0
+/nous-quest-guide/data-and-privacy:
+  en: 18600ca99b218818
+  zh: a914599b776b65a1
+/nous-quest-guide/packaging-and-upgrades:
+  en: ea15db4850e467ba
+  zh: 26062db133f45071
+/nous-quest-guide/backup-and-cleanup:
+  en: 678d312bc0a7a75a
+  zh: 9fb22dba1123718e
+/nous-quest-guide/continue:
+  en: 0309442fd6439906
+  zh: 443fea4afda7a28d

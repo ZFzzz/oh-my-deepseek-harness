@@ -1,0 +1,28 @@
+- region "Team room":
+  - heading "Team room" [level=2]
+  - paragraph: 1 members · 0 running
+  - text: Idle
+  - paragraph: "Team: Release review"
+  - button "Edit teams"
+  - text: Choose a team
+  - combobox "Choose a team":
+    - option "Select a saved team"
+    - option "Release review" [selected]
+  - button "Apply team" [disabled]
+  - region "Team members":
+    - heading "Team members" [level=3]
+    - list:
+      - listitem:
+        - button "Lead Idle Coordinates assignments and combines results Awaiting first model call"
+      - listitem: 开发 Awaiting dispatch 根据任务要求实现功能并运行相关验证。 Inherits the lead model
+      - listitem: 审查 Awaiting dispatch 审查实现，指出可复现的问题和风险。 Inherits the lead model
+  - region "Shared tasks":
+    - heading "Shared tasks 0" [level=3]
+    - paragraph: No shared tasks yet. Create them through the conversation.
+  - region "Review and dispatch":
+    - heading "Review and dispatch" [level=3]
+    - paragraph: Ask the lead to submit a plan for your approval before dispatching it to a team role.
+  - region "Exchanges and execution":
+    - heading "Exchanges and execution" [level=3]
+    - paragraph: Shows recorded messages, public replies, and tool execution. Open a member conversation for full details.
+    - paragraph: No exchanges or execution recorded yet.

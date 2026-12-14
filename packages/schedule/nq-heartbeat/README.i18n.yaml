@@ -1,0 +1,43 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/schedule/nq-heartbeat/README.md
+/:
+  en: 3d03ad9be96f1a42
+  zh: 27aa18d1993d7cb5
+/deepseek-ai-dsh-nq-heartbeat:
+  en: e0cb82ddda30ce81
+  zh: 59888d17011d6a13
+/deepseek-ai-dsh-nq-heartbeat/summary:
+  en: d19c557a8a84e210
+  zh: 4d9f3035c2f2087d
+/deepseek-ai-dsh-nq-heartbeat/table-of-contents:
+  en: 76368b6b1da79c80
+  zh: 226b1d982ff6415a
+/deepseek-ai-dsh-nq-heartbeat/use-this-package:
+  en: 0b4e4ccfdc2bc4af
+  zh: 84d633914b56441a
+/deepseek-ai-dsh-nq-heartbeat/use-this-package/minimal-configuration:
+  en: fb65d5b3561d83b7
+  zh: 80b61d3da5d54b03
+/deepseek-ai-dsh-nq-heartbeat/use-this-package/failure-alerts:
+  en: a6e21c94e9597cc9
+  zh: d9538e1cc2b21734
+/deepseek-ai-dsh-nq-heartbeat/use-this-package/lifecycle:
+  en: a8fb07a84b8ee3d7
+  zh: 85f015624199a5d4
+/deepseek-ai-dsh-nq-heartbeat/understand-the-implementation:
+  en: be8f7e008761f9b2
+  zh: 8753a78c3f1a88ba
+/deepseek-ai-dsh-nq-heartbeat/model-experience:
+  en: 831b39667994f43d
+  zh: c5681b4746bd26d4
+/deepseek-ai-dsh-nq-heartbeat/model-experience/kv-cache-effect:
+  en: 3b10c8a4da8ddaab
+  zh: b3aa01377ccd87ed
+/deepseek-ai-dsh-nq-heartbeat/known-limitations-and-deferred-work:
+  en: 8b355d8828bb9539
+  zh: d16cf2083b04592f
+/deepseek-ai-dsh-nq-heartbeat/known-limitations-and-deferred-work/dev-note:
+  en: f958b5f79807a821
+  zh: b9ddac8890e211cc

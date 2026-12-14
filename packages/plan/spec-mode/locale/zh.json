@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "规格模式",
+    "description": "会话级规格模式：开启后该项目的 GitHub Spec Kit /speckit-* 技能可用，未初始化时显示官方安装步骤。"
+  }
+}

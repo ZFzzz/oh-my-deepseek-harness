@@ -1,0 +1,9 @@
+--- a/lib/choose_receipt.dart
++++ b/lib/choose_receipt.dart
+@@ -4,5 +4,5 @@
+ 
+ Future<String?> chooseReceipt(Picker picker) async {
+   final path = await picker.pick();
+-  return path;
++  return path == '' ? null : path;
+ }

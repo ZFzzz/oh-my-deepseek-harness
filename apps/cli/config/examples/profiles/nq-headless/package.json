@@ -1,0 +1,14 @@
+{
+  "name": "nq-headless-example",
+  "private": true,
+  "dependencies": {},
+  "dsh": {
+    "profile": {
+      "bundles": [
+        "@deepseek-ai/dsh-base",
+        "@deepseek-ai/dsh-headless",
+        "@deepseek-ai/dsh-nq-headless"
+      ]
+    }
+  }
+}

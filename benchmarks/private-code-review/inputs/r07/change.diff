@@ -1,0 +1,9 @@
+--- a/lib/card_rows.dart
++++ b/lib/card_rows.dart
+@@ -2,5 +2,5 @@
+ 
+ typedef CardEntry = ({int id, String title});
+ List<Widget> rows(List<CardEntry> cards, Widget Function(Key, String) build) {
+-  return [for (final c in cards) build(ValueKey(c.id), c.title)];
++  return [for (final c in cards) build(ValueKey(c.title), c.title)];
+ }

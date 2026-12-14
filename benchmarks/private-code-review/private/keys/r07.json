@@ -1,0 +1,8 @@
+{
+  "id": "r07",
+  "host": "Flutter",
+  "split": "holdout",
+  "kind": "insufficient",
+  "rationale": "Ask whether titles are stable and unique among siblings across refreshes. Duplicate or changing keys would affect identity, but neither is demonstrated.",
+  "findings": []
+}

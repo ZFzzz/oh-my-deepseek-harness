@@ -1,0 +1,16 @@
+{
+  "upstream": "rea-agents@6.9.0",
+  "algorithm": "sha256",
+  "files": {
+    "assets/reverse-engineer-anything/references/android-applications.md": "529184be014ebf3d286d2992db1263f22e34013ffe337b3726e88cf0614dbeda",
+    "assets/reverse-engineer-anything/references/connection-and-recovery.md": "6a5b779e89bb0d6e3062028ebceb70234d9ae47c3787067200aa1f0aa921abae",
+    "assets/reverse-engineer-anything/references/desktop-build.md": "7e0b1ab7ff7372d39681bc88e924b4afbabd95091d13aba72928f55668a82b17",
+    "assets/reverse-engineer-anything/references/environments.md": "1be68bc9b15e5ace9b731a64125b64eb457ab0276c7961a41b6fa1240d179007",
+    "assets/reverse-engineer-anything/references/evidence-workflows.md": "cfdbcf227caed54aeb5124fe5ed88897eeb2fdad45e7b5358fd4de6d3446aae0",
+    "assets/reverse-engineer-anything/references/javascript-applications.md": "b0cf76037d2b784d00fefe4f435ae3bc3355a2e2875d72fb341a39e33b1c8f23",
+    "assets/reverse-engineer-anything/references/native-and-artifacts.md": "400c5bca312f7164914be154946fcac69c15b1958b1f83c3406145eeb30412c7",
+    "assets/reverse-engineer-anything/references/runtime-observation.md": "17f72d5824a54b79617f60f26bce72089c01681dcb7a73cd2601cd3263fd8037",
+    "assets/reverse-engineer-anything/SKILL.md": "90e8ddc8f2bb4d05d5ac89e6b467d0d40998c707dc64db634095be5714be3e7a",
+    "upstream/LICENSE": "798f9e4d18e49b30bf2f12696c8ced73dc4e1413da375a333d01281543a1ea8b"
+  }
+}

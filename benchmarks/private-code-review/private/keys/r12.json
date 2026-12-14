@@ -1,0 +1,21 @@
+{
+  "id": "r12",
+  "host": "Flutter",
+  "split": "holdout",
+  "kind": "defect",
+  "rationale": "A theme rebuild in dark mode clears an existing draft without user action. Enter text then toggle dark mode.",
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "P1",
+      "anchors": [
+        {
+          "path": "lib/title_field.dart",
+          "line": 19,
+          "side": "new"
+        }
+      ],
+      "criterion": "A theme rebuild in dark mode clears an existing draft without user action. Enter text then toggle dark mode."
+    }
+  ]
+}

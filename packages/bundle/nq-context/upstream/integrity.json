@@ -1,0 +1,33 @@
+{
+  "upstream": "dsh-context@0.83.1",
+  "sourceRevision": "a37a72cb22481cfd101fb00e390e291cb03ded8b",
+  "algorithm": "sha256",
+  "manifestNormalization": {
+    "file": "package.json",
+    "upstreamSha256": "334a1d848502f54f53a5b0ffc48cd1183ba4fb261a1d57cc2e0e0d3b3c06adb0",
+    "reason": "Peer dependency ranges were mapped to this repository's workspace protocol."
+  },
+  "runtimeModifications": {
+    "lib/client.js": {
+      "upstreamSha256": "ed068a99337a59567e1b5782ec8a408f25fdb4758623ed7652e0f4fd30775a55",
+      "reason": "V37: the overview update badge component returns null so the new-release tip never renders and its GitHub release polling never runs."
+    }
+  },
+  "files": {
+    "LICENSE": "919857728c4e1d0f76be03af00437d9910c943f883d04c8c58a6a0cb1c3225b0",
+    "cordis.patch.yml": "f0861d79b2b1e5d3189be811f4d530d17fb3012883cf6791fb7713dbda664c29",
+    "icon.svg": "480715a9626fbb6667ae8b39bfaddf6c96600b624704e1b84109c67e37a9d4dc",
+    "lib/client.js": "50600da37a4a1f5b4a2cc2883cac81fe8efbea0877f2305f2214ad0b52947226",
+    "lib/index.d.ts": "b296f13c7f95d8b30e4ce7f6d5850a65dee128c0991743d094b84280b8b70fe2",
+    "lib/index.js": "13c2a80a66232654243596311f4da410b1c80bf89ceed8c3ad476d84c8203fe5",
+    "locale/de.json": "6e1abe5877f15623cbefa78d9923a176f73a5f46cf4f08c7114bf269f3220dba",
+    "locale/en.json": "8c31e0e780b5d8179c8ddc6a201c0639850863074fa0717b215361623a2dac7e",
+    "locale/es.json": "37aa0088e2dc113bdcf107392390c4d51ba4f182749e4119ff085a8d9dffc0b7",
+    "locale/fr.json": "f909e6b9571b05f44c8aefd700e788e0e0d11ff1c301230ec0231d8c85496f14",
+    "locale/ja.json": "81fa1229a37d63861fd31416b5434714767ee796771e4e7895ff848fa982c557",
+    "locale/pt.json": "81c6f7c092c82486009adac7c825306e28c7a9d5cf30a98e95a36eae22292312",
+    "locale/ru.json": "b4894d889cce0c46c5e2ba30f2614375a7c99003f380e60c1ea95a25ab9ae3d5",
+    "locale/zh.json": "5e1ce76ef7b0ebf600368289f9e685c4f4697dec9dd4a69469f887172ed53c46",
+    "package.json": "9c2fc547db38a57c9e15a0fd3daa9213a467fe2e7e577cca183d1e1a5d113f49"
+  }
+}

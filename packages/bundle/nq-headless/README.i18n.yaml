@@ -1,0 +1,34 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/bundle/nq-headless/README.md
+/:
+  en: 57af502918664858
+  zh: 906ec85071b6b080
+/deepseek-ai-dsh-nq-headless:
+  en: 9c06f9c5dad9e04b
+  zh: c1465c5235f2687f
+/deepseek-ai-dsh-nq-headless/summary:
+  en: 5c14bc49b9d480ed
+  zh: 1272ead81d43ff55
+/deepseek-ai-dsh-nq-headless/table-of-contents:
+  en: 80b31a934611cb4a
+  zh: 05f3f7f9cb2fd881
+/deepseek-ai-dsh-nq-headless/use-this-package:
+  en: 6f0cc9c9bed26e24
+  zh: 4cbd37a15a89314f
+/deepseek-ai-dsh-nq-headless/understand-the-implementation:
+  en: 75ce57426715a9fc
+  zh: e009e0d0cbf4ae13
+/deepseek-ai-dsh-nq-headless/understand-the-implementation/source-map:
+  en: 6b7fdc921e41e36f
+  zh: cc161c10851ce38a
+/deepseek-ai-dsh-nq-headless/further-exploration:
+  en: 276e3cfa087eb34f
+  zh: 0de293571e2f5baa
+/deepseek-ai-dsh-nq-headless/known-limitations-and-deferred-work:
+  en: 2cef90bd1c28fe4f
+  zh: 3ca9eae48d6769ef
+/deepseek-ai-dsh-nq-headless/dev-note:
+  en: 7c4db31522ac300f
+  zh: 15f12c9cf5204d91

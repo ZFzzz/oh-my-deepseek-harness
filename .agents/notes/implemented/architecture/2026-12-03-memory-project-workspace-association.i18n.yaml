@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-12-03-memory-project-workspace-association.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-12-03-memory-project-workspace-association.md
+/agent-note-memory-project-identity-follows-workspace-association:
+  en: d7e72c72d32a19e1
+  zh: aa8ea55dac1e84ae
+/agent-note-memory-project-identity-follows-workspace-association/problem:
+  en: 431837af9d5aa6f7
+  zh: e3a51da6c506e327
+/agent-note-memory-project-identity-follows-workspace-association/decision:
+  en: fb312df404d81301
+  zh: 02752f3eae71975f
+/agent-note-memory-project-identity-follows-workspace-association/alternatives-considered:
+  en: c6dae2b3a01c6f84
+  zh: 2b416bc5e43f27d0
+/agent-note-memory-project-identity-follows-workspace-association/consequences:
+  en: 3f67eac3db747cd9
+  zh: b573022c03d6b503

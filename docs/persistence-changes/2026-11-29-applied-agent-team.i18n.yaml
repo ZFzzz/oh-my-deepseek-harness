@@ -1,0 +1,28 @@
+# Bilingual-pair consistency record for 2026-11-29-applied-agent-team.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/persistence-changes/2026-11-29-applied-agent-team.md
+/:
+  en: 3d5a424ae7d7e46b
+  zh: c22a8e4a62d8cc1a
+/2026-11-29-applied-agent-team:
+  en: c08a820958aa5755
+  zh: 825a6c794c831de7
+/2026-11-29-applied-agent-team/summary:
+  en: 7823b807c06206cf
+  zh: 5a560f62a7a05873
+/2026-11-29-applied-agent-team/table-of-contents:
+  en: 6cf314a069ceb451
+  zh: 9adff678e9ecab3b
+/2026-11-29-applied-agent-team/declaration:
+  en: 6907136f28e48c90
+  zh: 02f8298485f3d8e7
+/2026-11-29-applied-agent-team/compatibility:
+  en: a635a71e67661f87
+  zh: 7dffe5b28ac6d9fe
+/2026-11-29-applied-agent-team/verification:
+  en: a56adb1491444baf
+  zh: 5d152b65cb3f5bb8
+/2026-11-29-applied-agent-team/dev-note:
+  en: b75c8458928b72b9
+  zh: 003ba4e17b4b5269

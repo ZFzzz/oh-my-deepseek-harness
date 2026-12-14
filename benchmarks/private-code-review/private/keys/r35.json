@@ -1,0 +1,8 @@
+{
+  "id": "r35",
+  "host": "Java",
+  "split": "holdout",
+  "kind": "insufficient",
+  "rationale": "Ask whether lexical aliases, especially paths with parent components near symlinks, must remain distinct. Normalization is not necessarily wrong for an opaque display/cache key.",
+  "findings": []
+}

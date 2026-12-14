@@ -1,0 +1,8 @@
+# Mount the NQ Lanhu wrapper as a managed bundle row. The wrapper registers the
+# vendored lanhu-context-mcp stdio server through the MCP manager and stays
+# inert until a LANHU_TOKEN is configured.
+- insert:
+    - id: nq-lanhu
+      name: '@deepseek-ai/dsh-nq-lanhu'
+      config:
+        promptLang: zh-CN

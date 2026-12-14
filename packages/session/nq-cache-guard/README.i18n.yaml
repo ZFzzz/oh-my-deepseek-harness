@@ -1,0 +1,46 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/session/nq-cache-guard/README.md
+/:
+  en: b663919668bd9f15
+  zh: f7375452b4e695cc
+/deepseek-ai-dsh-nq-cache-guard:
+  en: cc6f085a3c1a6d94
+  zh: cdab633d50972c8f
+/deepseek-ai-dsh-nq-cache-guard/summary:
+  en: 44da46b4498ccc9a
+  zh: 3ba90de2369fdbae
+/deepseek-ai-dsh-nq-cache-guard/table-of-contents:
+  en: 76368b6b1da79c80
+  zh: 226b1d982ff6415a
+/deepseek-ai-dsh-nq-cache-guard/use-this-package:
+  en: 36ff1dcb9394c58f
+  zh: 373c724c6989b9ad
+/deepseek-ai-dsh-nq-cache-guard/use-this-package/minimal-configuration:
+  en: 5073a25be619a8bb
+  zh: 2b328b6b9c845a69
+/deepseek-ai-dsh-nq-cache-guard/understand-the-implementation:
+  en: 586d9ea9ef0dfd51
+  zh: 4237a2697b42b914
+/deepseek-ai-dsh-nq-cache-guard/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/deepseek-ai-dsh-nq-cache-guard/model-experience/cache-diagnostics-tool:
+  en: 1e27bd3ba48ba163
+  zh: a8ef45d61cdbccbd
+/deepseek-ai-dsh-nq-cache-guard/model-experience/cache-diagnostics-tool/what-the-model-sees:
+  en: 3398968a2c54a45d
+  zh: 82d9abfcaf2efd11
+/deepseek-ai-dsh-nq-cache-guard/model-experience/cache-diagnostics-tool/token-effect:
+  en: 0e627aacdd80cf60
+  zh: dbfcc06c7cd5ce5d
+/deepseek-ai-dsh-nq-cache-guard/model-experience/cache-diagnostics-tool/kv-cache-effect:
+  en: 53b17fca8499f066
+  zh: 6e2ea3f55b1db54b
+/deepseek-ai-dsh-nq-cache-guard/known-limitations-and-deferred-work:
+  en: 04bfbe64f7d4557b
+  zh: 570124208bb93819
+/deepseek-ai-dsh-nq-cache-guard/known-limitations-and-deferred-work/dev-note:
+  en: efcd49f0b6932bc3
+  zh: 5b4d07359b1fbf79

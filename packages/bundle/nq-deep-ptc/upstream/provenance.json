@@ -1,0 +1,10 @@
+{
+  "name": "dsh-deep-ptc-mode",
+  "version": "1.6.1",
+  "source": "https://github.com/lishize20040802-rgb/dsh-deep-ptc-mode",
+  "license": "MIT",
+  "notes": [
+    "Runtime payload and manifest copied byte-identical from the upstream repository at tag v1.6.1 (commit af2bdaf907eb57bb45d08daf21f4f3f032090ec0); the upstream package-lock.json is omitted.",
+    "The manifest keeps upstream peer ranges and lifecycle scripts; the managed bundle declares the workspace:~ dependency."
+  ]
+}

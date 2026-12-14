@@ -1,0 +1,57 @@
+<h2>“参照 ChatGPT”的范围，你想要哪一种？</h2>
+<p class="subtitle">先确定改造范围，再决定具体配色、间距和交互细节。</p>
+
+<div class="options">
+  <div class="option" data-choice="conversation-only" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>对话体验优先</h3>
+      <p>改主对话、气泡、输入框和消息操作的观感，保留 DSH 现有侧栏结构。</p>
+      <div class="mockup">
+        <div class="mockup-header">Conversation-first</div>
+        <div class="mockup-body" style="background:#202123;color:#ececf1;">
+          <div style="display:flex;gap:8px;">
+            <div style="width:28%;min-height:150px;border-radius:8px;background:#171718;padding:10px;font-size:11px;">Sessions<br><br>New chat<br>Today<br>Yesterday</div>
+            <div style="flex:1;background:#202123;padding:10px;border-radius:8px;">
+              <div style="max-width:76%;margin-left:auto;background:#2f2f2f;padding:9px;border-radius:12px;">帮我看下这个报错</div>
+              <div style="max-width:80%;margin-top:8px;padding:9px;">我先检查日志和相关调用链…</div>
+              <div style="margin-top:18px;background:#2f2f2f;border-radius:18px;padding:10px;font-size:11px;color:#9ca3af;">Message NQ Agent…</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="full-shell" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>整体界面重构</h3>
+      <p>左会话导航、中间聊天、右侧工具/上下文面板，全部按 ChatGPT 式骨架重排。</p>
+      <div class="mockup">
+        <div class="mockup-header">Three-column shell</div>
+        <div class="mockup-body" style="background:#343541;color:#ececf1;">
+          <div style="display:flex;gap:8px;">
+            <div style="width:22%;min-height:150px;background:#202123;border-radius:8px;padding:10px;font-size:11px;">Sidebar</div>
+            <div style="flex:1;background:#343541;border-radius:8px;padding:10px;font-size:11px;">Conversation</div>
+            <div style="width:22%;background:#202123;border-radius:8px;padding:10px;font-size:11px;">Tools / Context</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="theme-polish" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>只做视觉换肤</h3>
+      <p>不改布局和功能，只调整颜色、圆角、阴影、字体层级、输入框和滚动观感。</p>
+      <div class="mockup">
+        <div class="mockup-header">Theme polish</div>
+        <div class="mockup-body" style="background:#0d0d0d;color:#f5f5f5;">
+          <div style="border:1px solid #262626;border-radius:14px;padding:12px;">Current DSH layout, modern ChatGPT-like surfaces</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

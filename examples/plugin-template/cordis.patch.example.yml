@@ -1,0 +1,7 @@
+# Mount the plugin in a profile overlay (id-targeted insert).
+# Copy into your profile's cordis.patch.yml and adjust the package name.
+- insert:
+    - id: hello
+      name: '@nq-plugins/hello'
+      config:
+        greeting: '你好'

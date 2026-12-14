@@ -1,0 +1,23 @@
+- region "Team room":
+  - heading "Team room" [level=2]
+  - paragraph: 1 members · 0 running
+  - text: Idle
+  - button "Edit teams"
+  - paragraph: No saved teams yet
+  - region "Team members":
+    - heading "Team members" [level=3]
+    - list:
+      - listitem:
+        - button "Lead Idle Coordinates assignments and combines results Awaiting first model call"
+  - region "Shared tasks":
+    - heading "Shared tasks 0" [level=3]
+    - paragraph: No shared tasks yet. Create them through the conversation.
+  - region "Exchanges and execution":
+    - heading "Exchanges and execution" [level=3]
+    - paragraph: Shows recorded messages, public replies, and tool execution. Open a member conversation for full details.
+    - list:
+      - listitem:
+        - paragraph:
+          - text: Lead · Update
+          - time: {{clock}}
+        - paragraph: Team ready.

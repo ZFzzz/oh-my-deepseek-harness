@@ -1,0 +1,8 @@
+{
+  "id": "r31",
+  "host": "Java",
+  "split": "development",
+  "kind": "clean",
+  "rationale": "ArrayList collection constructor yields an independent mutable list and preserves null entries, order and duplicates.",
+  "findings": []
+}

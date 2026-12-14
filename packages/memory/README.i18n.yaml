@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/memory/README.md
+/:
+  en: d94f044ecb305a00
+  zh: 251ca3fb0e934f3d
+/memory-nq-durable-memory-plane:
+  en: c9ade06bae7084e7
+  zh: 138123d16a24cd73
+/memory-nq-durable-memory-plane/summary:
+  en: 45ff78dfad8a4a16
+  zh: abfe94ffb91bc0c6
+/memory-nq-durable-memory-plane/table-of-contents:
+  en: 1eb35b015a6c423f
+  zh: a8a3dceee2c9e943
+/memory-nq-durable-memory-plane/packages:
+  en: 08b30654cc66ca34
+  zh: 9fb039c788701357
+/memory-nq-durable-memory-plane/related-documentation:
+  en: 0ffb88839e10aa8b
+  zh: 87018df931560199
+/memory-nq-durable-memory-plane/dev-note:
+  en: b75c8458928b72b9
+  zh: 003ba4e17b4b5269

@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-11-17-desktop-python-on-demand.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-11-17-desktop-python-on-demand.md
+/agent-note-desktop-python-on-demand:
+  en: 147ca4454dbe5c88
+  zh: 162e4688130ca8e7
+/agent-note-desktop-python-on-demand/problem:
+  en: 8d6efd7ab176c16d
+  zh: 632bb985caea8502
+/agent-note-desktop-python-on-demand/decision:
+  en: 8fb705144bd3af55
+  zh: f3d452645b16889d
+/agent-note-desktop-python-on-demand/alternatives-considered:
+  en: 2a3e2f6ee1f7fac9
+  zh: 7a7f21d66adfeec2
+/agent-note-desktop-python-on-demand/consequences:
+  en: be9ff82e1bdf43ff
+  zh: 8fdeaeef3ad2ff27

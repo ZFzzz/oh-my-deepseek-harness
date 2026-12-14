@@ -1,0 +1,16 @@
+{
+  "name": "dsh-startup-screen",
+  "version": "1.3.0",
+  "source": "https://github.com/6shenhonghong9/dsh-startup-screen",
+  "license": "MIT",
+  "notes": [
+    "Runtime payload based on the upstream repository; index.js and splash.js include Nous·Quest branding.",
+    "Workspace manifest normalizes @deepseek-ai peer ranges to workspace protocol and drops upstream lifecycle scripts.",
+    "The splash runtime handles confirmation as soon as its button is shown and does not rearm a retired animation timer."
+  ],
+  "runtimeModifications": {
+    "lib/splash.js": {
+      "patchedSha256": "c4d42e156b1eeaefbbd9aa52f86c179209df5cf2d1b0a68afbb586b226979c88"
+    }
+  }
+}

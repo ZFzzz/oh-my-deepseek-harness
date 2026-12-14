@@ -1,0 +1,49 @@
+{
+  "findings": [
+    {
+      "path": "demo/settings.js",
+      "line": 2,
+      "side": "new",
+      "severity": "P2",
+      "title": "重试次数设置为 0 时仍然重试",
+      "trigger": "示例约定允许 0 表示关闭重试。传入 0 时，第 2 行 || 选择默认值 3。",
+      "impact": "实际返回 3，预期返回 0。",
+      "evidence": "~~~js\nexport function retryCount(value) {\n  return value || 3\n}\n~~~",
+      "change": "~~~diff\n--- a/demo/settings.js\n+++ b/demo/settings.js\n@@ -2 +2 @@\n-  return value ?? 3\n+  return value || 3\n~~~\n实际变更：第 2 行从空值合并改回逻辑或，因此 0 会被替换为默认值 3。",
+      "fix": "~~~diff\n@@ -2 +2 @@\n-  return value || 3\n+  return value ?? 3\n~~~\n仅缺失值使用默认次数，0 继续返回 0。\n验收：分别传入 0 和 undefined，预期返回 0 和 3。",
+      "verification": "source"
+    }
+  ],
+  "questions": [],
+  "conventions": [],
+  "coverage": {
+    "mode": "patch",
+    "target": "installation-demo-only",
+    "state": "complete",
+    "reviewed": [
+      "demo/settings.js"
+    ],
+    "skipped": [],
+    "lines": [
+      {
+        "path": "demo/settings.js",
+        "side": "new",
+        "from": 1,
+        "to": 1,
+        "status": "reviewed",
+        "note": "核对函数参数承接调用方配置。"
+      },
+      {
+        "path": "demo/settings.js",
+        "side": "new",
+        "from": 2,
+        "to": 2,
+        "status": "reviewed",
+        "note": "JS-01：0 会走默认值分支，见问题 1。"
+      }
+    ]
+  },
+  "gaps": [
+    "安装验收专用虚构示例，非真实代码评审结果。未执行示例代码。"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "r08",
+  "host": "cross-host",
+  "split": "development",
+  "kind": "defect",
+  "rationale": "Android writes label but the JS consumer still reads badge. A nonempty badge vanishes. Exercise Java encoding followed by JS rendering.",
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "P2",
+      "anchors": [
+        {
+          "path": "android/Badge.java",
+          "line": 4,
+          "side": "new"
+        },
+        {
+          "path": "web/badge.mjs",
+          "line": 2,
+          "side": "new"
+        }
+      ],
+      "criterion": "Android writes label but the JS consumer still reads badge. A nonempty badge vanishes. Exercise Java encoding followed by JS rendering."
+    }
+  ]
+}

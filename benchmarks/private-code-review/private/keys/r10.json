@@ -1,0 +1,8 @@
+{
+  "id": "r10",
+  "host": "Java",
+  "split": "holdout",
+  "kind": "clean",
+  "rationale": "Both comparators compare descending without subtracting. Equal priorities compare zero and List.sort remains stable.",
+  "findings": []
+}

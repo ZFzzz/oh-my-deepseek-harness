@@ -1,0 +1,14 @@
+{
+  "name": "dsh-rewind-plugin",
+  "version": "0.22.0",
+  "source": "https://github.com/SiriLee/dsh-rewind",
+  "sourceRevision": "caea3716fad19cc0c03c9753408318ed0353551e",
+  "license": "MIT",
+  "packIntegrity": "sha512-bhVtFWlDz/NREzGXVahtnKkjl6+R1+gPaelMI0MhdF2dLdT5TOy2ADp78v/oOixgVi1SQ8k5pZDF0shFCafbtQ==",
+  "packFileCount": 39,
+  "notes": [
+    "Runtime files were imported from the npm pack output for 0.22.0.",
+    "Upstream README and documentation content are omitted from the vendored payload; runtime bytes and license notices are retained.",
+    "The workspace manifest maps @deepseek-ai peers to workspace ranges, declares Harness 1.x compatibility, and omits the upstream prepack script and redundant React types. Runtime files are unchanged."
+  ]
+}

@@ -1,0 +1,38 @@
+<svg width="472" height="40" viewBox="0 0 472 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<style>
+  :root {
+    --dsw-alias-label-primary: #0f172a;
+    --nq-dot-accent: #e8993f;
+    --nq-icon-border: rgba(13, 21, 38, 0.12);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --dsw-alias-label-primary: #f8fafc;
+      --nq-dot-accent: #f6cb5c;
+      --nq-icon-border: rgba(234, 227, 210, 0.22);
+    }
+  }
+</style>
+<defs>
+  <linearGradient id="nq-welcome-dawn" x1="0%" y1="100%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#E8993F"/>
+    <stop offset="100%" stop-color="#F6CB5C"/>
+  </linearGradient>
+  <linearGradient id="nq-welcome-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+    <stop offset="0%" stop-color="#15223B"/>
+    <stop offset="100%" stop-color="#0A1120"/>
+  </linearGradient>
+</defs>
+<g transform="translate(154, 6)">
+  <rect x="0.5" y="0.5" width="27" height="27" rx="6.5" fill="url(#nq-welcome-bg)" stroke="var(--nq-icon-border)" stroke-width="1"/>
+  <g transform="scale(0.0546875)">
+    <g transform="translate(252,262) scale(1.45) translate(-120,-124)">
+      <path d="M 186.8 97 A 72 72 0 1 1 147 57.2" fill="none" stroke="#EAE3D2" stroke-width="21" stroke-linecap="round"/>
+      <circle cx="120" cy="124" r="12.5" fill="url(#nq-welcome-dawn)"/>
+      <line x1="176.6" y1="67.4" x2="214.8" y2="29.2" stroke="url(#nq-welcome-dawn)" stroke-width="21" stroke-linecap="round"/>
+      <polyline points="191.6,35.5 214.8,29.2 208.6,52.4" fill="none" stroke="url(#nq-welcome-dawn)" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</g>
+<text x="192" y="27" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica Neue, sans-serif" font-size="21" font-weight="600" letter-spacing="-0.3" fill="var(--dsw-alias-label-primary)">Nous<tspan fill="var(--nq-dot-accent)" dx="1">·</tspan><tspan dx="1">Quest</tspan></text>
+</svg>

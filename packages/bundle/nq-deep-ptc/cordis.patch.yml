@@ -1,0 +1,7 @@
+# NQ 深度 PTC：挂载 dsh-deep-ptc-mode（注册 deep-ptc 预设与执行环境设置）。
+- insert:
+    - id: deep-ptc-settings
+      name: dsh-deep-ptc-mode
+      config:
+        environment: auto
+        wslDistribution: ''

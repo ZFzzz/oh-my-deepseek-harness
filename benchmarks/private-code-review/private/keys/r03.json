@@ -1,0 +1,8 @@
+{
+  "id": "r03",
+  "host": "cross-host",
+  "split": "holdout",
+  "kind": "clean",
+  "rationale": "Both endpoints use labels and shallow-copy the array. JSON arrays of strings have no holes and continue to preserve repeats/order.",
+  "findings": []
+}

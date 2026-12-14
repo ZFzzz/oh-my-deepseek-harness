@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Code review",
+    "description": "Sidebar code review page: review a workspace change set and inspect the evidence-checked report with verdict, findings, checks, gaps, and Markdown or JSON export."
+  }
+}

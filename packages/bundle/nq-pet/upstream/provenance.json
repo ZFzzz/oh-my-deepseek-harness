@@ -1,0 +1,30 @@
+{
+  "source": "npm:dsh-pet@0.4.9",
+  "repository": "https://github.com/PC2005-cloud/dsh-pet",
+  "registry": "https://registry.npmmirror.com",
+  "tarball": "https://registry.npmmirror.com/dsh-pet/-/dsh-pet-0.4.9.tgz",
+  "integrity": "sha512-ytcaepOCPPolB2cP09zJ3IBGCtDoVkUgfhyKXxw3q6igw8oMFYw8IKqU+PqKQegCRjTb0Yrt8yv19Eq7yC59FA==",
+  "vendoredAt": "vendor/dsh-pet",
+  "packageManifest": "normalized: @deepseek-ai/* peer ranges rewritten to workspace protocol; upstream devDependencies, scripts and bin dropped",
+  "payload": "Published tarball with local host/client and desktop helper changes. Lulu and Lumei use intact model-drawn poses interpolated with RIFE v4.6 into 105 continuously changing 24 fps clips in assets/pet, with connected shoulders, uniform scaling and a continuous sleeping sequence. Desktop archives installed Lulu and Lumei assets on a bundled asset revision change and refreshes their animation settings; Web profiles can select these bundled animations as an outfit. assets/pet/animation-receipt.json records interpolation, frame-change measurements and media hashes.",
+  "runtimeModifications": [
+    {
+      "file": "lib/client.js",
+      "reason": "add the close-pet menu item and share manual outfits, Lulu and Lumei playback, and interaction effects",
+      "originalSha256": "60cc9f5fee3cbfba1acec1ffdc8933176f6c6db1986531433df07103a56467dc",
+      "patchedSha256": "a0565bea00220af739994aecff33309a090f463190e3e18086fe25169426f458"
+    },
+    {
+      "file": "lib/index.js",
+      "reason": "persist per-pet appearance and serve bundled Lulu and Lumei assets alongside installed packs",
+      "originalSha256": "b70d58b76a8c79f586fd394c171fc008131069f5d44e985f827e9fd9bad956da",
+      "patchedSha256": "7c506949d5afb5a86cf5d006c2597a4e0181c2a94a60faa371cdecea2afc95a1"
+    },
+    {
+      "file": "lib/standalone.js",
+      "reason": "persist a per-pet size from the desktop context menu using the existing serial config writer",
+      "originalSha256": "1235755c0c1a11a960499a3b02fa3ec8f0850ac2c8de15c0158baddcb250453c",
+      "patchedSha256": "cc786361be54f689bbab44f44e47ee947be206986fea59094bb769aa7e11beb3"
+    }
+  ]
+}

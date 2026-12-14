@@ -1,0 +1,11 @@
+--- a/src/tags.mjs
++++ b/src/tags.mjs
+@@ -1,7 +1,3 @@
+ export function visibleTags(tags) {
+-  const result = [];
+-  for (const tag of tags) {
+-    if (!result.includes(tag)) result.push(tag);
+-  }
+-  return result;
++  return [...new Set(tags)];
+ }

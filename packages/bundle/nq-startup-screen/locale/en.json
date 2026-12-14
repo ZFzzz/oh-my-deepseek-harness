@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "dsh-startup-screen",
+    "description": "Startup screen and boot sequence (on by default, toggle in settings)"
+  }
+}

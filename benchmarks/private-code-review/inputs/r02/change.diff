@@ -1,0 +1,12 @@
+--- a/lib/receipt_locale.dart
++++ b/lib/receipt_locale.dart
+@@ -1,8 +1,5 @@
+ import 'package:flutter/widgets.dart';
+ 
+ Locale receiptLocale(BuildContext context, Locale? injected) {
+-  if (injected != null) {
+-    return injected;
+-  }
+-  return Localizations.localeOf(context);
++  return injected ?? Localizations.localeOf(context);
+ }

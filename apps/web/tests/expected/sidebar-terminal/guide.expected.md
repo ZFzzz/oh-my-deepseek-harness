@@ -1,0 +1,2 @@
+- button "Manual terminal Run commands in the Session workspace"
+- button "Choose shell" [expanded]

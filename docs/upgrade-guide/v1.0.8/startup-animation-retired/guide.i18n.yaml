@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v1.0.8/startup-animation-retired/guide.md
+/:
+  en: 795867cf4ac16821
+  zh: 4357801432c6d43a
+/remove-startup-animations:
+  en: 64e80e3235521a3e
+  zh: 9dd15009ce0e5d57
+/remove-startup-animations/change:
+  en: a0a6224a50d56153
+  zh: be5c7561f8c897bf
+/remove-startup-animations/migration:
+  en: 56e801886cbf6df1
+  zh: 691ce3153794f2f2

@@ -1,0 +1,8 @@
+{
+  "id": "r04",
+  "host": "JS",
+  "split": "development",
+  "kind": "clean",
+  "rationale": "For strings Set and includes agree on equality; insertion order and a new return array are preserved.",
+  "findings": []
+}

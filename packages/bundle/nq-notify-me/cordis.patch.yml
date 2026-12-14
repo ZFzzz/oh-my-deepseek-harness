@@ -1,0 +1,16 @@
+# Mount the vendored dsh-notify-me plugin as a managed NQ bundle. The row id matches
+# the upstream bundle patch so a later profile patch can override it by id.
+# Safe defaults: no remote gateway, no host fallback, no relay; notifications stay local.
+- insert:
+    - id: 'notify-me'
+      name: 'dsh-notify-me'
+      config:
+        allowedOrigins: []
+        gateway:
+          target: ''
+          credentialsFile: ''
+          headers: {}
+        hostFallback:
+          enabled: false
+        relay:
+          enabled: false

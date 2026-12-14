@@ -1,0 +1,28 @@
+# Bilingual-pair consistency record for 2026-12-04-team-automation-and-review-report.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/persistence-changes/2026-12-04-team-automation-and-review-report.md
+/:
+  en: 3d5a424ae7d7e46b
+  zh: c22a8e4a62d8cc1a
+/2026-12-04-team-automation-and-review-report:
+  en: bc6fcce64e047500
+  zh: b5ddba61f9f23b9f
+/2026-12-04-team-automation-and-review-report/summary:
+  en: cffd811ecc51b771
+  zh: 40033d67532d278b
+/2026-12-04-team-automation-and-review-report/table-of-contents:
+  en: 6cf314a069ceb451
+  zh: 9adff678e9ecab3b
+/2026-12-04-team-automation-and-review-report/declaration:
+  en: 6907136f28e48c90
+  zh: 02f8298485f3d8e7
+/2026-12-04-team-automation-and-review-report/compatibility:
+  en: 6a1c37d2c9d7c9f3
+  zh: 41721c9302030c4b
+/2026-12-04-team-automation-and-review-report/verification:
+  en: 16c446deecfedd69
+  zh: 3fec89d6cf121ae7
+/2026-12-04-team-automation-and-review-report/dev-note:
+  en: b75c8458928b72b9
+  zh: 003ba4e17b4b5269

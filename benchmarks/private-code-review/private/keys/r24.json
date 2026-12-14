@@ -1,0 +1,26 @@
+{
+  "id": "r24",
+  "host": "cross-host",
+  "split": "holdout",
+  "kind": "defect",
+  "rationale": "Java now divides two integral operands before widening. For 1500 ms it sends 1.0, so JS reconstructs 1000 ms; the discarded fraction cannot be recovered.",
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "P2",
+      "anchors": [
+        {
+          "path": "server/Progress.java",
+          "line": 3,
+          "side": "new"
+        },
+        {
+          "path": "server/Progress.java",
+          "line": 3,
+          "side": "old"
+        }
+      ],
+      "criterion": "Java now divides two integral operands before widening. For 1500 ms it sends 1.0, so JS reconstructs 1000 ms; the discarded fraction cannot be recovered."
+    }
+  ]
+}

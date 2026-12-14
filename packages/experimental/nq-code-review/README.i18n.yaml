@@ -1,0 +1,43 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/nq-code-review/README.md
+/:
+  en: 3b9575c88c5a65ac
+  zh: 345ad53c6e3b4077
+/deepseek-ai-dsh-nq-code-review:
+  en: 6286bcae28b02764
+  zh: a21da1d1dae2eecc
+/deepseek-ai-dsh-nq-code-review/summary:
+  en: d8b773f8b98bb835
+  zh: e93becd319b8b4de
+/deepseek-ai-dsh-nq-code-review/table-of-contents:
+  en: 76368b6b1da79c80
+  zh: 577bc812458ce0c0
+/deepseek-ai-dsh-nq-code-review/use-this-package:
+  en: 7c3822c7ec7c2612
+  zh: c6f7921775bdcfbd
+/deepseek-ai-dsh-nq-code-review/understand-the-implementation:
+  en: 1c6ed2c395d30eef
+  zh: be0f60b4c602270e
+/deepseek-ai-dsh-nq-code-review/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/deepseek-ai-dsh-nq-code-review/model-experience/tool-schemas:
+  en: 3039bc5e7a796b21
+  zh: 6b7a9eaf69c9ea53
+/deepseek-ai-dsh-nq-code-review/model-experience/tool-schemas/what-the-model-sees:
+  en: 3756a230a2441fd6
+  zh: bfd37b9eb5a8d127
+/deepseek-ai-dsh-nq-code-review/model-experience/tool-schemas/token-effect:
+  en: a48037037efec6bb
+  zh: 29a6d579c2a55eec
+/deepseek-ai-dsh-nq-code-review/model-experience/tool-schemas/kv-cache-effect:
+  en: cf92dffd6e9a796f
+  zh: 2b97a17eb9ce0cb8
+/deepseek-ai-dsh-nq-code-review/known-limitations-and-deferred-work:
+  en: c8d0868970ae14fa
+  zh: 85c0ba8e9949f3b8
+/deepseek-ai-dsh-nq-code-review/known-limitations-and-deferred-work/dev-note:
+  en: 3c4f31f5fcbaf04a
+  zh: d65d53d90a117f71

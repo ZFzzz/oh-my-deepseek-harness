@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "spec-mode",
+    "description": "Session-level Spec mode that admits the project's GitHub Spec Kit /speckit-* skills."
+  }
+}

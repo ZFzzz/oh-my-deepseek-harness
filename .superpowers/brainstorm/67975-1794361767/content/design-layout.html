@@ -1,0 +1,99 @@
+<h2>NQ Web 布局设计（方案 A）</h2>
+<p class="subtitle">目标不是像素复制 ChatGPT，而是用 DSH 的主题和组件实现同样的三列结构。</p>
+
+<div class="mockup">
+  <div class="mockup-header">Desktop target</div>
+  <div class="mockup-body" style="background:#212121;color:#ececec;">
+    <div style="display:flex;height:360px;gap:0;border-radius:12px;overflow:hidden;border:1px solid #333;">
+      <div style="width:56px;background:#171717;padding:12px 0;display:flex;flex-direction:column;align-items:center;gap:10px;">
+        <div style="width:28px;height:28px;border-radius:8px;background:#2f2f2f;display:flex;align-items:center;justify-content:center;font-size:10px;">NQ</div>
+        <div style="margin-top:10px;width:28px;height:28px;border-radius:8px;background:#2f2f2f;"></div>
+        <div style="width:28px;height:28px;border-radius:8px;background:#2f2f2f;"></div>
+        <div style="width:28px;height:28px;border-radius:8px;background:#2f2f2f;"></div>
+        <div style="width:28px;height:28px;border-radius:8px;background:#2f2f2f;"></div>
+        <div style="width:28px;height:28px;border-radius:8px;background:#2f2f2f;opacity:.6;">···</div>
+        <div style="margin-top:auto;width:28px;height:28px;border-radius:8px;background:#2f2f2f;"></div>
+      </div>
+
+      <div style="width:250px;background:#1c1c1c;border-right:1px solid #2c2c2c;padding:12px;display:flex;flex-direction:column;">
+        <div style="height:28px;display:flex;align-items:center;justify-content:space-between;">
+          <div style="font-size:13px;font-weight:700;">NQ Agent ▾</div>
+          <div style="display:flex;gap:6px;">
+            <div style="width:22px;height:22px;border-radius:6px;background:#2f2f2f;"></div>
+            <div style="width:22px;height:22px;border-radius:6px;background:#2f2f2f;"></div>
+          </div>
+        </div>
+        <div style="margin-top:10px;background:#2f2f2f;border-radius:9px;padding:9px;font-size:11px;color:#e5e5e5;">+ 新聊天</div>
+        <div style="margin-top:14px;font-size:10px;color:#8a8a8a;">项目</div>
+        <div style="margin-top:10px;flex:1;overflow:hidden;">
+          <div style="display:flex;align-items:center;gap:7px;font-size:11px;color:#e2e2e2;">
+            <span>▸</span><span>nqagent</span>
+          </div>
+          <div style="margin:6px 0 0 16px;background:#383838;border-radius:8px;padding:7px;font-size:11px;">Web 界面改造</div>
+          <div style="margin:5px 0 0 16px;color:#b8b8b8;padding:6px 7px;font-size:11px;">插件内置清单</div>
+          <div style="margin:12px 0 0 0;display:flex;align-items:center;gap:7px;font-size:11px;color:#e2e2e2;">
+            <span>▾</span><span>deepseek-harness</span>
+          </div>
+          <div style="margin:6px 0 0 16px;color:#b8b8b8;padding:6px 7px;font-size:11px;">profile 组合测试</div>
+          <div style="margin:5px 0 0 16px;color:#b8b8b8;padding:6px 7px;font-size:11px;">workspace 导出检查</div>
+          <div style="margin:12px 0 0 0;display:flex;align-items:center;gap:7px;font-size:11px;color:#e2e2e2;">
+            <span>▸</span><span>办公自动化</span>
+          </div>
+        </div>
+        <div style="margin-top:10px;border-top:1px solid #2c2c2c;padding-top:10px;font-size:10px;color:#8a8a8a;">最近</div>
+      </div>
+
+      <div style="flex:1;background:#212121;display:flex;flex-direction:column;">
+        <div style="height:48px;padding:0 16px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #2c2c2c;">
+          <div style="font-size:13px;font-weight:600;">Web 界面改造</div>
+          <div style="display:flex;gap:6px;">
+            <div style="width:24px;height:24px;border-radius:6px;background:#2f2f2f;"></div>
+            <div style="width:24px;height:24px;border-radius:6px;background:#2f2f2f;"></div>
+          </div>
+        </div>
+        <div style="flex:1;overflow:hidden;padding:20px 24px;display:flex;flex-direction:column;justify-content:flex-end;">
+          <div style="max-width:68%;align-self:flex-start;font-size:11px;line-height:1.6;color:#d9d9d9;">这是助手消息。正文保持无气泡或浅气泡，工具过程默认折叠成一行摘要。</div>
+          <div style="max-width:58%;align-self:flex-end;margin-top:14px;background:#2f2f2f;padding:10px 12px;border-radius:14px;font-size:11px;line-height:1.6;">我要做成这样：最左侧导航栏，然后是项目目录，然后是对话框。</div>
+        </div>
+        <div style="padding:16px 24px 20px;">
+          <div style="max-width:760px;margin:0 auto;background:#2f2f2f;border:1px solid #3a3a3a;border-radius:20px;padding:12px 14px;">
+            <div style="font-size:11px;color:#8a8a8a;">和 NQ Agent 一起工作</div>
+            <div style="margin-top:14px;display:flex;align-items:center;justify-content:space-between;">
+              <div style="display:flex;gap:8px;align-items:center;">
+                <div style="width:24px;height:24px;border-radius:7px;background:#383838;"></div>
+                <div style="font-size:10px;color:#8a8a8a;">请求批准</div>
+              </div>
+              <div style="display:flex;gap:8px;align-items:center;">
+                <div style="font-size:10px;color:#b8b8b8;">NQ Model ▾</div>
+                <div style="width:28px;height:28px;border-radius:9px;background:#eaeaea;display:flex;align-items:center;justify-content:center;color:#111;">↑</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>交互规则</h3>
+  <ul>
+    <li>最左 rail 常驻，只放全局入口和设置，不承载会话列表。</li>
+    <li>第二列按现有 Workspace 分组显示会话；项目可折叠，当前会话高亮。</li>
+    <li>会话行为复用现有 Workspace Browser，不新建第二套数据层。</li>
+    <li>主对话保持现有能力，只改消息宽度、层级、气泡和输入框观感。</li>
+    <li>窄屏保留 56px rail；项目列表变成 overlay drawer，而不是挤压对话区。</li>
+    <li>键盘焦点顺序：rail → 项目列表 → 会话行 → 对话区 → 输入框。</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h3>视觉基调</h3>
+  <ul>
+    <li>Rail：<code>56px</code>，图标 24px，选中态用主题强调色。</li>
+    <li>项目列：默认 <code>264–320px</code> 可拖拽，组名 11–12px，会话行 32–36px。</li>
+    <li>主对话：正文最大宽度约 <code>760px</code> 居中。</li>
+    <li>输入框：圆角约 <code>20–24px</code>，左侧附件/工具入口，右侧模型选择和发送。</li>
+    <li>配色、圆角、阴影全部走 DSH theme token，不硬编码 ChatGPT 颜色。</li>
+  </ul>
+</div>

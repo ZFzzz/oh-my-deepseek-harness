@@ -1,0 +1,47 @@
+[
+  {
+    "label": "关于 Nous·Quest",
+    "role": "about"
+  },
+  {
+    "type": "separator"
+  },
+  {
+    "label": "管理 dsh 命令…"
+  },
+  {
+    "label": "连接 Chrome…"
+  },
+  {
+    "label": "连接 DSH Go…"
+  },
+  {
+    "type": "separator"
+  },
+  {
+    "role": "toggleDevTools",
+    "label": "开发者工具"
+  },
+  {
+    "type": "separator"
+  },
+  {
+    "role": "hide",
+    "label": "隐藏 Nous·Quest"
+  },
+  {
+    "role": "hideOthers",
+    "label": "隐藏其他"
+  },
+  {
+    "role": "unhide",
+    "label": "显示全部"
+  },
+  {
+    "type": "separator"
+  },
+  {
+    "role": "quit",
+    "label": "退出 Nous·Quest"
+  }
+]

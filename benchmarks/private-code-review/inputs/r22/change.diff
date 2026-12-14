@@ -1,0 +1,12 @@
+--- a/lib/cart_state.dart
++++ b/lib/cart_state.dart
+@@ -4,6 +4,8 @@
+   final items = ValueNotifier<List<String>>(<String>[]);
+ 
+   void append(String sku) {
+-    items.value = [...items.value, sku];
++    final current = items.value;
++    current.add(sku);
++    items.value = current;
+   }
+ }

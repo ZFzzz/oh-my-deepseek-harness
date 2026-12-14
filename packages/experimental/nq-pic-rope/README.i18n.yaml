@@ -1,0 +1,34 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/nq-pic-rope/README.md
+/:
+  en: 2daf315167b96ded
+  zh: fd23e8119da83db8
+/deepseek-ai-dsh-nq-pic-rope:
+  en: 75ef971543edaa74
+  zh: 0937103e7d2c2831
+/deepseek-ai-dsh-nq-pic-rope/summary:
+  en: 4535cc1606a1b154
+  zh: c17ea5f700259ce5
+/deepseek-ai-dsh-nq-pic-rope/table-of-contents:
+  en: 76368b6b1da79c80
+  zh: 577bc812458ce0c0
+/deepseek-ai-dsh-nq-pic-rope/use-this-package:
+  en: 3327a5c88c934211
+  zh: b5cb81399fdd7df8
+/deepseek-ai-dsh-nq-pic-rope/understand-the-implementation:
+  en: 668ef35c78ef85c8
+  zh: 48e61d68f1f22732
+/deepseek-ai-dsh-nq-pic-rope/model-experience:
+  en: 83e628d969c6e7e2
+  zh: c7b8a7eb7057f29d
+/deepseek-ai-dsh-nq-pic-rope/model-experience/kv-cache-effect:
+  en: 9426cb6be19a88e7
+  zh: cddbe3d877557600
+/deepseek-ai-dsh-nq-pic-rope/known-limitations-and-deferred-work:
+  en: 73b74ccdb51783fc
+  zh: df2c85306924f294
+/deepseek-ai-dsh-nq-pic-rope/known-limitations-and-deferred-work/dev-note:
+  en: 550203bb3ee787d2
+  zh: 3213f2d24552416d

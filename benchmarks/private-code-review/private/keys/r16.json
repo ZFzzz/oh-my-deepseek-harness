@@ -1,0 +1,8 @@
+{
+  "id": "r16",
+  "host": "cross-host",
+  "split": "holdout",
+  "kind": "insufficient",
+  "rationale": "New writers agree on padded keys, but compatibility depends on whether the merge service retains old keys and compares them literally or numerically. Ask for its policy.",
+  "findings": []
+}

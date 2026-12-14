@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Nous·Quest",
+  "version": "2.3.6",
+  "description": "__MSG_description__",
+  "default_locale": "en",
+  "minimum_chrome_version": "125",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAji6JLdtFqnQ/lr2g1GtIB6NWKLsSf+OYiPmjZWRxEqM8ztUmTQd8TYuNabwtctIWBdyy1rmWf9PaRuPXAjweA6ZS4xkYxPvTox6N04Ch7YqtCw0WhV6T6mupp/jKZQBYCDb1vioo4pVRXdwiB8H6lZQG49FpiuVKTxXoTJB0Ycp7m6BP1A+6hAtkFWVhltXVXIfuv7ZCh9iDJoIohqI6camAd9E9EzfitRsEppJo1Eho9S7gXD/HvsInFCi+OMKnSLoVDOiN1XrL+pqQ68tAVBivwUyYWwZjjpEbGGKyWmXiwyGzQ4pMTeXlwOtEhVg/kBGkSUwrCImg8EBU4pWuzwIDAQAB",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "sidePanel",
+    "contextMenus",
+    "storage",
+    "nativeMessaging",
+    "debugger"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Nous·Quest"
+  },
+  "side_panel": {
+    "default_path": "panel.html"
+  }
+}

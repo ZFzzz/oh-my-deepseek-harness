@@ -1,0 +1,268 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Private code review report v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "findings",
+    "questions",
+    "conventions",
+    "coverage",
+    "gaps"
+  ],
+  "properties": {
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path",
+          "line",
+          "side",
+          "severity",
+          "title",
+          "trigger",
+          "impact",
+          "evidence",
+          "verification"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^(?!/|[A-Za-z]:|.*\\\\|(?:.*/)?\\.\\.(?:/|$)).+"
+          },
+          "line": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "side": {
+            "enum": [
+              "new",
+              "old"
+            ]
+          },
+          "severity": {
+            "enum": [
+              "P0",
+              "P1",
+              "P2",
+              "P3"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "trigger": {
+            "type": "string",
+            "minLength": 1
+          },
+          "impact": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 1
+          },
+          "fix": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "verification": {
+            "enum": [
+              "source",
+              "observed"
+            ]
+          },
+          "change": {
+            "type": "string",
+            "pattern": "\\S"
+          }
+        }
+      }
+    },
+    "questions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path",
+          "question"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^(?!/|[A-Za-z]:|.*\\\\|(?:.*/)?\\.\\.(?:/|$)).+"
+          },
+          "question": {
+            "type": "string",
+            "minLength": 1
+          },
+          "change": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "fix": {
+            "type": "string",
+            "pattern": "\\S"
+          }
+        }
+      }
+    },
+    "conventions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path",
+          "line",
+          "rule",
+          "source",
+          "deviation"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^(?!/|[A-Za-z]:|.*\\\\|(?:.*/)?\\.\\.(?:/|$)).+"
+          },
+          "line": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "rule": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1
+          },
+          "deviation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "change": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "fix": {
+            "type": "string",
+            "pattern": "\\S"
+          }
+        }
+      }
+    },
+    "coverage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mode",
+        "target",
+        "state",
+        "reviewed",
+        "skipped"
+      ],
+      "properties": {
+        "mode": {
+          "enum": [
+            "workspace",
+            "staged",
+            "commit",
+            "range",
+            "patch",
+            "module"
+          ]
+        },
+        "target": {
+          "type": "string",
+          "minLength": 1
+        },
+        "state": {
+          "enum": [
+            "complete",
+            "partial",
+            "stale",
+            "unavailable"
+          ]
+        },
+        "reviewed": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^(?!/|[A-Za-z]:|.*\\\\|(?:.*/)?\\.\\.(?:/|$)).+"
+          }
+        },
+        "skipped": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^(?!/|[A-Za-z]:|.*\\\\|(?:.*/)?\\.\\.(?:/|$)).+"
+          }
+        },
+        "lines": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "path",
+              "side",
+              "from",
+              "to",
+              "status",
+              "note"
+            ],
+            "properties": {
+              "path": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^(?!/|[A-Za-z]:|.*\\\\|(?:.*/)?\\.\\.(?:/|$)).+"
+              },
+              "side": {
+                "enum": [
+                  "new",
+                  "old"
+                ]
+              },
+              "from": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "to": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "status": {
+                "enum": [
+                  "reviewed",
+                  "read_only",
+                  "unreviewed"
+                ]
+              },
+              "note": {
+                "type": "string",
+                "pattern": "\\S"
+              }
+            }
+          }
+        }
+      }
+    },
+    "gaps": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}

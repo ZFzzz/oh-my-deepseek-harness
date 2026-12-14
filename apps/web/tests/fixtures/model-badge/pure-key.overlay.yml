@@ -1,0 +1,7 @@
+# The replay catalog supplies the official API key route without network I/O.
+- id: llm-deepseek
+  disabled: true
+- id: agent-default-model
+  config:
+    provider: deepseek-official
+    model: deepseek-flash

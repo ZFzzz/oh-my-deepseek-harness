@@ -1,0 +1,29 @@
+# Nous·Quest Web profile 示例覆盖层（非敏感，可随仓库提交）。
+#
+# 用法：把整个 nq-web/ 目录复制到 ~/.dsh/profiles/nq-web/，
+#       或只把本文件复制为 ~/.dsh/profiles/web/cordis.patch.yml。
+# 本层在所有 bundle 层之后应用。下面都是“按 id 覆盖已存在条目”的写法：
+# 只写需要改的字段，其余沿用 bundle 默认值；不需要的行整段删除即可。
+#
+# 模型与 API Key 不写在这里：在 设置 → 模型 中配置，或设置 DEEPSEEK_API_KEY。
+
+# 界面主题：light | dark | system
+- id: ui-theme
+  config:
+    preference: light
+
+# 三层记忆：短期记忆保留天数；快照按会话冻结，保证提示词缓存命中。
+- id: nq-memory
+  config:
+    shortTermTtlDays: 14
+    snapshotMode: session
+
+# 权限默认档位：read-only | workspace-write | danger-full-access
+- id: permission
+  config:
+    defaultPreset: workspace-write
+
+# 保留投递告警，关闭内置巡检。
+- id: nq-heartbeat
+  config:
+    enabled: false

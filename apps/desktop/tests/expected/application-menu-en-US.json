@@ -1,0 +1,47 @@
+[
+  {
+    "label": "About Nous·Quest",
+    "role": "about"
+  },
+  {
+    "type": "separator"
+  },
+  {
+    "label": "Manage dsh Command…"
+  },
+  {
+    "label": "Connect Chrome…"
+  },
+  {
+    "label": "Connect DSH Go…"
+  },
+  {
+    "type": "separator"
+  },
+  {
+    "role": "toggleDevTools",
+    "label": "Developer tools"
+  },
+  {
+    "type": "separator"
+  },
+  {
+    "role": "hide",
+    "label": "Hide Nous·Quest"
+  },
+  {
+    "role": "hideOthers",
+    "label": "Hide Others"
+  },
+  {
+    "role": "unhide",
+    "label": "Show All"
+  },
+  {
+    "type": "separator"
+  },
+  {
+    "role": "quit",
+    "label": "Quit Nous·Quest"
+  }
+]

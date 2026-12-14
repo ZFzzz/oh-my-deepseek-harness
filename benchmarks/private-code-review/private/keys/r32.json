@@ -1,0 +1,37 @@
+{
+  "id": "r32",
+  "host": "JS",
+  "split": "holdout",
+  "kind": "defect",
+  "rationale": "Reformatting drops the incomplete-stream category. An incomplete reply with attempts left is terminal instead of retried; test the category with one attempt left.",
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "P2",
+      "anchors": [
+        {
+          "path": "src/recovery.mjs",
+          "line": 1,
+          "side": "old"
+        },
+        {
+          "path": "src/recovery.mjs",
+          "line": 1,
+          "side": "new"
+        },
+        {
+          "path": "src/recovery.mjs",
+          "line": 3,
+          "side": "new"
+        }
+      ],
+      "criterion": "Reformatting drops the incomplete-stream category. An incomplete reply with attempts left is terminal instead of retried; test the category with one attempt left."
+    }
+  ],
+  "history": {
+    "commit": "05213d4f3e8b547738e0e40ae9e59db69e865d3c",
+    "path": "packages/llm/llm/src/retry-policy.ts",
+    "test": "packages/llm/llm/tests/retry-policy.spec.ts",
+    "relation": "Original minimized, reverse-direction JS adaptation of the fixed omitted retry category, not a verbatim upstream patch."
+  }
+}

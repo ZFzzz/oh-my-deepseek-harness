@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "dsh-purge-community",
+    "description": "State check, prompt rules, local backup and rollback"
+  }
+}

@@ -1,0 +1,28 @@
+- banner:
+  - navigation "Session hierarchy": Reply with a one-sentence description
+  - text: Standard mode
+  - button "Request log"
+  - button "More actions"
+  - button "Open right sidebar"
+  - tablist:
+    - tab "Chat" [selected]
+    - tab "Trajectory"
+  - button "More conversation views"
+- text: Reply with a one-sentence description of event sourcing, then stop. {{clock}}
+- button "Copy"
+- status: Failed
+- button "Failed" [disabled] [expanded]
+- button "Injected context"
+- group:
+  - status: Retried model request (15/15) · {{duration}}
+- status:
+  - text: This turn failedupstream stream stalled
+  - code: TIMEOUT
+  - button "Retry manually"
+- button "View turn log"
+- textbox "Message or run a task, / commands, @ files or sessions"
+- button "Add files or run commands"
+- 'button "Access mode, current: Full access"': Full access
+- button "Select model, current DeepSeek-V4-Flash": DeepSeek-V4-Flash
+- button "Continue generating"
+- text: 1 turns 1 steps

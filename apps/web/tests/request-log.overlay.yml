@@ -1,0 +1,3 @@
+- id: ui-chat
+  config:
+    compactionThresholdPercent: 90

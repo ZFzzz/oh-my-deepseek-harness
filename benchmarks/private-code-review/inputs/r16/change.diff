@@ -1,0 +1,17 @@
+--- a/server/RowKey.java
++++ b/server/RowKey.java
+@@ -1,6 +1,6 @@
+ import java.util.Locale;
+ final class RowKey {
+     static String encode(int n) {
+-        return Integer.toString(n);
++        return String.format(Locale.ROOT, "%03d", n);
+     }
+ }
+--- a/web/row-key.mjs
++++ b/web/row-key.mjs
+@@ -1,3 +1,3 @@
+ export function rowKey(n) {
+-  return String(n);
++  return String(n).padStart(3, '0');
+ }

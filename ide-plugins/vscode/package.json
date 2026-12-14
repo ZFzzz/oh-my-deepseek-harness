@@ -1,0 +1,171 @@
+{
+  "name": "nousquest-vscode",
+  "displayName": "Nous·Quest 念起",
+  "description": "独立运行的 Nous·Quest（念起）VS Code 编程助手：像 Claude Code 一样常驻右侧分屏窗口，无需安装桌面端即可对话、读写代码、排查报错与评审变更。",
+  "version": "2.3.6",
+  "publisher": "nousquest",
+  "icon": "media/nousquest-logo.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "AI",
+    "Chat",
+    "Programming Languages",
+    "Other"
+  ],
+  "keywords": [
+    "nousquest",
+    "念起",
+    "agent",
+    "ai",
+    "coding",
+    "code review"
+  ],
+  "activationEvents": [
+    "onStartupFinished",
+    "onView:nousquest.workbenchView"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "nousquest",
+          "title": "Nous·Quest 念起",
+          "icon": "media/nousquest-icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "nousquest": [
+        {
+          "type": "webview",
+          "id": "nousquest.workbenchView",
+          "name": "念起编程助手"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "nousquest.openWorkbench",
+        "title": "打开念起（右侧窗口）",
+        "category": "念起",
+        "icon": {
+          "light": "media/nousquest-toolbar-light.svg",
+          "dark": "media/nousquest-toolbar-dark.svg"
+        }
+      },
+      {
+        "command": "nousquest.newSession",
+        "title": "新建会话",
+        "category": "念起",
+        "icon": "$(add)"
+      },
+      {
+        "command": "nousquest.sendSelection",
+        "title": "发送到念起",
+        "category": "念起"
+      },
+      {
+        "command": "nousquest.explainSelection",
+        "title": "让念起解释选中代码",
+        "category": "念起"
+      },
+      {
+        "command": "nousquest.fixDiagnostics",
+        "title": "让念起修复当前文件报错",
+        "category": "念起"
+      },
+      {
+        "command": "nousquest.reviewGitChanges",
+        "title": "让念起评审当前变更",
+        "category": "念起",
+        "icon": "$(git-compare)"
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "command": "nousquest.openWorkbench",
+          "when": "activeWebviewPanelId != 'nousquest.workbenchPanel'",
+          "group": "navigation@1"
+        },
+        {
+          "command": "nousquest.newSession",
+          "when": "activeWebviewPanelId == 'nousquest.workbenchPanel'",
+          "group": "navigation@1"
+        },
+        {
+          "command": "nousquest.reviewGitChanges",
+          "when": "activeWebviewPanelId == 'nousquest.workbenchPanel'",
+          "group": "navigation@2"
+        }
+      ],
+      "editor/context": [
+        {
+          "command": "nousquest.sendSelection",
+          "group": "nousquest@1"
+        },
+        {
+          "command": "nousquest.explainSelection",
+          "when": "editorHasSelection",
+          "group": "nousquest@2"
+        },
+        {
+          "command": "nousquest.fixDiagnostics",
+          "group": "nousquest@3"
+        },
+        {
+          "command": "nousquest.reviewGitChanges",
+          "group": "nousquest@4"
+        }
+      ],
+      "view/title": [
+        {
+          "command": "nousquest.openWorkbench",
+          "when": "view == nousquest.workbenchView",
+          "group": "navigation@0"
+        },
+        {
+          "command": "nousquest.newSession",
+          "when": "view == nousquest.workbenchView",
+          "group": "navigation@1"
+        },
+        {
+          "command": "nousquest.reviewGitChanges",
+          "when": "view == nousquest.workbenchView",
+          "group": "navigation@2"
+        }
+      ]
+    },
+    "keybindings": [
+      {
+        "command": "nousquest.openWorkbench",
+        "key": "ctrl+alt+n",
+        "mac": "cmd+alt+n"
+      },
+      {
+        "command": "nousquest.sendSelection",
+        "key": "ctrl+alt+l",
+        "mac": "cmd+alt+l",
+        "when": "editorTextFocus"
+      }
+    ],
+    "configuration": {
+      "title": "Nous·Quest 念起",
+      "properties": {
+        "nousquest.autoSendQuickActions": {
+          "type": "boolean",
+          "default": true,
+          "description": "触发「解释选中代码」「修复当前文件报错」「评审当前变更」时是否自动发送；关闭后仅填入输入框供修改。"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "build": "node scripts/package-vsix.mjs --bundle-only",
+    "package": "node scripts/package-vsix.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}

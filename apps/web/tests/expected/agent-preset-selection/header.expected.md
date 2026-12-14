@@ -1,0 +1,6 @@
+- navigation "Session hierarchy": Seeded turn
+- text: Minimal mode
+- button "Request log"
+- 'button "Subagents: 1 total, 0 running, limit 8"': Subagents 0/8
+- button "More actions"
+- button "Open right sidebar"

@@ -1,0 +1,8 @@
+- region "Approve this work and start the selected agent?":
+  - text: Plan review
+  - button "Open plan in sidebar": View full plan
+  - heading "Verify the release checklist" [level=3]
+  - paragraph: Inspect the checklist and identify its owner.
+  - status
+  - button "Request changes"
+  - button "Approve"

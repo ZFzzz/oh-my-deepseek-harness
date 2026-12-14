@@ -1,0 +1,49 @@
+- main:
+  - heading "Agent 团队" [level=1]
+  - region "运行限制":
+    - heading "运行限制" [level=3]
+    - text: 最大递归深度
+    - button "最大递归深度说明"
+    - textbox "最大递归深度":
+      - /placeholder: ""
+      - text: "1"
+    - text: 子智能体并行数量上限
+    - button "子智能体并行数量上限说明"
+    - text: 已覆盖
+    - button "恢复默认"
+    - textbox "子智能体并行数量上限":
+      - /placeholder: ""
+      - text: "12"
+  - region "模型选择":
+    - heading "模型选择" [level=3]
+    - text: 允许 Agent 为子智能体选择模型
+    - switch "允许 Agent 为子智能体选择模型"
+    - paragraph: 关闭后，子智能体使用配置的默认模型或继承父 Agent 的模型；已选模型会保留。
+  - region "团队角色":
+    - heading "团队角色" [level=3]
+    - paragraph: 为角色设置职责和可选模型。Agent 启动子智能体时可以选择角色，保存后对下一次委派生效
+    - group:
+      - text: 角色名称
+      - textbox "角色名称": 审查员 Reviewer：检查委派任务中的具体问题与验证证据
+      - button "移除角色"
+      - text: 职责提示词
+      - textbox "职责提示词": 检查取消、错误恢复和配置持久化，报告可以复现的问题、涉及文件与验证证据。检查取消、错误恢复和配置持久化，报告可以复现的问题、涉及文件与验证证据。检查取消、错误恢复和配置持久化，报告可以复现的问题、涉及文件与验证证据。检查取消、错误恢复和配置持久化，报告可以复现的问题、涉及文件与验证证据。检查取消、错误恢复和配置持久化，报告可以复现的问题、涉及文件与验证证据。检查取消、错误恢复和配置持久化，报告可以复现的问题、涉及文件与验证证据。检查取消、错误恢复和配置持久化，报告可以复现的问题、涉及文件与验证证据。检查取消、错误恢复和配置持久化，报告可以复现的问题、涉及文件与验证证据。检查取消、错误恢复和配置持久化，报告可以复现的问题、涉及文件与验证证据。检查取消、错误恢复和配置持久化，报告可以复现的问题、涉及文件与验证证据。检查取消、错误恢复和配置持久化，报告可以复现的问题、涉及文件与验证证据。检查取消、错误恢复和配置持久化，报告可以复现的问题、涉及文件与验证证据。
+      - text: 模型
+      - combobox "模型":
+        - option "使用子智能体默认模型"
+        - option "DeepSeek · DeepSeek-V4-Flash"
+        - option "DeepSeek · DeepSeek-V4-Flash-Vision-Exp" [selected]
+    - button "添加角色"
+  - region "团队模板":
+    - heading "团队模板" [level=3]
+    - button "添加开发+审查示例"
+    - button "添加规划+审核+执行示例"
+    - group:
+      - text: 团队名称
+      - textbox "团队名称": 交付团队
+      - button "删除团队"
+      - text: 团队角色
+      - checkbox "审查员 Reviewer：检查委派任务中的具体问题与验证证据" [checked]
+      - text: 审查员 Reviewer：检查委派任务中的具体问题与验证证据
+    - button "添加团队"
+  - button "保存" [disabled]

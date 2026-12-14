@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nous·Quest</title>
+  <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><img src="brand.svg" alt="" width="24" height="24">Nous·Quest</div>
+    <button type="button" id="new" data-text="newChat"></button>
+  </header>
+  <main>
+    <section class="page-context" aria-labelledby="page-context-title">
+      <div class="context-header">
+        <h1 id="page-context-title" data-text="currentPageTitle"></h1>
+        <p id="connection" role="status"></p>
+      </div>
+      <p id="page" class="page"></p>
+      <p id="session" class="session"></p>
+      <button type="button" id="connection-help" data-text="connectionHelp" hidden></button>
+      <p id="connection-instructions" data-text="connectionInstructions" hidden></p>
+    </section>
+    <section id="conversation" aria-live="polite"></section>
+    <details id="tools" open>
+      <summary data-text="pageTools"></summary>
+      <div class="tools">
+        <button type="button" id="read" data-text="readPage"></button>
+        <button type="button" id="structure-read" data-text="pageStructure"></button>
+        <button type="button" id="vue-read" data-text="vueTree"></button>
+        <button type="button" id="perf" data-text="performance"></button>
+        <button type="button" id="store" data-text="storage"></button>
+        <button type="button" id="diag" data-text="diagnose"></button>
+        <button type="button" id="capture" data-text="capture" hidden></button>
+        <button type="button" id="source" data-text="script" hidden></button>
+        <button type="button" id="repository" data-text="repository"></button>
+        <button type="button" id="local" data-text="localSource" hidden></button>
+      </div>
+      <section id="structure" hidden>
+        <label for="structure-text" id="structure-title"></label>
+        <textarea id="structure-text" rows="12" readonly spellcheck="false"></textarea>
+        <button type="button" id="structure-attach" data-text="structureAttach"></button>
+      </section>
+      <section id="report" hidden>
+        <textarea id="report-text" rows="10" readonly data-label="performance"></textarea>
+        <div class="tools">
+          <button type="button" id="report-copy" data-text="reportCopy"></button>
+          <button type="button" id="report-save" data-text="reportSave"></button>
+          <button type="button" id="report-attach" data-text="reportAttach"></button>
+        </div>
+      </section>
+      <details id="pr-review">
+        <summary data-text="prTitle"></summary>
+        <p data-text="prInstructions"></p>
+        <div id="pr-controls" hidden>
+          <div class="tools">
+            <button type="button" id="pr-capture" data-text="prCapture"></button>
+            <button type="button" id="pr-import" data-text="prImport"></button>
+            <input type="file" id="pr-patch" accept=".diff,.patch,.txt" hidden>
+          </div>
+          <textarea id="pr-preview" rows="6" readonly data-label="prPreview" hidden></textarea>
+          <label class="pr-consent" hidden><input type="checkbox" id="pr-authorize"> <span data-text="prConsent"></span></label>
+          <div class="tools">
+            <button type="button" id="pr-run" data-text="prResume"></button>
+            <button type="button" id="pr-pause" data-text="prPause" hidden></button>
+            <button type="button" id="pr-export" data-text="prExport"></button>
+          </div>
+          <progress id="pr-progress" data-label="prTitle" hidden></progress>
+          <p id="pr-status" role="status"></p>
+          <p id="pr-session" class="session"></p>
+        </div>
+      </details>
+      <details id="dashboard">
+        <summary data-text="dashboardTitle"></summary>
+        <p data-text="dashboardInstructions"></p>
+        <div class="tools">
+          <button type="button" id="dashboard-read" data-text="dashboardRead"></button>
+          <button type="button" id="dashboard-list-responses" data-text="dashboardListResponses"></button>
+          <button type="button" id="dashboard-mark" data-text="dashboardMark"></button>
+        </div>
+        <div id="dashboard-response-picker" hidden>
+          <label for="dashboard-response" data-text="dashboardResponseData"></label>
+          <select id="dashboard-response"></select>
+          <button type="button" id="dashboard-load-response" data-text="dashboardLoadResponse"></button>
+        </div>
+        <div id="dashboard-result" hidden>
+          <label for="dashboard-data" data-text="preview"></label>
+          <textarea id="dashboard-data" rows="9" readonly spellcheck="false"></textarea>
+          <button type="button" id="dashboard-attach" data-text="structureAttach"></button>
+        </div>
+      </details>
+      <details id="replica">
+        <summary data-text="replicaTitle"></summary>
+        <p data-text="replicaInstructions"></p>
+        <label><input type="checkbox" id="replica-authorized"> <span data-text="replicaAuthorized"></span></label>
+        <div class="tools">
+          <button type="button" id="replica-export" data-text="replicaExport"></button>
+        </div>
+      </details>
+      <details id="design">
+        <summary data-text="design"></summary>
+        <fieldset id="design-controls">
+          <legend class="visually-hidden" data-text="design"></legend>
+          <button type="button" id="design-frame-read" data-text="designFrameRead"></button>
+          <div id="lanhu-result" hidden>
+            <p id="lanhu-summary" role="status"></p>
+            <div class="tools">
+              <button type="button" id="lanhu-save-html" data-text="lanhuSaveHTML"></button>
+              <button type="button" id="lanhu-save-render" data-text="lanhuSaveRender"></button>
+              <button type="button" id="lanhu-save-reference" data-text="lanhuSaveReference"></button>
+              <button type="button" id="lanhu-save-diff" data-text="lanhuSaveDiff"></button>
+            </div>
+          </div>
+          <div id="design-frame-result" hidden>
+            <textarea id="design-frame-json" rows="5" readonly data-label="designFrameJSON" spellcheck="false"></textarea>
+            <button type="button" id="design-frame-attach" data-text="designFrameAttach"></button>
+          </div>
+          <label for="design-attributes" data-text="designAttributes"></label>
+          <textarea id="design-attributes" rows="4" maxlength="8000" spellcheck="false" data-placeholder="designPaste"></textarea>
+          <div class="tools">
+            <button type="button" id="design-read" data-text="designRead"></button>
+            <button type="button" id="design-text-attach" data-text="designTextAttach"></button>
+            <button type="button" id="design-capture" data-text="designCapture"></button>
+          </div>
+          <p id="design-zoom-note" data-text="designCropNote" hidden></p>
+          <img id="design-source" data-alt="designViewport" draggable="false" hidden>
+          <img id="design-crop" data-alt="designReference" hidden>
+          <button type="button" id="design-image-attach" data-text="designImageAttach" hidden></button>
+          <div id="design-compare" hidden>
+            <label for="design-compare-file" data-text="designCompare"></label>
+            <input id="design-compare-file" type="file" accept="image/png">
+            <p id="design-compare-result" role="status"></p>
+          </div>
+        </fieldset>
+      </details>
+      <label id="script-row" hidden><span data-text="scriptLabel"></span><select id="scripts"></select></label>
+      <p id="repo-name" hidden></p>
+      <details>
+        <summary data-text="fill"></summary>
+        <div class="fill">
+          <button type="button" id="field" data-text="pickField"></button>
+          <label id="fill-label" hidden><span id="field-label"></span><input id="fill-value" type="text" maxlength="4000" autocomplete="off"></label>
+          <button type="button" id="apply" data-text="applyField" hidden></button>
+        </div>
+      </details>
+      <details id="h5-test">
+        <summary data-text="h5Test"></summary>
+        <label for="h5-steps" data-text="h5Steps"></label>
+        <textarea id="h5-steps" rows="4" maxlength="2000" spellcheck="false" aria-describedby="h5-instructions" data-placeholder="h5Example"></textarea>
+        <p id="h5-instructions" data-text="h5Instructions"></p>
+        <div class="tools">
+          <button type="button" id="h5-suggest" data-text="h5Suggest"></button>
+          <button type="button" id="h5-run" data-text="h5Run"></button>
+          <button type="button" id="h5-abort" data-text="h5Abort" hidden></button>
+          <button type="button" id="h5-export" data-text="h5Export" hidden></button>
+          <button type="button" id="h5-attach" data-text="h5Attach" hidden></button>
+        </div>
+        <p id="h5-status" role="status"></p>
+        <div id="h5-results"></div>
+        <details id="company-h5">
+          <summary data-text="companyReports"></summary>
+          <p data-text="companyInstructions"></p>
+          <label for="company-templates" data-text="companyTemplates"></label>
+          <input id="company-templates" type="file" accept=".docx" multiple>
+          <div class="tools">
+            <button type="button" id="company-forget" data-text="companyForget" hidden></button>
+            <button type="button" id="company-load-plan" data-text="companyLoadPlan"></button>
+            <button type="button" id="company-save-plan" data-text="companySavePlan"></button>
+          </div>
+          <label id="company-plans-row" hidden><span data-text="companySavedPlans"></span><select id="company-plans"></select></label>
+          <label for="company-project" data-text="companyProject"></label>
+          <input id="company-project" type="text" maxlength="120">
+          <label for="company-id" data-text="companyProjectId"></label>
+          <input id="company-id" type="text" maxlength="80">
+          <label for="company-environment" data-text="companyEnvironment"></label>
+          <input id="company-environment" type="text" maxlength="100">
+          <div class="tools">
+            <button type="button" id="company-run" data-text="companyRun"></button>
+            <button type="button" id="company-export" data-text="companyExport" hidden></button>
+          </div>
+          <p id="company-status" role="status"></p>
+        </details>
+      </details>
+    </details>
+  </main>
+  <form id="compose">
+    <details id="preview" hidden>
+      <summary data-text="evidencePreview"></summary>
+      <textarea id="evidence" rows="4" maxlength="20000" data-label="evidencePreview"></textarea>
+      <img id="design-attached" data-alt="designReference" hidden>
+      <p id="design-frame-attached" data-text="designFrameAttached" hidden></p>
+      <button type="button" id="clear" data-text="clear"></button>
+    </details>
+    <p id="status" role="status"></p>
+    <label for="question" class="visually-hidden" data-text="question"></label>
+    <textarea id="question" rows="3" maxlength="4000" required data-placeholder="question"></textarea>
+    <section id="plan" hidden>
+      <p data-text="planReview"></p>
+      <dl id="plan-rows"></dl>
+      <div class="tools">
+        <button type="button" id="plan-apply" data-text="planApply"></button>
+        <button type="button" id="plan-discard" data-text="planDiscard"></button>
+      </div>
+    </section>
+    <div class="composer-actions">
+      <button type="submit" id="plan-request" data-text="planRequest"></button>
+      <button type="submit" id="send" data-text="send"></button>
+    </div>
+  </form>
+  <script type="module" src="panel.js"></script>
+</body>
+</html>

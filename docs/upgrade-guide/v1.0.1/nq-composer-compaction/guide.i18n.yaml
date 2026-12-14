@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v1.0.1/nq-composer-compaction/guide.md
+/:
+  en: 2daeb2e6ace3081c
+  zh: 57625192808a044f
+/manual-context-compaction-in-the-composer:
+  en: 12c17a916e384d3a
+  zh: cd5b8a67f270954e
+/manual-context-compaction-in-the-composer/change:
+  en: 7e3ab677c45d9e60
+  zh: 7964183b046371e1
+/manual-context-compaction-in-the-composer/migration:
+  en: 4c1f642087cf8686
+  zh: cc271bfe3a243fd3

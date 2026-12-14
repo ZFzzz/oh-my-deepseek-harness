@@ -1,0 +1,213 @@
+# NQ web profile with local project memory and prompt-cache diagnostics.
+- insert:
+    - id: storage-sqlite
+      name: '@deepseek-ai/dsh-storage-sqlite'
+      config:
+        path: !!js dshHomePath('storages', 'nq-memory.sqlite')
+        journalMode: wal
+    - id: nq-memory
+      name: '@deepseek-ai/dsh-nq-memory'
+      config:
+        defaultOwner: local
+        defaultChannel: web
+        shortTermTtlDays: 14
+        maxRecords: 5000
+        contextRecords: 6
+        contextMaxChars: 3600
+        snapshotMode: project-hybrid
+        autoConsolidate: true
+        decayDays: 60
+        purgeArchivedDays: 30
+        autoExtractDailyTokenBudget: 120000
+        autoExtractIdleMs: 6000
+    - id: nq-cache-guard
+      name: '@deepseek-ai/dsh-nq-cache-guard'
+    # Built-in document workbench: Excel/Word/PPT/PDF read, create, edit, convert.
+    - id: nq-docs
+      name: '@deepseek-ai/dsh-nq-docs'
+    # ClawHub skill store: search, static vetting, confirmed install into the
+    # managed skill root; the store never executes downloaded content.
+    - id: nq-skill-store
+      name: '@deepseek-ai/dsh-nq-skill-store'
+    - id: nq-bundled-skills
+      name: '@deepseek-ai/dsh-skill-filesystem'
+      config:
+        providerName: nq-bundled
+        includeDefaultRoots: false
+        bundledSkillDir: !!js process.getBuiltinModule('node:path').join(process.getBuiltinModule('node:path').dirname(process.getBuiltinModule('node:module').createRequire(baseUrl).resolve('@deepseek-ai/dsh-agent-preset/package.json')), 'skills')
+    # Browser roster row: the memory center main panel over the nqMemory
+    # Remote the host row above mounts. The modules node half scans dsh.client
+    # packages into the boot manifest; access gating hides the entry when the
+    # Peer may not read the catalog.
+    - id: ui-memory-center
+      name: '@deepseek-ai/dsh-client-ui-memory-center'
+    # Skill store main panel over the nqSkillStore Remote mounted above.
+    - id: ui-code-review
+      name: '@deepseek-ai/dsh-client-ui-code-review-local'
+    # Decentralized P2P chat: Mode A (LAN auto-discovery + direct local signaling),
+    # Mode B (cross-network serverless Offer/Answer codes + optional wss:// signaling),
+    # E2EE group chat, and 100 MiB P2P file/image transfers.
+    - id: nq-peer-chat
+      name: '@deepseek-ai/dsh-nq-peer-chat'
+    # Local document directory knowledge base: SQLite FTS5 + Chinese Bigram,
+    # recursive fs.watch auto-sync, and optional Embedding hybrid search.
+    - id: nq-kb
+      name: '@deepseek-ai/dsh-nq-kb'
+    # Safe self-configuration tool (`nq_self_config`) with whitelist, automatic
+    # pre-write snapshots, post-write health verification, and one-click rollback.
+    - id: nq-self-config
+      name: '@deepseek-ai/dsh-nq-web'
+    - id: ui-skill-store
+      name: '@deepseek-ai/dsh-client-ui-skill-store'
+      disabled: true
+    # DSH Market：内置官方插件索引（dsh-market:official）+ 用户自定义索引源。
+    # Host 服务需要 profile（设置与详情缓存目录），无 profile 时不挂载。
+    - id: plugin-market
+      name: '@deepseek-ai/dsh-plugin-market'
+      disabled: !!js "!ctx.get('profileContext')"
+    # 「发现」页签：暂时隐藏。
+    - id: ui-plugin-market
+      name: '@deepseek-ai/dsh-client-ui-plugin-market'
+      disabled: true
+    # B3 全局搜索：与 optional-session-search 可选 bundle 相同的行 id 挂载，
+    # 默认开启。隔离的 sessionQuery 提供者持有惰性 :memory: 全文索引，首次
+    # 搜索才打开；五个只读工具注册进全局工具层，所有 preset 可见。在插件
+    # 管理器再启用同名可选 bundle 时按 id 合并（后层覆盖），不会重复挂载；
+    # 要关闭本默认挂载，用 profile patch 覆盖 `optional-session-search` 的
+    # disabled: true。
+    - id: optional-session-search
+      name: cordis:group
+      group: true
+      isolate:
+        sessionQuery: true
+      config:
+        - id: optional-session-query-sqlite
+          name: '@deepseek-ai/dsh-session-query-sqlite'
+          config:
+            path: !!js dshHomePath('indexes', 'session-query.sqlite')
+            openAt: first-search
+        - id: optional-tool-session-query
+          name: '@deepseek-ai/dsh-tool-session-query'
+    # B3 自动标题：随每条新的人类消息刷新会话标题（all-prompts 策略）。
+    # 省略 provider/model，标题生成继承当前会话每次主请求的模型路由。
+    # 下方 session-title-llm 覆盖停用基座的首条消息标题提供者。
+    - id: optional-session-title-all-prompts
+      name: '@deepseek-ai/dsh-session-title-all-prompts-llm'
+      config:
+        targetWords: 5
+        targetCjkCharacters: 10
+        maxInputBytes: 4096
+        maxOutputTokens: 64
+        timeoutMs: 60000
+    # Playwright MCP 伴随浏览器引擎：与默认 agent-browser 协同工作。
+    # agent-browser 负责日常快速浏览与常规交互，Playwright MCP 负责复杂 iframe/Shadow DOM、
+    # 文件上传下载、网络/控制台诊断，以及通过 DSH_PLAYWRIGHT_CDP_ENDPOINT 接管本机已登录 Chrome。
+    - id: browser-use-playwright-mcp
+      name: '@deepseek-ai/dsh-experimental-browser-use-playwright-mcp'
+      config:
+        mode: launch
+        headless: true
+        coexist: true
+    # B5/D4 用量看板：会话侧栏「统计」页，逐轮/逐步展示上下文与输出 token、
+    # 缓存命中率、首 token 延迟、模型/工具耗时与输出速度；host 侧
+    # session-stats 投影已由 web-app 层挂载。
+    - id: ui-stats
+      name: '@deepseek-ai/dsh-experimental-client-ui-stats'
+    # REA 逆向工程集成：默认关闭（双用途工具，仅限合法授权分析）。
+    # 启用后注册内置 reverse-engineer-anything 技能，并经 npx 拉起锁定版本的
+    # rea-agents MCP 服务器；首次启用使用会下载 npm 发行版。
+    - id: nq-rea
+      name: '@deepseek-ai/dsh-nq-rea'
+      config:
+        enabled: false
+
+# Route NQ memory domains to SQLite (WAL) while leaving existing domains on JSON.
+- id: storage-domain
+  config:
+    backend: json
+    routes:
+      nq_memory: sqlite
+      nq_memory_project_policy: sqlite
+      nq_memory_automation: sqlite
+
+# B3 自动标题：停用基座的首条消息标题提供者，由上方 all-prompts 提供者接管。
+- id: session-title-llm
+  disabled: true
+
+# ── NQ defaults over the shipped web composition ────────────────────────────
+# The registry default selects the NQ preset declared in presets/nq-standard.patch.yml;
+# the permission table keeps the base knob bundles and adds Chinese display text.
+- id: agent-preset-registry
+  config:
+    default: nq-standard
+
+# Retire redundant upstream presets in Nous·Quest deployments (keep nq-standard as default).
+- id: preset-standard
+  disabled: true
+- id: preset-ptc
+  disabled: true
+- id: preset-minimal
+  disabled: true
+- id: preset-cordis
+  disabled: true
+
+- id: permission
+  config:
+    presets:
+      read-only:
+        sandbox: read-only
+        approval: ask
+        name: 只读
+        description: 只读检查；任何写入都需要批准。
+      workspace-write:
+        sandbox: workspace-write
+        approval: ask
+        name: 工作区写入
+        description: 可在工作区与允许的临时目录内写入；更大范围的操作需要批准。
+      danger-full-access:
+        sandbox: danger-full-access
+        approval: never
+        name: 完全访问
+        description: 完整文件访问，不再弹出批准提示；仅在可信环境使用。
+    defaultPreset: workspace-write
+
+# Keep delivery alerts and retire the built-in daily inspection.
+# C3 失败告警：failureAlerts 看门狗周期扫描 Schedule 目录，对超时未确认投递
+# 的任务聚合告警（每任务冷却防刷屏）。gateway.target 留空 = 仅写宿主日志；
+# 填入通知网关 URL 后与 nq-notify-me 相同约定推送（JSON {title, body, type}，
+# credentialsFile 指向 {user,password} 或 {authorization} 的 0600 JSON 文件）。
+- insert:
+    - id: nq-heartbeat
+      name: '@deepseek-ai/dsh-nq-heartbeat'
+      config:
+        enabled: false
+        failureAlerts:
+          enabled: true
+          gateway:
+            target: ''
+            credentialsFile: ''
+            headers: {}
+
+- id: ui-settings-models
+  config:
+    welcomeNotice: false
+    credentialOnboarding: false
+    setupWizard: false
+
+- id: schedule
+  config:
+    userCreatedOnly: false
+
+- id: ui-chat
+  config:
+    compactionThresholdPercent: 90
+
+# 暂时隐藏侧边栏与设置中的技能商店、插件管理与发现入口。
+- id: ui-plugin-manager
+  disabled: true
+
+- id: ui-settings-plugins
+  disabled: true
+
+- id: ui-settings-plugin-inventory
+  disabled: true

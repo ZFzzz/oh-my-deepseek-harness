@@ -1,0 +1,10 @@
+--- a/src/ReportTask.java
++++ b/src/ReportTask.java
+@@ -3,6 +3,6 @@
+ 
+ record ReportTask(Executor executor, Consumer<String> publish) {
+     void complete(String report) {
+-        publish.accept(report);
++        executor.execute(() -> publish.accept(report));
+     }
+ }

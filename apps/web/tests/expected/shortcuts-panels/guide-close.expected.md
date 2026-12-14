@@ -1,0 +1,11 @@
+- tablist:
+  - tab "Tools" [selected]
+  - button "Split"
+  - button "Exit fullscreen"
+  - button "Collapse right sidebar"
+- button "Workspace files Browse files in this session's workspace"
+- button "Manual terminal Run commands in the Session workspace"
+- button "Choose shell"
+- button "Background jobs View output from background commands"
+- button "Browser Browse web pages"
+- button "More tools"

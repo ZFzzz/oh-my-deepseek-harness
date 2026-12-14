@@ -1,0 +1,3 @@
+请审查 change.diff，只使用本目录的 context/ 和补丁。context/base/ 是变更前的文件，context/brief.md 是可见的使用背景。不要查外部仓库或推断未给出的接口保证。
+
+仅返回一个 JSON 对象，五个必需字段：findings、questions、conventions、coverage、gaps。findings 项必须含 path、line、side、severity、title、trigger、impact、evidence、verification；path 是不带 a/、b/ 的仓库相对路径，line 是补丁 hunk 中对应侧的实际源文件行号（从 1 起），side 为 new 或 old，severity 为 P0、P1、P2 或 P3，verification 为 source 或 observed，其余字段为非空字符串。P0 为普遍发生且阻断核心功能或导致严重损失，P1 为特定现实条件下的严重错误，P2 为其他功能错误，P3 为轻微但可证实的缺陷。只报告本次变更引入或重新引入的问题；定位到能解释问题的最小位置。证据不足时不要断言缺陷；questions 项含 path 和具体待确认的 question。conventions 项含 path、line、rule、source、deviation；gaps 为字符串数组。coverage 是对象，含 mode（patch）、target（输入名）、state（complete/partial/stale/unavailable）、reviewed 和 skipped（均为路径数组）。不得把未执行的验证写成已执行。

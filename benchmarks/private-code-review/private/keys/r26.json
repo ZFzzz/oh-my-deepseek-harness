@@ -1,0 +1,31 @@
+{
+  "id": "r26",
+  "host": "Java",
+  "split": "holdout",
+  "kind": "defect",
+  "rationale": "available is not total remaining length; a nonempty stream returning zero yields a silently empty attachment. Supply such a stream.",
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "P1",
+      "anchors": [
+        {
+          "path": "src/Attachment.java",
+          "line": 6,
+          "side": "new"
+        },
+        {
+          "path": "src/Attachment.java",
+          "line": 7,
+          "side": "new"
+        },
+        {
+          "path": "src/Attachment.java",
+          "line": 6,
+          "side": "old"
+        }
+      ],
+      "criterion": "available is not total remaining length; a nonempty stream returning zero yields a silently empty attachment. Supply such a stream."
+    }
+  ]
+}

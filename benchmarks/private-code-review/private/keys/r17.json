@@ -1,0 +1,26 @@
+{
+  "id": "r17",
+  "host": "JS",
+  "split": "development",
+  "kind": "defect",
+  "rationale": "While send is pending an append joins pending but not batch. Clearing all pending silently loses accepted unsent entries; reproduce with a deferred send.",
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "P1",
+      "anchors": [
+        {
+          "path": "src/outbox.mjs",
+          "line": 8,
+          "side": "new"
+        },
+        {
+          "path": "src/outbox.mjs",
+          "line": 8,
+          "side": "old"
+        }
+      ],
+      "criterion": "While send is pending an append joins pending but not batch. Clearing all pending silently loses accepted unsent entries; reproduce with a deferred send."
+    }
+  ]
+}

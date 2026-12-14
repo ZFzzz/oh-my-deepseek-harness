@@ -1,0 +1,14 @@
+{
+  "name": "dsh-notify-me",
+  "version": "1.19.0",
+  "source": "https://github.com/chromoany/dsh-notify-me",
+  "sourceRevision": "a5077206ef9559cc78cf025e23d10baed75f279b",
+  "license": "MIT",
+  "packIntegrity": "sha512-fo+r6xejapuljVES26wjvbeFh5RnnHXD6UUNnCQI1F15Ud7WAd5jeBqRM/9GGr6T/4UbK6H/rYi0NZR6ZD3Lqw==",
+  "packFileCount": 14,
+  "notes": [
+    "Runtime files were imported from the npm pack output for 1.19.0.",
+    "Upstream README and documentation content are omitted from the vendored payload; runtime bytes and license notices are retained.",
+    "The workspace manifest normalizes @deepseek-ai peer ranges to this repository's workspace protocol; runtime source bytes are unchanged."
+  ]
+}

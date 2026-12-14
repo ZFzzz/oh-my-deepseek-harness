@@ -1,0 +1,34 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/client-ui-pic-rope/README.md
+/:
+  en: 4c5f5e5dac2dd809
+  zh: 862378f5e7bbd6ca
+/deepseek-ai-dsh-client-ui-pic-rope:
+  en: 8ed16062c92e103c
+  zh: 5b58bf6113d93488
+/deepseek-ai-dsh-client-ui-pic-rope/summary:
+  en: 96bc31d20a462d90
+  zh: d10d8897f59427c1
+/deepseek-ai-dsh-client-ui-pic-rope/table-of-contents:
+  en: 76368b6b1da79c80
+  zh: 577bc812458ce0c0
+/deepseek-ai-dsh-client-ui-pic-rope/use-this-package:
+  en: 1c0555e33ad64331
+  zh: f263eabe16d767be
+/deepseek-ai-dsh-client-ui-pic-rope/understand-the-implementation:
+  en: 7c1013381170ef46
+  zh: 9232fbd554042d8a
+/deepseek-ai-dsh-client-ui-pic-rope/model-experience:
+  en: 5d6653f681711e84
+  zh: c5381d5b0abc27a7
+/deepseek-ai-dsh-client-ui-pic-rope/model-experience/kv-cache-effect:
+  en: 52f7dbb983ea0cad
+  zh: 6cce94073413113d
+/deepseek-ai-dsh-client-ui-pic-rope/known-limitations-and-deferred-work:
+  en: c631acffee5b245a
+  zh: 169c996f64206bb7
+/deepseek-ai-dsh-client-ui-pic-rope/known-limitations-and-deferred-work/dev-note:
+  en: 00421fa1f7a9f03b
+  zh: 3da5e8429497eb10

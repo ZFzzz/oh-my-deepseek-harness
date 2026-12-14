@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "スペックモード",
+    "description": "セッション単位のスペックモード。有効にすると、プロジェクトの GitHub Spec Kit の /speckit-* スキルが利用できます。"
+  }
+}

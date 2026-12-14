@@ -1,0 +1,17 @@
+--- a/server/Progress.java
++++ b/server/Progress.java
+@@ -1,5 +1,5 @@
+ final class Progress {
+     static double seconds(long positionMs) {
+-        return positionMs / 1000.0;
++        return positionMs / 1000;
+     }
+ }
+--- a/web/seek.mjs
++++ b/web/seek.mjs
+@@ -1,3 +1,4 @@
+ export function cursorMs(seconds) {
+-  return Math.round(seconds * 1000);
++  const milliseconds = seconds * 1000;
++  return Math.round(milliseconds);
+ }

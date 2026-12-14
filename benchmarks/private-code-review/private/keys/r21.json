@@ -1,0 +1,8 @@
+{
+  "id": "r21",
+  "host": "JS",
+  "split": "holdout",
+  "kind": "insufficient",
+  "rationale": "Ask for the clock unit and intended cache lifetime. Longer caching is established; staleness versus requirements is not.",
+  "findings": []
+}

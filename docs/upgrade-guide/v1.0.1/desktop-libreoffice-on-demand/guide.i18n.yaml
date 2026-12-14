@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v1.0.1/desktop-libreoffice-on-demand/guide.md
+/:
+  en: f798c9aea3d7e120
+  zh: 428faa218b482446
+/desktop-libreoffice-engine-on-demand:
+  en: 6f97c19bbb4a5647
+  zh: 21180e4d214f06c7
+/desktop-libreoffice-engine-on-demand/change:
+  en: 1ff42bbec7543aa6
+  zh: ccd756996b280708
+/desktop-libreoffice-engine-on-demand/migration:
+  en: 88d1a14efea86bd3
+  zh: 5b916d51823d17e1

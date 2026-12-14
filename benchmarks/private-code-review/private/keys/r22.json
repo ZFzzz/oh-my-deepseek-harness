@@ -1,0 +1,31 @@
+{
+  "id": "r22",
+  "host": "Flutter",
+  "split": "development",
+  "kind": "defect",
+  "rationale": "Mutating and setting back the identical list does not notify ValueNotifier listeners; append changes data but leaves listening UI stale. Count listener calls.",
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "P2",
+      "anchors": [
+        {
+          "path": "lib/cart_state.dart",
+          "line": 8,
+          "side": "new"
+        },
+        {
+          "path": "lib/cart_state.dart",
+          "line": 9,
+          "side": "new"
+        },
+        {
+          "path": "lib/cart_state.dart",
+          "line": 7,
+          "side": "old"
+        }
+      ],
+      "criterion": "Mutating and setting back the identical list does not notify ValueNotifier listeners; append changes data but leaves listening UI stale. Count listener calls."
+    }
+  ]
+}

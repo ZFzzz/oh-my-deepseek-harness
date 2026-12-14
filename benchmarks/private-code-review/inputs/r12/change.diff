@@ -1,0 +1,13 @@
+--- a/lib/title_field.dart
++++ b/lib/title_field.dart
+@@ -14,5 +14,9 @@
+     super.dispose();
+   }
+   @override
+-  Widget build(BuildContext context) => TextField(controller: controller);
++  Widget build(BuildContext context) {
++    final mode = Theme.of(context).brightness;
++    if (mode == Brightness.dark) controller.clear();
++    return TextField(controller: controller);
++  }
+ }

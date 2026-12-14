@@ -1,0 +1,91 @@
+# Bilingual-pair consistency record for 2026-12-02-nianqi-peer-chat-design.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/superpowers/specs/2026-12-02-nianqi-peer-chat-design.md
+/nianqi-peer-chat-design:
+  en: 6ba3e3eb81e9c994
+  zh: 6ee887b6a2919e68
+/nianqi-peer-chat-design/1-product-goals:
+  en: 97bb24b657a7c9cb
+  zh: f3e3891da1775b2a
+/nianqi-peer-chat-design/2-entry-points-and-actions:
+  en: dd57ce6872d13179
+  zh: 09ec204b9ba9c048
+/nianqi-peer-chat-design/2-entry-points-and-actions/a-complete-use-case:
+  en: de415bcef8fa4fe8
+  zh: f2d886c033a8361e
+/nianqi-peer-chat-design/3-device-pairing-and-connectivity:
+  en: 9db358ff5b2f60dd
+  zh: 216891ec133ccf91
+/nianqi-peer-chat-design/3-device-pairing-and-connectivity/connection-options:
+  en: 6bd7dc8cf10be310
+  zh: 2e9b082e6fb62c93
+/nianqi-peer-chat-design/3-device-pairing-and-connectivity/presence-and-failure-states:
+  en: b8d3799f93bc89de
+  zh: 90d43367109c9b73
+/nianqi-peer-chat-design/4-images-and-files:
+  en: 9f195324011ba4b8
+  zh: 5a1533e6bb475f1f
+/nianqi-peer-chat-design/5-asking-the-other-party-s-model:
+  en: 9786f8d4327a9b96
+  zh: 87415379bc29e43d
+/nianqi-peer-chat-design/5-asking-the-other-party-s-model/open-a-model:
+  en: 0fda3ed85a4e383c
+  zh: 0e3beb5acf6e7975
+/nianqi-peer-chat-design/5-asking-the-other-party-s-model/calls-and-input-scope:
+  en: 3cb1dc9762038b05
+  zh: f3858c8be17a8f7e
+/nianqi-peer-chat-design/5-asking-the-other-party-s-model/assign-tasks-to-the-other-party-s-agent:
+  en: bd4b57044b960e0b
+  zh: d93a3670d0e4e859
+/nianqi-peer-chat-design/6-two-model-discussion:
+  en: 6496b6d69d0bbb97
+  zh: 47e25df8ab99dc4a
+/nianqi-peer-chat-design/7-layers-storage-and-message-protocol:
+  en: 72d6fd75e8148b72
+  zh: 2bc6052874271160
+/nianqi-peer-chat-design/8-relationship-with-the-collaboration-room:
+  en: 82d2896fe47df979
+  zh: 1818b445f16daa5f
+/nianqi-peer-chat-design/9-group-chat:
+  en: 892aa68c64326d57
+  zh: 5873c421851d0fee
+/nianqi-peer-chat-design/9-group-chat/joining-and-speaking:
+  en: 9209fa0a2d9f7085
+  zh: e4176b25bf4b10d3
+/nianqi-peer-chat-design/9-group-chat/sending-to-multiple-devices:
+  en: 3b5ea0a1e9d9cf4c
+  zh: cb34a890ab3ac309
+/nianqi-peer-chat-design/9-group-chat/membership-changes-and-revocation:
+  en: 441ea4952afad896
+  zh: e1a9f8cc47e8f0da
+/nianqi-peer-chat-design/10-chat-plugin-and-external-agents:
+  en: c320e89e9590f640
+  zh: 023d2f554aeb1902
+/nianqi-peer-chat-design/10-chat-plugin-and-external-agents/installation-and-use:
+  en: a1f1b8a2f8f3a3dd
+  zh: 8c96627dd4fc1d74
+/nianqi-peer-chat-design/10-chat-plugin-and-external-agents/integration-methods:
+  en: 02f2456b3de9a1b2
+  zh: 87dbac99358640e3
+/nianqi-peer-chat-design/10-chat-plugin-and-external-agents/interface-and-authorization:
+  en: 9e1d77ff40708ff8
+  zh: e67ebdfd0b7cc3a7
+/nianqi-peer-chat-design/11-deployment-security-and-compliance:
+  en: e5f29d92b9227e5f
+  zh: 06aa62578085a7cb
+/nianqi-peer-chat-design/11-deployment-security-and-compliance/deployment-modes:
+  en: 2d30c4bdab62d413
+  zh: f6575c18466ef4d7
+/nianqi-peer-chat-design/11-deployment-security-and-compliance/external-access-and-egress-controls:
+  en: a739dc475bff11e1
+  zh: 937ea8bbffcd931c
+/nianqi-peer-chat-design/11-deployment-security-and-compliance/permissions-retention-and-audit:
+  en: f21a267e99524ba8
+  zh: a1237aa0102e4cc5
+/nianqi-peer-chat-design/11-deployment-security-and-compliance/private-network-acceptance:
+  en: e077deb317312ad6
+  zh: 46319f80e3b677d2
+/nianqi-peer-chat-design/12-implementation-order-and-acceptance:
+  en: b8e2b5dac77a8b23
+  zh: d0a7da167f2976e2

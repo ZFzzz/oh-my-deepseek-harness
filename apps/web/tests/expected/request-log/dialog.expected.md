@@ -1,0 +1,28 @@
+- dialog "Request log":
+  - banner:
+    - heading "Request log" [level=2]
+    - button "Close"
+  - textbox "Search dates, turns, tools, models, error codes, or request IDs":
+    - /placeholder: Search request log
+    - text: tool_calls
+  - checkbox "Failures only" [checked]
+  - text: Failures only
+  - button "Export loaded results"
+  - list:
+    - listitem:
+      - heading "Uncommitted attempt" [level=3]
+      - text: Failed
+      - time: {{event time}}
+      - text: deepseek-official / deepseek-v4-flash Turn 1 Step 2
+      - code: INVALID_TOOL_STREAM
+      - paragraph: The streamed tool arguments were incomplete or invalid. No tools from this response ran.
+      - group:
+        - text: Diagnostics
+        - list:
+          - listitem: "Event #21"
+          - listitem: Context window 128000 tokens
+          - listitem: "Transport: streaming"
+          - listitem: "Upstream finish reason: tool_calls"
+          - listitem: "Requested output limit: 4096 tokens"
+          - listitem: "Tool arguments: 2 segments, 54 characters"
+  - text: Session ID request-log-test

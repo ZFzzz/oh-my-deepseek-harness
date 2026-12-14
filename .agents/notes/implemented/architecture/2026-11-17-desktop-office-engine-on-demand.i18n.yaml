@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-11-17-desktop-office-engine-on-demand.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-11-17-desktop-office-engine-on-demand.md
+/agent-note-desktop-libreoffice-engine-on-demand:
+  en: 1b31be92932cfd8d
+  zh: 0ede70594ec31885
+/agent-note-desktop-libreoffice-engine-on-demand/problem:
+  en: 86d0a57513cbaabf
+  zh: b392d00f50139bcf
+/agent-note-desktop-libreoffice-engine-on-demand/decision:
+  en: 539d5cb42954f025
+  zh: 1aeb2da8f2cd6fef
+/agent-note-desktop-libreoffice-engine-on-demand/alternatives-considered:
+  en: a2918c2fd317c5d4
+  zh: 32b069482d1d0be3
+/agent-note-desktop-libreoffice-engine-on-demand/consequences:
+  en: 5d19cde0e692d982
+  zh: dcf08cc2a6f9bf68

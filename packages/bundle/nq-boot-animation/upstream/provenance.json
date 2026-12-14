@@ -1,0 +1,10 @@
+{
+  "name": "dsh-boot-animation",
+  "version": "0.4.4",
+  "source": "https://github.com/NativeDog1/dsh-boot-animation",
+  "license": "BSD-3-Clause",
+  "notes": [
+    "Runtime payload copied from the upstream repository at the pinned source.",
+    "Workspace manifest normalizes @deepseek-ai peer ranges to workspace protocol and drops upstream lifecycle scripts."
+  ]
+}

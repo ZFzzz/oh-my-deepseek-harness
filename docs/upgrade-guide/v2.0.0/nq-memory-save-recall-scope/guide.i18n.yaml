@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v2.0.0/nq-memory-save-recall-scope/guide.md
+/:
+  en: 9e1c15ddaf6080d8
+  zh: e4c38734459b2b3e
+/assign-memory-recall-scope-explicitly-on-nqmemory-save:
+  en: f08cc1909be9bba7
+  zh: 65b664b2c538655c
+/assign-memory-recall-scope-explicitly-on-nqmemory-save/change:
+  en: 3fce2083eb3b5e5e
+  zh: 84f6c5a72e7369d6
+/assign-memory-recall-scope-explicitly-on-nqmemory-save/migration:
+  en: 81a4d3e97e6daa7a
+  zh: 71b098658198623b

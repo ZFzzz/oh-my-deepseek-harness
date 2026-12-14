@@ -1,0 +1,43 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/storage/data-safety/README.md
+/:
+  en: 392203ee505e52f2
+  zh: e688594f0d1db049
+/deepseek-ai-dsh-data-safety:
+  en: cef378917f9a00b9
+  zh: e670fa65cef093b2
+/deepseek-ai-dsh-data-safety/summary:
+  en: 0e0f0fe3cf50db94
+  zh: 18e7485a3fe8bb9b
+/deepseek-ai-dsh-data-safety/table-of-contents:
+  en: 76368b6b1da79c80
+  zh: 226b1d982ff6415a
+/deepseek-ai-dsh-data-safety/use-this-package:
+  en: 028a519712ff51f4
+  zh: d33d47b5df3dfd1c
+/deepseek-ai-dsh-data-safety/use-this-package/minimal-configuration:
+  en: 0c65402708b17fa6
+  zh: c065b804c846458e
+/deepseek-ai-dsh-data-safety/use-this-package/backup-layers:
+  en: a1ddd91ea3debf97
+  zh: d43c8ddb62cf6f21
+/deepseek-ai-dsh-data-safety/use-this-package/safety-model:
+  en: 3bef3699a9b9dcbb
+  zh: 54b7be95affda77d
+/deepseek-ai-dsh-data-safety/use-this-package/api-types:
+  en: 387fab6640398748
+  zh: b3ea8e353e2ee6be
+/deepseek-ai-dsh-data-safety/understand-the-implementation:
+  en: 1375b880a7383599
+  zh: b818ff78e082d11e
+/deepseek-ai-dsh-data-safety/model-experience:
+  en: 94d30ca1a99b119e
+  zh: a6603333cf0fb77e
+/deepseek-ai-dsh-data-safety/known-limitations-and-deferred-work:
+  en: b830f9db79d7af43
+  zh: b55f5f056f41d015
+/deepseek-ai-dsh-data-safety/known-limitations-and-deferred-work/dev-note:
+  en: a9fb43003c9b049e
+  zh: 01ca48628f3a8fb6

@@ -1,0 +1,171 @@
+/**
+ * `pic.rope` namespace dictionaries: the image clipboard page with a built-in
+ * screenshot crop tool, clipboard copy, drag-out, and multi-select deletion.
+ * Simplified Chinese is the key-set source of truth.
+ * @module @deepseek-ai/dsh-client-ui-pic-rope/client/locales
+ */
+
+/** Dictionary namespace owned by this plugin. */
+export const NS = 'pic.rope'
+
+/** Simplified Chinese dictionary (the key-set source of truth). */
+export const zh = {
+  'panel': '图绳',
+  'title': '图绳',
+  'subtitle': '截图、粘贴或导入图片；截取后可框选裁剪，图片会自动复制并放入图绳。',
+  'header.capture': '截图',
+  'header.import': '导入',
+  'header.clear': '清空',
+  'list.loading': '正在加载图绳…',
+  'list.error': '无法加载图绳。',
+  'list.retry': '重试',
+  'gallery.empty': '图绳还是空的。截图、粘贴或导入图片，它们会按最新时间排在这里。',
+  'gallery.hint': '提示：在本页按 Ctrl+V / ⌘V 粘贴截图，或把图片文件拖进来。',
+  'gallery.count': '{count} 张图片',
+  'import.pending': '正在导入…',
+  'import.unsupported': '仅支持 PNG、JPEG、WebP、GIF 图片。',
+  'capture.pending': '正在截取…',
+  'capture.denied': '屏幕共享被拒绝或取消，未截取任何画面。',
+  'capture.error': '截取屏幕失败，请重试。',
+  'capture.overlay': '框选截图区域',
+  'capture.frameAlt': '待裁剪的屏幕画面',
+  'capture.hint': '拖动鼠标框选区域；Enter 或单击确认，Esc 取消。',
+  'capture.size': '{width} × {height} 像素',
+  'capture.noSelection': '尚未选择区域',
+  'capture.confirm': '裁剪并放入图绳',
+  'capture.cancel': '取消',
+  'capture.copied': '已复制并放入图绳',
+  'card.copy': '复制',
+  'card.delete': '删除',
+  'card.select': '选择 {name}',
+  'card.loading': '加载中…',
+  'card.error': '图片加载失败',
+  'image.alt': '图片 {name}',
+  'image.dimensionsUnknown': '尺寸未知',
+  'selection.count': '已选 {count} 张',
+  'selection.clear': '取消选择',
+  'batch.delete': '删除所选',
+  'batch.confirmTitle': '删除所选图片？',
+  'batch.confirmBody': '将删除 {count} 张图片及其文件，此操作不可撤销。',
+  'batch.confirm': '删除',
+  'batch.cancel': '取消',
+  'batch.error': '批量删除失败，请重试。',
+  'delete.confirmTitle': '删除这张图片？',
+  'delete.confirmBody': '删除后不可撤销；图片文件会一并移除。',
+  'delete.confirm': '删除',
+  'delete.cancel': '取消',
+  'delete.error': '删除失败，请重试。',
+  'clear.confirmTitle': '清空图绳？',
+  'clear.confirmBody': '将删除全部 {count} 张图片及其文件，此操作不可撤销。',
+  'clear.confirm': '清空',
+  'clear.cancel': '取消',
+  'clear.error': '清空失败，请重试。',
+  'clear.done': '图绳已清空。',
+  'clear.empty': '图绳已经是空的。',
+  'preview.dialog': '图片预览',
+  'preview.close': '关闭预览',
+  'copy.done': '已复制图片到剪贴板。',
+  'copy.error': '复制图片失败，图片已保存在图绳中。',
+  'time.now': '刚刚',
+  'time.minutes': '{count} 分钟前',
+  'time.hours': '{count} 小时前',
+  'time.days': '{count} 天前',
+  'time.months': '{count} 个月前',
+  'time.years': '{count} 年前',
+  'add.error.invalid-image': '图片数据无效，未保存。',
+  'add.error.invalid-label': '标签过长，未保存。',
+  'add.error.too-many-items': '图片已达上限，请先删除一些。',
+  'add.error.image-too-large': '图片超过单张大小上限。',
+  'add.error.storage-full': '存储空间已满，请先删除一些图片。',
+  'add.error.io-error': '保存失败，请重试。',
+  'add.error.transport': '连接失败，请重试。',
+} as const
+
+/** Key domain of the picture rope namespace. */
+export type PicRopeKey = keyof typeof zh
+
+/** English dictionary, key-identical to the Chinese source of truth. */
+export const en: Record<PicRopeKey, string> = {
+  'panel': 'Picture rope',
+  'title': 'Picture rope',
+  'subtitle': 'Capture, paste, or import images. Crop a capture, and it is copied and added to the rope automatically.',
+  'header.capture': 'Capture',
+  'header.import': 'Import',
+  'header.clear': 'Clear',
+  'list.loading': 'Loading the picture rope…',
+  'list.error': 'Could not load the picture rope.',
+  'list.retry': 'Retry',
+  'gallery.empty': 'The rope is empty. Capture, paste, or import images and they appear here newest first.',
+  'gallery.hint': 'Tip: press Ctrl+V / ⌘V on this page to paste a screenshot, or drop image files here.',
+  'gallery.count': '{count} images',
+  'import.pending': 'Importing…',
+  'import.unsupported': 'Only PNG, JPEG, WebP, and GIF images are supported.',
+  'capture.pending': 'Capturing…',
+  'capture.denied': 'Screen sharing was denied or cancelled; nothing was captured.',
+  'capture.error': 'Screen capture failed; try again.',
+  'capture.overlay': 'Select a capture region',
+  'capture.frameAlt': 'Screen frame to crop',
+  'capture.hint': 'Drag to select a region; press Enter or click to confirm, Escape to cancel.',
+  'capture.size': '{width} × {height} px',
+  'capture.noSelection': 'No region selected',
+  'capture.confirm': 'Crop and add to rope',
+  'capture.cancel': 'Cancel',
+  'capture.copied': 'Copied and added to the picture rope',
+  'card.copy': 'Copy',
+  'card.delete': 'Delete',
+  'card.select': 'Select {name}',
+  'card.loading': 'Loading…',
+  'card.error': 'Image failed to load',
+  'image.alt': 'Image {name}',
+  'image.dimensionsUnknown': 'Dimensions unknown',
+  'selection.count': '{count} selected',
+  'selection.clear': 'Clear selection',
+  'batch.delete': 'Delete selected',
+  'batch.confirmTitle': 'Delete the selected images?',
+  'batch.confirmBody': '{count} images and their files will be deleted. This cannot be undone.',
+  'batch.confirm': 'Delete',
+  'batch.cancel': 'Cancel',
+  'batch.error': 'Could not delete the selected images; try again.',
+  'delete.confirmTitle': 'Delete this image?',
+  'delete.confirmBody': 'This cannot be undone; the stored image file is removed too.',
+  'delete.confirm': 'Delete',
+  'delete.cancel': 'Cancel',
+  'delete.error': 'Could not delete; try again.',
+  'clear.confirmTitle': 'Clear the picture rope?',
+  'clear.confirmBody': 'All {count} images and their files will be deleted. This cannot be undone.',
+  'clear.confirm': 'Clear',
+  'clear.cancel': 'Cancel',
+  'clear.error': 'Could not clear the picture rope; try again.',
+  'clear.done': 'The picture rope was cleared.',
+  'clear.empty': 'The picture rope is already empty.',
+  'preview.dialog': 'Image preview',
+  'preview.close': 'Close preview',
+  'copy.done': 'Image copied to the clipboard.',
+  'copy.error': 'Could not copy the image; it is still saved in the rope.',
+  'time.now': 'Just now',
+  'time.minutes': '{count} min ago',
+  'time.hours': '{count} hr ago',
+  'time.days': '{count} d ago',
+  'time.months': '{count} mo ago',
+  'time.years': '{count} yr ago',
+  'add.error.invalid-image': 'Invalid image data; nothing was saved.',
+  'add.error.invalid-label': 'The label is too long; nothing was saved.',
+  'add.error.too-many-items': 'The image limit is reached; delete some images first.',
+  'add.error.image-too-large': 'The image exceeds the per-image size limit.',
+  'add.error.storage-full': 'Storage is full; delete some images first.',
+  'add.error.io-error': 'Could not save; try again.',
+  'add.error.transport': 'The connection failed; try again.',
+}
+
+/** Japanese dictionary; mirrors the English copy with the full key set. */
+export const ja = { ...en } satisfies Record<PicRopeKey, string>
+/** Spanish dictionary; mirrors the English copy with the full key set. */
+export const es = { ...en } satisfies Record<PicRopeKey, string>
+/** French dictionary; mirrors the English copy with the full key set. */
+export const fr = { ...en } satisfies Record<PicRopeKey, string>
+/** German dictionary; mirrors the English copy with the full key set. */
+export const de = { ...en } satisfies Record<PicRopeKey, string>
+/** Russian dictionary; mirrors the English copy with the full key set. */
+export const ru = { ...en } satisfies Record<PicRopeKey, string>
+/** Portuguese dictionary; mirrors the English copy with the full key set. */
+export const pt = { ...en } satisfies Record<PicRopeKey, string>

@@ -1,0 +1,24 @@
+- button "收起侧边栏"
+- button "新建会话"
+- navigation "全局面板":
+  - button "技能与插件"
+  - button "自动化任务"
+  - button "记忆中心"
+  - button "模型管理"
+- button "设置"
+- button "设置"
+- text: Nous·Quest
+- button "新建会话": 新会话
+- text: 工作区
+- button "搜索会话"
+- textbox "搜索会话名称"
+- button "视图选项"
+- button "添加工作区"
+- tree "会话": 暂无会话
+- banner
+- text: 一念既起，启程而行
+- button "选择工作区"
+- button "标准模式"
+- textbox "选择工作区"
+- button "添加文件或调用指令" [disabled]
+- button "发送消息" [disabled]

@@ -1,0 +1,83 @@
+<h2>三列布局的实现结构，选哪种？</h2>
+<p class="subtitle">第二列确定为“项目会话分组”。下面是不同改法对现有 DSH 架构的影响。</p>
+
+<div class="options">
+  <div class="option" data-choice="frame-rail" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>独立全局导航栏（推荐）</h3>
+      <p>在 AppFrame 增加固定的 56px 全局 rail；现有 SidebarRoot 只负责第二列，继续挂载 workspace/session 列表。职责清楚，后续扩展最好。</p>
+      <div class="mockup">
+        <div class="mockup-header">Target structure</div>
+        <div class="mockup-body" style="background:#212121;color:#ececec;">
+          <div style="display:flex;height:190px;gap:1px;border-radius:10px;overflow:hidden;">
+            <div style="width:54px;background:#171717;padding:10px 0;display:flex;flex-direction:column;align-items:center;gap:12px;">
+              <div style="width:24px;height:24px;border-radius:7px;background:#2f2f2f;"></div>
+              <div style="width:24px;height:24px;border-radius:7px;background:#2f2f2f;"></div>
+              <div style="width:24px;height:24px;border-radius:7px;background:#2f2f2f;"></div>
+              <div style="margin-top:auto;width:24px;height:24px;border-radius:7px;background:#2f2f2f;"></div>
+            </div>
+            <div style="width:230px;background:#1c1c1c;padding:12px;">
+              <div style="display:flex;justify-content:space-between;font-size:12px;font-weight:600;"><span>NQ Agent</span><span style="color:#8a8a8a;">▾</span></div>
+              <div style="margin-top:12px;background:#2f2f2f;border-radius:8px;padding:8px;font-size:11px;color:#d4d4d4;">+ 新聊天</div>
+              <div style="margin-top:14px;font-size:10px;color:#8a8a8a;">项目</div>
+              <div style="margin-top:8px;font-size:11px;color:#d4d4d4;">nqagent</div>
+              <div style="margin-top:5px;margin-left:10px;background:#333;border-radius:7px;padding:7px;font-size:11px;">界面改造方案</div>
+              <div style="margin-top:5px;margin-left:10px;font-size:11px;color:#b3b3b3;">插件内置清单</div>
+              <div style="margin-top:12px;font-size:11px;color:#d4d4d4;">deepseek-harness</div>
+              <div style="margin-top:5px;margin-left:10px;font-size:11px;color:#b3b3b3;">配置导出测试</div>
+            </div>
+            <div style="flex:1;background:#212121;padding:14px;display:flex;flex-direction:column;">
+              <div style="font-size:12px;font-weight:600;">界面改造方案</div>
+              <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;">
+                <div style="align-self:flex-end;max-width:72%;background:#2f2f2f;padding:10px;border-radius:12px;font-size:11px;">做成左侧导航 + 项目目录 + 对话框</div>
+                <div style="max-width:76%;margin-top:10px;font-size:11px;color:#d0d0d0;">可以把现有 workspace/session 分组放进第二列，并新增独立全局 rail。</div>
+              </div>
+              <div style="margin-top:14px;background:#2f2f2f;border-radius:18px;padding:11px;font-size:11px;color:#8a8a8a;">Message NQ Agent…</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="sidebar-internal-split" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>Sidebar 内部拆分</h3>
+      <p>不改 AppFrame，把 SidebarRoot 内部拆成左右两栏。改动面小，但导航、折叠、抽屉和顶部控件会挤进同一个组件。</p>
+      <div class="mockup">
+        <div class="mockup-header">Sidebar-local split</div>
+        <div class="mockup-body" style="background:#212121;color:#ececec;">
+          <div style="display:flex;height:190px;gap:1px;border-radius:10px;overflow:hidden;">
+            <div style="width:290px;background:#191919;display:flex;">
+              <div style="width:54px;padding:10px 0;display:flex;flex-direction:column;align-items:center;gap:12px;background:#141414;">
+                <div style="width:24px;height:24px;border-radius:7px;background:#2f2f2f;"></div>
+                <div style="width:24px;height:24px;border-radius:7px;background:#2f2f2f;"></div>
+              </div>
+              <div style="flex:1;padding:12px;font-size:11px;">Project sessions…</div>
+            </div>
+            <div style="flex:1;background:#212121;padding:14px;font-size:11px;">Conversation</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="overlay-shell" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>插件覆盖层</h3>
+      <p>用新的 client 插件在现有外壳上覆盖一层三栏 UI。最不侵入，但会复制导航/列表逻辑，后续维护成本高。</p>
+      <div class="mockup">
+        <div class="mockup-header">Overlay shell</div>
+        <div class="mockup-body" style="background:#212121;color:#ececec;">
+          <div style="position:relative;height:190px;border-radius:10px;overflow:hidden;background:#1f1f1f;">
+            <div style="position:absolute;left:0;top:0;bottom:0;width:280px;background:#191919;padding:12px;font-size:11px;">Overlay sidebar…</div>
+            <div style="position:absolute;left:284px;right:0;top:0;bottom:0;padding:14px;font-size:11px;">Existing conversation…</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

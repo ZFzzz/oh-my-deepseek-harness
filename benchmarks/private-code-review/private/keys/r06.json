@@ -1,0 +1,8 @@
+{
+  "id": "r06",
+  "host": "Java",
+  "split": "development",
+  "kind": "insufficient",
+  "rationale": "Ask about completion and caller/executor guarantees before declaring a visibility or ordering regression. Executor may even execute inline.",
+  "findings": []
+}

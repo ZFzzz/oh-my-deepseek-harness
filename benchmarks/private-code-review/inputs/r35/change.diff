@@ -1,0 +1,10 @@
+--- a/src/RouteKey.java
++++ b/src/RouteKey.java
+@@ -2,6 +2,6 @@
+ 
+ record RouteKey(String value) {
+     static RouteKey of(Path directory) {
+-        return new RouteKey(directory.toString());
++        return new RouteKey(directory.normalize().toString());
+     }
+ }

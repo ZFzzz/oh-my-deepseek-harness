@@ -1,0 +1,10 @@
+--- a/lib/source_view.dart
++++ b/lib/source_view.dart
+@@ -16,6 +16,7 @@
+   @override
+   void didUpdateWidget(SourceView oldWidget) {
+     super.didUpdateWidget(oldWidget);
++    if (identical(oldWidget.source, widget.source)) return;
+     oldWidget.source.removeListener(refresh);
+     widget.source.addListener(refresh);
+   }

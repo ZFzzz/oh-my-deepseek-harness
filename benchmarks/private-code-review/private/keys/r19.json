@@ -1,0 +1,8 @@
+{
+  "id": "r19",
+  "host": "cross-host",
+  "split": "development",
+  "kind": "insufficient",
+  "rationale": "Both senders agree on the new event, but registration and rollout compatibility are unknown. Ask about accepted names on deployed bus versions.",
+  "findings": []
+}

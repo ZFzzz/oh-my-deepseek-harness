@@ -1,0 +1,80 @@
+<idea-plugin>
+    <id>com.nousquest.ide.plugin</id>
+    <name>Nous·Quest 念起</name>
+    <vendor>Nous·Quest</vendor>
+    <description><![CDATA[
+        在 Android Studio 与 IntelliJ 平台 IDE 中嵌入完整的 <b>Nous·Quest（念起）</b> AI Agent 工作台，并与编辑器双向联动：
+        <ul>
+            <li>零配置自动发现本机运行的念起桌面端（也支持配置远程/自定义 Web 地址）</li>
+            <li>完整保留对话、Agent 工具、本地知识库、分层记忆、代码评审与互联聊天</li>
+            <li>编辑器右键支持「发送到念起」「让念起解释选中代码」「让念起修复当前文件报错」「让念起评审当前变更」</li>
+            <li>点击念起回复中的本地文件链接自动跳回 Android Studio 对应代码行</li>
+        </ul>
+    ]]></description>
+
+    <!-- Compatible with Android Studio, IntelliJ IDEA, WebStorm, PyCharm, GoLand, etc. -->
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <toolWindow
+            id="Nous·Quest"
+            anchor="right"
+            icon="/icons/nousquest.svg"
+            factoryClass="com.nousquest.ide.NousQuestToolWindowFactory"
+            canCloseContents="false"/>
+
+        <applicationService
+            serviceImplementation="com.nousquest.ide.NousQuestSettings"/>
+
+        <applicationConfigurable
+            parentId="tools"
+            instance="com.nousquest.ide.NousQuestSettingsConfigurable"
+            id="com.nousquest.ide.settings"
+            displayName="Nous·Quest 念起"/>
+
+        <notificationGroup
+            id="Nous·Quest"
+            displayType="BALLOON"/>
+    </extensions>
+
+    <actions>
+        <group id="NousQuest.EditorMenuGroup" text="Nous·Quest 念起" popup="true" icon="/icons/nousquest.svg">
+            <add-to-group group-id="EditorPopupMenu" anchor="first"/>
+            <add-to-group group-id="ToolsMenu" anchor="last"/>
+
+            <action
+                id="NousQuest.SendSelection"
+                class="com.nousquest.ide.SendSelectionAction"
+                text="发送到念起"
+                description="将当前选中的代码或当前文件发送到念起输入框">
+                <keyboard-shortcut keymap="$default" first-keystroke="alt shift L"/>
+            </action>
+
+            <action
+                id="NousQuest.ExplainSelection"
+                class="com.nousquest.ide.ExplainSelectionAction"
+                text="让念起解释选中代码"
+                description="让念起解释当前选中的代码逻辑与边界条件"/>
+
+            <action
+                id="NousQuest.FixDiagnostics"
+                class="com.nousquest.ide.FixCurrentFileErrorsAction"
+                text="让念起修复当前文件报错"
+                description="采集当前文件的编译/检查错误并发送给念起分析修复"/>
+
+            <action
+                id="NousQuest.ReviewGitChanges"
+                class="com.nousquest.ide.ReviewGitChangesAction"
+                text="让念起评审当前变更"
+                description="让念起对当前项目未提交的 Git 变更进行代码评审"/>
+
+            <separator/>
+
+            <action
+                id="NousQuest.OpenWorkbench"
+                class="com.nousquest.ide.OpenWorkbenchAction"
+                text="打开念起工作台"
+                description="显示并聚焦右侧 Nous·Quest 念起工作台"/>
+        </group>
+    </actions>
+</idea-plugin>

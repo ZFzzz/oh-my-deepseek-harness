@@ -1,0 +1,5 @@
+# Mount the vendored dsh-plan-note plugin as a managed NQ bundle. The row id matches
+# the upstream bundle patch so a later profile patch can override it by id.
+- insert:
+    - id: 'dsh-plan-note'
+      name: 'dsh-plan-note'

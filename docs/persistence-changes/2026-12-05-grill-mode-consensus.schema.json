@@ -1,0 +1,18 @@
+{
+  "formatVersion": 2,
+  "roots": [
+    {"key":"event:grill/state","kind":"event","event":"grill/state","surface":false,"digest":"32a3c9c18cfd91053a76afcedf24350321395578b0466b2426e479a0cbcfc359"}
+  ],
+  "types": [],
+  "nodes": {
+    "0657d3ca5ac4e7bf": {"kind":"primitive","type":"number"},
+    "32a3c9c18cfd9105": {"kind":"object","properties":[{"name":"data","type":"8856010c09990840","optional":false},{"name":"ignorable","type":"dacf3d5f3e4ff619","optional":true},{"name":"seq","type":"0657d3ca5ac4e7bf","optional":false},{"name":"time","type":"0657d3ca5ac4e7bf","optional":false},{"name":"type","type":"3605c25b8cc586c8","optional":false}],"indices":[]},
+    "3605c25b8cc586c8": {"kind":"literal","value":"grill/state"},
+    "4cd48f3e5108bd6e": {"kind":"primitive","type":"string"},
+    "799231ac91869a66": {"kind":"union","types":["4cd48f3e5108bd6e","938f7c7357bc403e"]},
+    "8856010c09990840": {"kind":"object","properties":[{"name":"active","type":"aa93010d0e521ad7","optional":false},{"name":"confirmed","type":"aa93010d0e521ad7","optional":false},{"name":"consensus","type":"799231ac91869a66","optional":false},{"name":"proposalId","type":"799231ac91869a66","optional":false}],"indices":[]},
+    "938f7c7357bc403e": {"kind":"primitive","type":"null"},
+    "aa93010d0e521ad7": {"kind":"primitive","type":"boolean"},
+    "dacf3d5f3e4ff619": {"kind":"literal","value":true}
+  }
+}

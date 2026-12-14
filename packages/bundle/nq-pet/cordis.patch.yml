@@ -1,0 +1,4 @@
+# NQ 桌宠：挂载 vendored dsh-pet（宿主半侧注册路由与设置，客户端半侧注入桌宠 overlay）。
+- insert:
+    - id: dsh-pet
+      name: dsh-pet

@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-12-03-subagent-work-status.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-12-03-subagent-work-status.md
+/agent-note-subagent-work-status-and-the-unified-header-entry:
+  en: 16d7fbeaf466f91c
+  zh: 3bd03e0188da0b1f
+/agent-note-subagent-work-status-and-the-unified-header-entry/problem:
+  en: 64eb5851aa2c7bda
+  zh: 8e44958ba607a7df
+/agent-note-subagent-work-status-and-the-unified-header-entry/decision:
+  en: 8373f2926a7a40bf
+  zh: 9831d200853e6b36
+/agent-note-subagent-work-status-and-the-unified-header-entry/alternatives-considered:
+  en: bae8bc8d2966e0e0
+  zh: 6d96728efe4f6000
+/agent-note-subagent-work-status-and-the-unified-header-entry/consequences:
+  en: 27872012f2484c28
+  zh: d691121b2ed132ea

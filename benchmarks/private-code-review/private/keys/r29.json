@@ -1,0 +1,8 @@
+{
+  "id": "r29",
+  "host": "JS",
+  "split": "development",
+  "kind": "insufficient",
+  "rationale": "For absent cursor request now contains after:null. Ask whether the injected service differentiates missing and null on first page; no service semantics establish a regression.",
+  "findings": []
+}

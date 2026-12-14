@@ -1,0 +1,28 @@
+# Bilingual-pair consistency record for 2026-11-11-nq-web-chatgpt-like-shell-design.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/superpowers/specs/2026-11-11-nq-web-chatgpt-like-shell-design.md
+/nq-web-chatgpt-like-shell-design:
+  en: bd2e7ff28ce90783
+  zh: 83af6223286c5e6c
+/nq-web-chatgpt-like-shell-design/goal:
+  en: 964c51fdf4e75dd7
+  zh: 805d7a1676a9592d
+/nq-web-chatgpt-like-shell-design/approved-structure:
+  en: 56e02f070d810cce
+  zh: 108c53d4bfcf905a
+/nq-web-chatgpt-like-shell-design/user-experience:
+  en: 13cf665f4890967d
+  zh: 1712823995a03918
+/nq-web-chatgpt-like-shell-design/visual-system:
+  en: bdf344ec87d6f03d
+  zh: c4a070cfea89890d
+/nq-web-chatgpt-like-shell-design/implementation-boundary:
+  en: 82e688a34483bafa
+  zh: 525dfef355b4b963
+/nq-web-chatgpt-like-shell-design/verification:
+  en: 8d0ef92e1fb4d714
+  zh: 4d7f00760870e3d3
+/nq-web-chatgpt-like-shell-design/deferred:
+  en: f719b6a39c76af87
+  zh: 32e63c00298bc772

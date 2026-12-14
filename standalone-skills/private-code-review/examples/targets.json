@@ -1,0 +1,12 @@
+{
+  "target": "installation-demo-only",
+  "exhaustive": true,
+  "ranges": [
+    {
+      "path": "demo/settings.js",
+      "side": "new",
+      "from": 1,
+      "to": 2
+    }
+  ]
+}

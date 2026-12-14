@@ -1,0 +1,122 @@
+[
+  {
+    "id": "r02",
+    "split": "development",
+    "host": "Flutter"
+  },
+  {
+    "id": "r03",
+    "split": "holdout",
+    "host": "cross-host"
+  },
+  {
+    "id": "r04",
+    "split": "development",
+    "host": "JS"
+  },
+  {
+    "id": "r06",
+    "split": "development",
+    "host": "Java"
+  },
+  {
+    "id": "r07",
+    "split": "holdout",
+    "host": "Flutter"
+  },
+  {
+    "id": "r08",
+    "split": "development",
+    "host": "cross-host"
+  },
+  {
+    "id": "r09",
+    "split": "holdout",
+    "host": "JS"
+  },
+  {
+    "id": "r10",
+    "split": "holdout",
+    "host": "Java"
+  },
+  {
+    "id": "r12",
+    "split": "holdout",
+    "host": "Flutter"
+  },
+  {
+    "id": "r13",
+    "split": "development",
+    "host": "Java"
+  },
+  {
+    "id": "r16",
+    "split": "holdout",
+    "host": "cross-host"
+  },
+  {
+    "id": "r17",
+    "split": "development",
+    "host": "JS"
+  },
+  {
+    "id": "r19",
+    "split": "development",
+    "host": "cross-host"
+  },
+  {
+    "id": "r21",
+    "split": "holdout",
+    "host": "JS"
+  },
+  {
+    "id": "r22",
+    "split": "development",
+    "host": "Flutter"
+  },
+  {
+    "id": "r24",
+    "split": "holdout",
+    "host": "cross-host"
+  },
+  {
+    "id": "r26",
+    "split": "holdout",
+    "host": "Java"
+  },
+  {
+    "id": "r27",
+    "split": "holdout",
+    "host": "Flutter"
+  },
+  {
+    "id": "r29",
+    "split": "development",
+    "host": "JS"
+  },
+  {
+    "id": "r30",
+    "split": "development",
+    "host": "cross-host"
+  },
+  {
+    "id": "r31",
+    "split": "development",
+    "host": "Java"
+  },
+  {
+    "id": "r32",
+    "split": "holdout",
+    "host": "JS"
+  },
+  {
+    "id": "r34",
+    "split": "development",
+    "host": "Flutter"
+  },
+  {
+    "id": "r35",
+    "split": "holdout",
+    "host": "Java"
+  }
+]

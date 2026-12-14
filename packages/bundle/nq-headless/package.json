@@ -1,0 +1,59 @@
+{
+  "name": "@deepseek-ai/dsh-nq-headless",
+  "description": "NQ headless customization layer over dsh-base and dsh-headless: layered durable memory, prompt-cache diagnostics, global session search, conversation-following titles, and the session-stats host projection",
+  "version": "2.3.6",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/bundle/nq-headless"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "lib/index.js",
+    "cordis.patch.yml",
+    "lib/types/**/*.d.ts",
+    "icon.svg",
+    "locale/*.json"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "workspace:~"
+  },
+  "dependencies": {
+    "@deepseek-ai/dsh-nq-cache-guard": "workspace:*",
+    "@deepseek-ai/dsh-nq-docs": "workspace:*",
+    "@deepseek-ai/dsh-nq-memory": "workspace:*",
+    "@deepseek-ai/dsh-nq-rea": "workspace:*",
+    "@deepseek-ai/dsh-nq-skill-store": "workspace:*",
+    "@deepseek-ai/dsh-permission-presets": "workspace:*",
+    "@deepseek-ai/dsh-session-query-sqlite": "workspace:*",
+    "@deepseek-ai/dsh-session-stats": "workspace:*",
+    "@deepseek-ai/dsh-session-title-all-prompts-llm": "workspace:*",
+    "@deepseek-ai/dsh-storage-sqlite": "workspace:*",
+    "@deepseek-ai/dsh-tool-session-query": "workspace:*"
+  },
+  "icon": "icon.svg"
+}

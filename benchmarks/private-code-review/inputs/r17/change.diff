@@ -1,0 +1,11 @@
+--- a/src/outbox.mjs
++++ b/src/outbox.mjs
+@@ -5,7 +5,7 @@
+     async flush() {
+       const batch = pending.slice();
+       await send(batch);
+-      pending.splice(0, batch.length);
++      pending.length = 0;
+     },
+   };
+ }

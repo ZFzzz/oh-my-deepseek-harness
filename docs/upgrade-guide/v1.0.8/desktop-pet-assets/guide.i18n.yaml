@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v1.0.8/desktop-pet-assets/guide.md
+/:
+  en: 3cc3f14d954913cd
+  zh: ab8430c27fadd23a
+/upgrade-bundled-pet-assets:
+  en: 5f371524f22e5003
+  zh: 137686ac9abc48b1
+/upgrade-bundled-pet-assets/change:
+  en: 154cd5316f1225ef
+  zh: 6582cf03f4672b70
+/upgrade-bundled-pet-assets/migration:
+  en: 91108263964f4026
+  zh: ed5fa465f8117c51

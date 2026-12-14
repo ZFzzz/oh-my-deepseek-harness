@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write examples/plugin-template/README.md
+/:
+  en: 560c94957814209a
+  zh: 6583fab678e02799
+/nq-plugins-hello:
+  en: b57a3ed3f8912b1d
+  zh: 19bb67ca92eb7544
+/nq-plugins-hello/overview:
+  en: f32d6d3bdb587b06
+  zh: 692acf3eab36a5da
+/nq-plugins-hello/table-of-contents:
+  en: 8a96f0f384e677ed
+  zh: 3d8d434c8c935a1b
+/nq-plugins-hello/use-this-package:
+  en: 3297e9fd5c7e13f8
+  zh: 0b11a8a2a16d764e
+/nq-plugins-hello/understand-the-implementation:
+  en: 3a9ef2bd3a23baa9
+  zh: e1560737a3e581ed
+/nq-plugins-hello/model-experience:
+  en: e7d118aa4c23df23
+  zh: a311da3843709f90
+/nq-plugins-hello/model-experience/tool-schema:
+  en: e4c7376d4f29dbd5
+  zh: 6b7a9eaf69c9ea53
+/nq-plugins-hello/model-experience/tool-schema/what-the-model-sees:
+  en: 0cd0d818a67970e5
+  zh: f9ac8722458ec75c
+/nq-plugins-hello/model-experience/tool-schema/token-impact:
+  en: fb2905aedff46b08
+  zh: 54149451ad11f015
+/nq-plugins-hello/model-experience/tool-schema/kv-cache-impact:
+  en: 8cf7e4e357d65648
+  zh: 627dd59a4d9aec51
+/nq-plugins-hello/known-limitations-and-deferred-work:
+  en: 4edda6581c32e6ee
+  zh: 9e98cae303cfc062

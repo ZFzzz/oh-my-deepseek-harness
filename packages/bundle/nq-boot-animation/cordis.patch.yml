@@ -1,0 +1,5 @@
+# Mount the vendored dsh-boot-animation plugin as a managed NQ bundle. The row id matches
+# the upstream bundle patch so a later profile patch can override it by id.
+- insert:
+    - id: 'dsh-boot-animation'
+      name: 'dsh-boot-animation'

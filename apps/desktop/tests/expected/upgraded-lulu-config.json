@@ -1,0 +1,36 @@
+{
+  "pets": [
+    {
+      "id": "lulu",
+      "name": "我的噜噜",
+      "display": "web",
+      "size": 360,
+      "sizePercent": 78,
+      "position": {
+        "corner": "bottom-left",
+        "marginX": 55,
+        "marginY": 20
+      },
+      "fixedEnabled": true,
+      "whisperEnabled": false
+    }
+  ],
+  "whisperPrompt": "我的自定义人设",
+  "physics": {
+    "gravity": 10
+  },
+  "animations": {
+    "idle": [
+      "待机呼吸"
+    ],
+    "clicks": [
+      "挥手问好"
+    ]
+  },
+  "memes": {
+    "开心": "开心庆祝"
+  },
+  "animationWeights": {
+    "日常": 36
+  }
+}

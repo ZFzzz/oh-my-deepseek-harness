@@ -1,0 +1,10 @@
+version: 1
+scenario: subagent-team-role
+profile: sdk
+composition: sdk-team-role
+recording: authored
+header:
+  class: sdk-team-role
+  pin: true
+  childSystemPrompts: [1]
+  childToolSchemas: [1]

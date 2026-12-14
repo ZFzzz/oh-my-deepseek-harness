@@ -1,0 +1,17 @@
+{
+  "upstream": "lanhu-context-mcp@1.0.2",
+  "algorithm": "sha256",
+  "files": {
+    "LICENSE": "f8394c0bea02515b304d388e94e096b74fe400a8231da7cb454422078e0645f1",
+    "README.en.md": "8ea4d87f6d3691dd3e03e730aa0ea1c94caadf07b0b1e75d73e1a780689b90c7",
+    "README.md": "0310af1b2e8dbcf376622fc72b1c31defb3ef63b8b1155af2f13abd71cd66005",
+    "dist/run.d.mts": "4f1bad288ada6326583a3e6a0a54d7627a03eac3b668adeea9dded12ac5656b8",
+    "dist/run.mjs": "406f883fe3aa36ec701f0bf63098efbbb021f75979e882002eb5bb97313e7de9",
+    "package.json": "c2e0ec311ab7e955d1c4dfed80462fbd0eadbac881567e47d3154b8367e33987"
+  },
+  "manifestNormalization": {
+    "file": "package.json",
+    "upstreamSha256": "ba18fca8f5ee4f239417afb4ff42dafb28d5e71406a40670e29e0ba8231908bd",
+    "reason": "Upstream devDependencies and git-hook/lint configs were removed so the workspace install does not pull wrangler/workerd or run upstream hook scripts; runtime dependencies and bytes are unchanged."
+  }
+}

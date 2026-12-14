@@ -1,0 +1,7 @@
+# 开启动画（统一插件）：内置「品牌开机动画」与「片头片库」两个引擎，
+# 设置里只暴露一个「启动动画」页；对外仍用原行 id，便于 profile 覆盖。
+- insert:
+    - id: 'dsh-startup-screen'
+      name: 'dsh-startup-screen'
+    - id: 'dsh-boot-animation'
+      name: 'dsh-boot-animation'

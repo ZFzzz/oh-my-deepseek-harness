@@ -1,0 +1,3 @@
+- insert:
+    - id: nq-peer-chat
+      name: '@deepseek-ai/dsh-nq-peer-chat'

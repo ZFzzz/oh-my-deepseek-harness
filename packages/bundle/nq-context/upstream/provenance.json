@@ -1,0 +1,14 @@
+{
+  "name": "dsh-context",
+  "version": "0.83.1",
+  "source": "https://github.com/bowenliang123/dsh-context",
+  "sourceRevision": "a37a72cb22481cfd101fb00e390e291cb03ded8b",
+  "license": "Apache-2.0",
+  "packIntegrity": "sha512-pOXRc1WwxTTJeKPIXXaBo0iKLyrZHzp7FIGCRpxQgsTpMlVvAOoJDYQtOOIJ3N/D7+P02DnsgOcIVT0j3WWuoQ==",
+  "packFileCount": 15,
+  "notes": [
+    "Runtime files were imported from the npm pack output for 0.83.1.",
+    "Upstream README and documentation content are omitted from the vendored payload; runtime bytes and license notices are retained.",
+    "The workspace manifest normalizes @deepseek-ai peer ranges to this repository's workspace protocol; runtime source bytes are unchanged."
+  ]
+}

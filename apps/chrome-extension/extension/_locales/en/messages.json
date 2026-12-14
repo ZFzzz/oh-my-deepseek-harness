@@ -1,0 +1,913 @@
+{
+  "prTitle": {
+    "message": "PR review in batches"
+  },
+  "prInstructions": {
+    "message": "Open the PR’s Changes tab, expand the files you need and capture the visible diff. For full coverage, import the complete .diff or .patch. No comments are posted."
+  },
+  "prCapture": {
+    "message": "Read visible diff"
+  },
+  "prImport": {
+    "message": "Import diff"
+  },
+  "prPreview": {
+    "message": "Diff snapshot preview"
+  },
+  "prConsent": {
+    "message": "Allow this snapshot to be stored locally and sent to the desktop’s configured model in batches."
+  },
+  "prStart": {
+    "message": "Start review"
+  },
+  "prResume": {
+    "message": "Continue review"
+  },
+  "prPause": {
+    "message": "Pause"
+  },
+  "prExport": {
+    "message": "Download review"
+  },
+  "prProgress": {
+    "message": "$ARG1$ / $ARG2$ diff rows reviewed · $ARG3$ batches · $ARG4$ captured files · $ARG5$ without text hunks",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      },
+      "arg4": {
+        "content": "$4"
+      },
+      "arg5": {
+        "content": "$5"
+      }
+    }
+  },
+  "prWorking": {
+    "message": "Opening review…"
+  },
+  "prPreviewPage": {
+    "message": "$ARG1$ · $ARG2$ characters. Only loaded diff is included.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "prPreviewPatch": {
+    "message": "$ARG1$ · $ARG2$ characters. Confirm this is the patch you want to review.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "prPage": {
+    "message": "Open a Coding pull request on its Changes tab, or import a patch."
+  },
+  "prNoDiff": {
+    "message": "No readable diff was found. Expand the changes, select raw unified diff text, or import a patch."
+  },
+  "prSize": {
+    "message": "The diff exceeds the 2 MiB input limit or contains invalid text. Export a smaller patch."
+  },
+  "prInvalidDiff": {
+    "message": "The unified diff is incomplete or invalid. Import a full textual patch."
+  },
+  "prModel": {
+    "message": "The review model is unavailable or has no context size. Check desktop Models settings."
+  },
+  "prRowTooLarge": {
+    "message": "One diff row cannot fit the model. Increase the model window or review the row manually."
+  },
+  "prUploadIncomplete": {
+    "message": "The snapshot transfer was not confirmed. Capture or import the same diff again to resume uploading it."
+  },
+  "prUploading": {
+    "message": "Saving snapshot · $ARG1$ / $ARG2$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "prSnapshotChanged": {
+    "message": "The snapshot does not match the saved review. Capture it again as a new review."
+  },
+  "prOutcomeUnknown": {
+    "message": "The last batch has no confirmed reply. Check its desktop session. Continue checks the same request before retrying."
+  },
+  "prBatchFailed": {
+    "message": "A batch failed; no rows were counted for it. Check its desktop session, then continue."
+  },
+  "prCheckAfterError": {
+    "message": "Review stopped. Reconnect, then continue from the saved state."
+  },
+  "prWaiting": {
+    "message": "Waiting for the current batch…"
+  },
+  "prReady": {
+    "message": "Ready for the next batch."
+  },
+  "prDone": {
+    "message": "Finished reviewing the captured text."
+  },
+  "prPausing": {
+    "message": "Pausing after this request. The current model batch may still finish."
+  },
+  "prPaused": {
+    "message": "Paused. Continue to check the current batch or start the next one."
+  },
+  "prFailed": {
+    "message": "PR review could not continue. Check the connection and desktop trajectory."
+  },
+  "prBatchLimit": {
+    "message": "This review reached its batch limit. Download the partial report and use a smaller patch."
+  },
+  "prOperationBusy": {
+    "message": "Another connector operation is running. Wait or pause the review."
+  },
+  "prPageCoverage": {
+    "message": "Coverage: loaded page text only. Collapsed, unloaded, omitted or binary changes were not verified."
+  },
+  "prPatchCoverage": {
+    "message": "Coverage: textual changes in the imported patch only. Completeness against the live PR is not verified."
+  },
+  "prIncompleteReport": {
+    "message": "Partial report. Remaining rows have not been reviewed."
+  },
+  "dashboardMark": {
+    "message": "Mark observation start"
+  },
+  "dashboardMarked": {
+    "message": "Observation started. Reapply the filters, then list captured responses."
+  },
+  "dashboardTitle": {
+    "message": "Dashboard analysis"
+  },
+  "dashboardInstructions": {
+    "message": "Read this page, or use Start diagnosis and reapply a dashboard filter to observe JSON responses. Review the data before sending it with your question."
+  },
+  "dashboardRead": {
+    "message": "Read dashboard"
+  },
+  "dashboardListResponses": {
+    "message": "List observed APIs"
+  },
+  "dashboardLoadResponse": {
+    "message": "Preview JSON response"
+  },
+  "dashboardPageData": {
+    "message": "Dashboard data"
+  },
+  "dashboardResponseData": {
+    "message": "Observed JSON response"
+  },
+  "dashboardEmpty": {
+    "message": "No readable dashboard data was found."
+  },
+  "dashboardPartial": {
+    "message": "Only part of the data fits in the preview. Check the sample before drawing conclusions."
+  },
+  "dashboardStartDiagnosis": {
+    "message": "Use Start diagnosis, then change or reapply a dashboard filter before listing APIs."
+  },
+  "dashboardNoResponses": {
+    "message": "No eligible responses are available. Change or reapply a filter and list APIs again."
+  },
+  "dashboardResponseUnavailable": {
+    "message": "This response is unavailable. Keep diagnostics active and select a recent same-site JSON response."
+  },
+  "dashboardResponseLimit": {
+    "message": "This response is too large to preview. Use a narrower dashboard filter and try again."
+  },
+  "dashboardEvidenceFull": {
+    "message": "The chat preview is full. Clear or trim it before attaching this data."
+  },
+  "dashboardAttached": {
+    "message": "Data attached. Enter your analysis question and send it."
+  },
+  "description": {
+    "message": "Send current-page evidence to the local Nous·Quest desktop app."
+  },
+  "selection": {
+    "message": "Ask Nous·Quest"
+  },
+  "selectionTitle": {
+    "message": "Selected text"
+  },
+  "newChat": {
+    "message": "New chat"
+  },
+  "currentPageTitle": {
+    "message": "Current page"
+  },
+  "pageTools": {
+    "message": "Page tools"
+  },
+  "readPage": {
+    "message": "Read page"
+  },
+  "pageStructure": {
+    "message": "Page structure"
+  },
+  "vueTree": {
+    "message": "Vue component tree"
+  },
+  "structureAttach": {
+    "message": "Attach to chat"
+  },
+  "noPageStructure": {
+    "message": "No visible page structure found in the main document."
+  },
+  "noVueTree": {
+    "message": "No readable Vue components found in the main document. This build may omit component metadata."
+  },
+  "vueAnonymous": {
+    "message": "(anonymous component)"
+  },
+  "structureTruncated": {
+    "message": "The outline was shortened. It may not show every item."
+  },
+  "performance": {
+    "message": "Generate performance report"
+  },
+  "storage": {
+    "message": "Storage inventory"
+  },
+  "diagnose": {
+    "message": "Start diagnosis"
+  },
+  "stopDiagnosis": {
+    "message": "Stop diagnosis"
+  },
+  "capture": {
+    "message": "Add diagnosis"
+  },
+  "script": {
+    "message": "Read script"
+  },
+  "scriptLabel": {
+    "message": "Loaded script"
+  },
+  "repository": {
+    "message": "Link local repository"
+  },
+  "localSource": {
+    "message": "Read local code"
+  },
+  "repositoryName": {
+    "message": "Linked in this chat: $1"
+  },
+  "candidateCode": {
+    "message": "Candidate local match; verify the deployed version"
+  },
+  "fill": {
+    "message": "Fill a field"
+  },
+  "pickField": {
+    "message": "Pick field"
+  },
+  "applyField": {
+    "message": "Fill value"
+  },
+  "clickField": {
+    "message": "Click a text field in the page within 30 seconds."
+  },
+  "reviewField": {
+    "message": "Enter or paste the value to fill."
+  },
+  "fieldApplied": {
+    "message": "Field filled. Review it on the page before submitting."
+  },
+  "preview": {
+    "message": "Preview"
+  },
+  "clear": {
+    "message": "Clear evidence"
+  },
+  "question": {
+    "message": "Ask about this page"
+  },
+  "send": {
+    "message": "Send"
+  },
+  "connecting": {
+    "message": "Connecting to Nous·Quest…"
+  },
+  "connected": {
+    "message": "Connected to local Nous·Quest"
+  },
+  "desktopStarting": {
+    "message": "Wait for the Nous·Quest desktop app to finish starting."
+  },
+  "desktopUnavailable": {
+    "message": "Open or restart the Nous·Quest desktop app and try again."
+  },
+  "nativeUnavailable": {
+    "message": "Chrome could not reach the desktop connector. Choose Connect Chrome in Nous·Quest and try again."
+  },
+  "hostTransportUnavailable": {
+    "message": "The desktop lost the response. Use Check reply to recover this request without starting a new one."
+  },
+  "hostFailed": {
+    "message": "Desktop request failed. Check the conversation in Nous·Quest."
+  },
+  "conversationExpired": {
+    "message": "This connection expired. The previous chat is still in Nous·Quest. Start a new chat to continue."
+  },
+  "turnOutcomeUnknown": {
+    "message": "The connection expired before this reply could be confirmed. Check the desktop trajectory before sending again."
+  },
+  "connectorVersion": {
+    "message": "Install the desktop release that came with this Chrome kit."
+  },
+  "desktopSession": {
+    "message": "Desktop session: $1"
+  },
+  "nextSession": {
+    "message": "Sending your first message creates a desktop session."
+  },
+  "chooseGitRoot": {
+    "message": "Choose the root of a local Git repository."
+  },
+  "noRepository": {
+    "message": "Link a repository again before reading its source."
+  },
+  "pickerActive": {
+    "message": "Close the current desktop picker before opening another."
+  },
+  "sourceOutside": {
+    "message": "Choose a supported source file inside the linked repository."
+  },
+  "sourceUnavailable": {
+    "message": "The selected source is unavailable or too large."
+  },
+  "pageChanged": {
+    "message": "The page changed. Check the page shown above before trying again."
+  },
+  "operationFailed": {
+    "message": "The operation failed. Try again."
+  },
+  "pageAccess": {
+    "message": "On a regular webpage, click the Nous·Quest toolbar icon to grant access and retry."
+  },
+  "diagnosisFailed": {
+    "message": "Unable to attach. Close DevTools for this tab and retry."
+  },
+  "reproduce": {
+    "message": "Reproduce the issue, then add the recorded events. Recording stops after two minutes."
+  },
+  "nothingCaptured": {
+    "message": "No matching events captured yet."
+  },
+  "waiting": {
+    "message": "Waiting for Nous·Quest…"
+  },
+  "turnPending": {
+    "message": "Wait for the previous request to finish."
+  },
+  "emptyReply": {
+    "message": "The request completed without a text reply."
+  },
+  "turnFailed": {
+    "message": "The request ended with $1. See the desktop trajectory for details."
+  },
+  "pollTimeout": {
+    "message": "Still running. Reopen the panel or check the desktop conversation."
+  },
+  "unavailablePage": {
+    "message": "Page access is unavailable here."
+  },
+  "sourceMapMatch": {
+    "message": "Source map position"
+  },
+  "checkReply": {
+    "message": "Check reply"
+  },
+  "reportNavigation": {
+    "message": "Page load"
+  },
+  "reportTTFB": {
+    "message": "Time to first byte"
+  },
+  "reportFCP": {
+    "message": "First contentful paint"
+  },
+  "reportDOM": {
+    "message": "DOMContentLoaded"
+  },
+  "reportLoad": {
+    "message": "Load complete"
+  },
+  "reportUnavailable": {
+    "message": "Unavailable"
+  },
+  "reportMilliseconds": {
+    "message": "$1 ms"
+  },
+  "reportBytes": {
+    "message": "$1 B transferred"
+  },
+  "reportResources": {
+    "message": "Slowest resources (up to 15 of $1 recorded)"
+  },
+  "reportNonHttp": {
+    "message": "Non-HTTP resource"
+  },
+  "reportCached": {
+    "message": "Cache reported by Chrome"
+  },
+  "reportLimit": {
+    "message": "Snapshot of timings available in this document. A zero transfer size may indicate caching or restricted timing data. LCP, CLS and INP are outside this report."
+  },
+  "reportCopy": {
+    "message": "Copy report"
+  },
+  "reportSave": {
+    "message": "Download report"
+  },
+  "reportAttach": {
+    "message": "Attach to chat"
+  },
+  "reportCopied": {
+    "message": "Report copied."
+  },
+  "connectionHelp": {
+    "message": "How to connect"
+  },
+  "connectionInstructions": {
+    "message": "Open the Nous·Quest application menu and choose Connect Chrome. Then reopen this side panel."
+  },
+  "planRequest": {
+    "message": "Plan page fill"
+  },
+  "planReview": {
+    "message": "Review these values before filling. Some pages save automatically when a field changes."
+  },
+  "planApply": {
+    "message": "Fill these fields"
+  },
+  "planDiscard": {
+    "message": "Discard"
+  },
+  "planNoFields": {
+    "message": "No eligible text fields found on this page."
+  },
+  "planNoActions": {
+    "message": "The agent did not propose any fields to fill."
+  },
+  "planReady": {
+    "message": "The fill plan is ready to review."
+  },
+  "planInvalid": {
+    "message": "The agent returned a fill plan this page cannot use. Try a more specific request."
+  },
+  "planEmptyValue": {
+    "message": "(clear field)"
+  },
+  "planApplied": {
+    "message": "Filled $1 fields. Review them on the page before submitting."
+  },
+  "planPartial": {
+    "message": "Stopped after changing $1 fields. Check the page before trying again."
+  },
+  "planTaskTooLong": {
+    "message": "Shorten the fill request and try again."
+  },
+  "h5Test": {
+    "message": "H5 test report"
+  },
+  "h5Steps": {
+    "message": "Test steps"
+  },
+  "h5Example": {
+    "message": "Search | Results\nOpen details"
+  },
+  "h5Instructions": {
+    "message": "Suggest steps replaces the draft. You can edit up to 8 control labels, one per line. Add | and the expected text to check a result. Review the steps before running them in a test environment."
+  },
+  "h5Suggest": {
+    "message": "Suggest steps"
+  },
+  "h5Suggesting": {
+    "message": "Reading page controls…"
+  },
+  "h5SuggestionsReady": {
+    "message": "Draft ready. Add expected results if needed and review the steps before running."
+  },
+  "h5NoSuggestions": {
+    "message": "No controls to suggest. Enter the steps manually."
+  },
+  "h5SuggestFailed": {
+    "message": "Could not read the controls. Reopen the side panel on this page and try again."
+  },
+  "h5Run": {
+    "message": "Run test"
+  },
+  "h5Abort": {
+    "message": "Stop test"
+  },
+  "h5Export": {
+    "message": "Download HTML report"
+  },
+  "h5Starting": {
+    "message": "Preparing test…"
+  },
+  "h5Busy": {
+    "message": "Finish the current chat operation or stop diagnosis before running the test."
+  },
+  "h5InvalidSteps": {
+    "message": "Enter 1–8 steps, each with a button label and optional expected text. Each field can contain up to 120 characters."
+  },
+  "h5Progress": {
+    "message": "Running step $1 of $2…"
+  },
+  "h5StepCount": {
+    "message": "Steps reached $1 / $2"
+  },
+  "h5RequestCount": {
+    "message": "Fetch/XHR observed $1, errors $2"
+  },
+  "h5TestReport": {
+    "message": "H5 test report"
+  },
+  "h5Done": {
+    "message": "Test sequence completed."
+  },
+  "h5Failed": {
+    "message": "Stopped at a failed step."
+  },
+  "h5Stopped": {
+    "message": "Stopped by user."
+  },
+  "h5PageChanged": {
+    "message": "Test stopped after a tab switch or a full page navigation."
+  },
+  "h5Detached": {
+    "message": "Chrome debugging ended during the test."
+  },
+  "h5Debugger": {
+    "message": "Could not start Chrome debugging. Close DevTools or stop other capture sessions for this tab and try again."
+  },
+  "h5Error": {
+    "message": "The test was interrupted. Check the page and recorded steps."
+  },
+  "h5Clicked": {
+    "message": "Clicked"
+  },
+  "h5Passed": {
+    "message": "Expected text found"
+  },
+  "h5ExpectationMissing": {
+    "message": "Expected text missing"
+  },
+  "h5ButtonMissing": {
+    "message": "Button not found"
+  },
+  "h5ButtonAmbiguous": {
+    "message": "Several buttons have this label"
+  },
+  "h5ButtonBlocked": {
+    "message": "Button disabled or covered"
+  },
+  "h5TooManyButtons": {
+    "message": "Too many buttons to check"
+  },
+  "h5Interrupted": {
+    "message": "Interrupted"
+  },
+  "h5ClickUnknown": {
+    "message": "Click result unknown. Check the page before repeating this step."
+  },
+  "h5NotAttempted": {
+    "message": "Click was not attempted."
+  },
+  "h5Expected": {
+    "message": "Expected text $1"
+  },
+  "h5NoRequests": {
+    "message": "No Fetch/XHR observed during this step."
+  },
+  "h5Unfinished": {
+    "message": "Unfinished when capture ended"
+  },
+  "h5RequestLimit": {
+    "message": "Request limit reached. Some requests are omitted."
+  },
+  "h5Screenshot": {
+    "message": "Step screenshot"
+  },
+  "h5ImageLimit": {
+    "message": "Screenshot exceeded the size limit."
+  },
+  "h5ImageUnavailable": {
+    "message": "No screenshot for this step."
+  },
+  "design": {
+    "message": "Design draft"
+  },
+  "designAttributes": {
+    "message": "Design annotations"
+  },
+  "designPaste": {
+    "message": "Paste design values or CSS copied from the inspector"
+  },
+  "designRead": {
+    "message": "Read selected text"
+  },
+  "designTextAttach": {
+    "message": "Attach annotations"
+  },
+  "designCapture": {
+    "message": "Capture viewport"
+  },
+  "designCropNote": {
+    "message": "Drag over the artboard in the preview."
+  },
+  "designViewport": {
+    "message": "Viewport screenshot"
+  },
+  "designReference": {
+    "message": "Cropped design reference"
+  },
+  "designImageAttach": {
+    "message": "Attach crop"
+  },
+  "designUnsupported": {
+    "message": "Open a Lanhu or Figma design in Chrome first."
+  },
+  "designUnannotated": {
+    "message": "This Lanhu artboard has no annotations. A screenshot can be used as a visual reference."
+  },
+  "designNoSelection": {
+    "message": "Select the inspector text on the page or paste the copied design values."
+  },
+  "designTextReady": {
+    "message": "Selected text is ready to review."
+  },
+  "designTextLimit": {
+    "message": "Too much annotation text. Attach fewer values or clear other evidence."
+  },
+  "designCaptureFailed": {
+    "message": "Could not capture this page. Open the design and click the Chrome toolbar icon again."
+  },
+  "designCropSmall": {
+    "message": "Select a larger area of the screenshot."
+  },
+  "designImageLimit": {
+    "message": "This crop is too large. Capture a smaller area."
+  },
+  "designImageReady": {
+    "message": "Crop ready: $1 × $2 px ($3)."
+  },
+  "designImageInvalid": {
+    "message": "The desktop rejected the design image. Capture a new crop and send it again."
+  },
+  "designImageModel": {
+    "message": "This model does not accept images. Switch to a vision model or clear the image from the preview."
+  },
+  "designEvidence": {
+    "message": "$1 design annotations (source text; not inferred)"
+  },
+  "designCompare": {
+    "message": "Compare with implementation PNG"
+  },
+  "designReferenceSize": {
+    "message": "Reference: $1 × $2 pixels."
+  },
+  "designCompareInvalid": {
+    "message": "Choose a valid PNG under 32 MB and crop a reference under 8 megapixels."
+  },
+  "designCompareSize": {
+    "message": "Reference: $1 × $2. Selected image: $3 × $4. Capture both at the same pixel dimensions."
+  },
+  "designCompareResult": {
+    "message": "$1 of $2 pixels differ."
+  },
+  "designFrameRead": {
+    "message": "Read design parameters"
+  },
+  "designFrameJSON": {
+    "message": "Figma frame JSON"
+  },
+  "designFrameAttach": {
+    "message": "Attach frame data"
+  },
+  "designFrameAttached": {
+    "message": "Figma frame data attached"
+  },
+  "figmaSelectFrame": {
+    "message": "Select a frame in Figma so the link contains its node ID."
+  },
+  "figmaLoading": {
+    "message": "Reading frame data from Figma…"
+  },
+  "figmaNotConfigured": {
+    "message": "Set FIGMA_TOKEN in the desktop launch environment and restart the desktop app."
+  },
+  "figmaDenied": {
+    "message": "Figma denied access. Check the read-only token and file permissions."
+  },
+  "figmaNodeMissing": {
+    "message": "Figma could not find the file or selected frame."
+  },
+  "figmaRateLimit": {
+    "message": "Figma limited requests. Try again after the limit resets."
+  },
+  "figmaTooLarge": {
+    "message": "This frame exceeds the connector limit. Select a smaller frame."
+  },
+  "figmaUnavailable": {
+    "message": "Figma could not return the design data. Check the connection and try again."
+  },
+  "lanhuLoading": {
+    "message": "Reading and rendering the Lanhu artboard…"
+  },
+  "lanhuOpenCode": {
+    "message": "Open Code in Lanhu and wait for its preview, then retry."
+  },
+  "lanhuDebuggerBusy": {
+    "message": "Could not access the Chrome tab. Close DevTools or stop diagnostics and retry."
+  },
+  "lanhuPreviewUnavailable": {
+    "message": "Lanhu has not loaded a usable artboard preview. Wait for it to load and retry."
+  },
+  "lanhuAssetUnavailable": {
+    "message": "A design asset could not be read. Reload the Lanhu code preview and retry."
+  },
+  "lanhuDesignLimit": {
+    "message": "This artboard exceeds the local export size limit."
+  },
+  "lanhuReferenceSize": {
+    "message": "The reference image dimensions do not match the artboard proportions."
+  },
+  "lanhuLayoutUnsupported": {
+    "message": "The code preview contains a layer format this exporter cannot preserve."
+  },
+  "lanhuReadFailed": {
+    "message": "Could not read the Lanhu code preview. Reload it and retry."
+  },
+  "lanhuRenderFailed": {
+    "message": "Could not render the artboard locally."
+  },
+  "lanhuSummary": {
+    "message": "Artboard $1 × $2 CSS px with $3 assets. At $7 × $8 pixels, $4 of $5 pixels differ ($6%)."
+  },
+  "lanhuSaveHTML": {
+    "message": "Save HTML and assets"
+  },
+  "lanhuSaveDiff": {
+    "message": "Save difference image"
+  },
+  "lanhuSaveRender": {
+    "message": "Save local render"
+  },
+  "designReadFailed": {
+    "message": "Could not read the design. Check the selected artboard and try again."
+  },
+  "lanhuAssetOrigin": {
+    "message": "Some assets use an unsupported source."
+  },
+  "lanhuAssetCache": {
+    "message": "Some assets are missing from the preview cache. Reopen Lanhu code and try again."
+  },
+  "lanhuAssetContent": {
+    "message": "Chrome did not return the asset bytes. Reopen Lanhu code and try again."
+  },
+  "lanhuAssetDecode": {
+    "message": "Some preview images did not load. Reopen Lanhu code and try again."
+  },
+  "lanhuSaveReference": {
+    "message": "Save original image"
+  },
+  "companyReports": {
+    "message": "Company Word test reports"
+  },
+  "companyInstructions": {
+    "message": "Enter and review the test steps above. Running the test will interact with this page and capture screenshots. Use a test environment and account."
+  },
+  "companyTemplates": {
+    "message": "Select the three company .docx templates"
+  },
+  "companyForget": {
+    "message": "Clear saved templates"
+  },
+  "companySavePlan": {
+    "message": "Save test plan"
+  },
+  "companySavedPlans": {
+    "message": "Saved plans for this page"
+  },
+  "companyUnnamedPlan": {
+    "message": "Untitled test plan"
+  },
+  "companyPlanSaved": {
+    "message": "Test plan saved for this page."
+  },
+  "companyLoadPlan": {
+    "message": "Load saved plan"
+  },
+  "companyProject": {
+    "message": "Project or requirement name"
+  },
+  "companyProjectId": {
+    "message": "Project or requirement ID"
+  },
+  "companyEnvironment": {
+    "message": "Test environment"
+  },
+  "companyRun": {
+    "message": "Run tests and generate Word reports"
+  },
+  "companyExport": {
+    "message": "Download report ZIP again"
+  },
+  "companyTemplatesReady": {
+    "message": "The three templates are saved locally."
+  },
+  "companyTemplatesInvalid": {
+    "message": "Select the performance, technical and user acceptance .docx templates from the skill folder."
+  },
+  "companyTemplatesStorage": {
+    "message": "Check Chrome local storage. Templates already loaded are available in this panel."
+  },
+  "companyPlanLoaded": {
+    "message": "Last plan restored. Review it before running."
+  },
+  "companyPlanMissing": {
+    "message": "There is no saved plan for this page."
+  },
+  "companyGenerating": {
+    "message": "Running tests and generating Word reports…"
+  },
+  "companyRunUnavailable": {
+    "message": "The test could not start. Check the status above."
+  },
+  "companyReportReady": {
+    "message": "The Word drafts, screenshots and measurements are ready. Review the screenshots before sharing."
+  },
+  "companyReportReadyWithoutPlan": {
+    "message": "Reports are ready. The plan was not saved. You can download the bundle again from this panel."
+  },
+  "companyReportFailed": {
+    "message": "Word generation failed. Download the completed test results as HTML above."
+  },
+  "replicaTitle": {
+    "message": "Replicate page as Vue 3"
+  },
+  "replicaInstructions": {
+    "message": "Export the current page and local mock endpoints. To capture API methods, start diagnosis first and exercise the page."
+  },
+  "replicaAuthorized": {
+    "message": "Keep original styles and available images. I own the design or have permission."
+  },
+  "replicaExport": {
+    "message": "Export Vue 3 project"
+  },
+  "replicaLimited": {
+    "message": "Project ready with $1 API routes. Page capture reached its size limit."
+  },
+  "replicaReady": {
+    "message": "Vue 3 project ready with $1 API routes."
+  },
+  "replicaFailed": {
+    "message": "Could not export the page. Open the extension on the target page and try again."
+  },
+  "nativeMissing": {
+    "message": "Chrome cannot find the connector. Choose Connect Chrome in Nous·Quest to register it for this account."
+  },
+  "nativeStartFailed": {
+    "message": "Chrome found the connector but could not launch it. Choose Connect Chrome again. If it still fails, ask your administrator whether the executable was blocked."
+  },
+  "nativeForbidden": {
+    "message": "Chrome blocked the connector. Reload the extension from the folder shown in Nous·Quest or ask your administrator to allow it."
+  },
+  "nativeDisconnected": {
+    "message": "The connector stopped responding. Reopen the side panel and use Check reply for a pending message."
+  },
+  "evidenceFull": {
+    "message": "The preview is full. Remove some evidence and attach this report again."
+  },
+  "evidencePreview": {
+    "message": "Evidence to send"
+  },
+  "h5Attach": {
+    "message": "Attach text results"
+  }
+}

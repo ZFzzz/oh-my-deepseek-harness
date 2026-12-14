@@ -1,0 +1,11 @@
+--- a/src/memo.mjs
++++ b/src/memo.mjs
+@@ -5,7 +5,7 @@
+     const at = now();
+     if (at >= expires) {
+       cached = read();
+-      expires = at + 30;
++      expires = at + 30_000;
+     }
+     return cached;
+   };

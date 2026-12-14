@@ -1,0 +1,10 @@
+{
+  "name": "dsh-purge-community",
+  "version": "1.6.97",
+  "source": "https://github.com/kingcharleslzy-ai/dsh-purge",
+  "license": "MIT",
+  "notes": [
+    "Runtime payload copied from the upstream repository at the pinned source.",
+    "Workspace manifest normalizes @deepseek-ai peer ranges to workspace protocol and drops upstream lifecycle scripts."
+  ]
+}

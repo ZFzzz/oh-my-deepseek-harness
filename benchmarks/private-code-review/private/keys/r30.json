@@ -1,0 +1,8 @@
+{
+  "id": "r30",
+  "host": "cross-host",
+  "split": "development",
+  "kind": "clean",
+  "rationale": "Paired producers and consumers move the field and unit together; for the specified range every integer millisecond round-trips exactly.",
+  "findings": []
+}

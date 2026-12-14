@@ -1,0 +1,3 @@
+- button "导入宠物 ZIP"
+- paragraph: 支持宠物素材 ZIP，最大 64 MiB。导入会新增宠物副本；重复导入同一文件不会增加副本。
+- status

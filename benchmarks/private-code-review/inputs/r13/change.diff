@@ -1,0 +1,10 @@
+--- a/src/Invoice.java
++++ b/src/Invoice.java
+@@ -1,6 +1,5 @@
+ final class Invoice {
+     static long cents(int units, int unitPrice) {
+-        long quantity = units;
+-        return quantity * unitPrice;
++        return units * unitPrice;
+     }
+ }

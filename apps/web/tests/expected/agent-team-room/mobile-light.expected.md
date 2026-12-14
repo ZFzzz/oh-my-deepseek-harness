@@ -1,0 +1,54 @@
+- region "Team room":
+  - heading "Team room" [level=2]
+  - paragraph: 2 members · 0 running
+  - text: Idle
+  - button "Edit teams"
+  - paragraph: No saved teams yet
+  - region "Team members":
+    - heading "Team members" [level=3]
+    - list:
+      - listitem:
+        - button "Lead Idle Coordinates assignments and combines results Awaiting first model call"
+      - listitem:
+        - button "reviewer Idle Reviewer · Verify concurrency, restore behavior, and the complete user-visible result. Reviewer · Verify concurrency, restore behavior, and the complete user-visible result. Reviewer · Verify concurrency, restore behavior, and the complete user-visible result. fixture-gemini / gemini-reviewer Review concurrency and replay"
+  - region "Shared tasks":
+    - heading "Shared tasks 1" [level=3]
+    - list:
+      - listitem:
+        - paragraph: Review concurrency and replay
+        - paragraph: In progress · reviewer
+        - paragraph: Check durable messages, tool outcomes, and checkpoint restoration.
+  - region "Exchanges and execution":
+    - heading "Exchanges and execution" [level=3]
+    - paragraph: Shows recorded messages, public replies, and tool execution. Open a member conversation for full details.
+    - list:
+      - listitem:
+        - paragraph:
+          - text: Lead · Update
+          - time: {{clock}}
+        - paragraph: Team ready.
+      - listitem:
+        - paragraph:
+          - text: Lead → reviewer
+          - time: {{clock}}
+        - paragraph: Please verify cancellation and recovery.
+      - listitem:
+        - paragraph:
+          - text: reviewer · Update
+          - time: {{clock}}
+        - paragraph: Checking the cancellation path now.
+      - listitem:
+        - paragraph:
+          - text: reviewer · Tool completed
+          - time: {{clock}}
+        - paragraph: bash
+      - listitem:
+        - paragraph:
+          - text: reviewer → Lead
+          - time: {{clock}}
+        - paragraph: Cancellation and recovery checks passed.
+      - listitem:
+        - paragraph:
+          - text: System notice · reviewer
+          - time: {{clock}}
+        - paragraph: Runtime reports that reviewer finished.

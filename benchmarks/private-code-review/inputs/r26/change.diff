@@ -1,0 +1,11 @@
+--- a/src/Attachment.java
++++ b/src/Attachment.java
+@@ -3,6 +3,7 @@
+ 
+ final class Attachment {
+     static byte[] receive(InputStream source) throws IOException {
+-        return source.readAllBytes();
++        int expected = source.available();
++        return source.readNBytes(expected);
+     }
+ }

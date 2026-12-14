@@ -1,0 +1,26 @@
+{
+  "id": "r13",
+  "host": "Java",
+  "split": "development",
+  "kind": "defect",
+  "rationale": "Multiplication now occurs as int before widening. 50000 times 50000 produces a negative invoice amount.",
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "P1",
+      "anchors": [
+        {
+          "path": "src/Invoice.java",
+          "line": 3,
+          "side": "new"
+        },
+        {
+          "path": "src/Invoice.java",
+          "line": 3,
+          "side": "old"
+        }
+      ],
+      "criterion": "Multiplication now occurs as int before widening. 50000 times 50000 produces a negative invoice amount."
+    }
+  ]
+}

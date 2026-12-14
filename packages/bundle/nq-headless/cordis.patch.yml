@@ -1,0 +1,97 @@
+# NQ headless profile with local project memory and prompt-cache diagnostics.
+- insert:
+    - id: storage-sqlite
+      name: '@deepseek-ai/dsh-storage-sqlite'
+      config:
+        path: !!js dshHomePath('storages', 'nq-memory.sqlite')
+        journalMode: wal
+    - id: nq-memory
+      name: '@deepseek-ai/dsh-nq-memory'
+      config:
+        defaultOwner: local
+        defaultChannel: agent
+        shortTermTtlDays: 14
+        maxRecords: 5000
+        contextRecords: 6
+        contextMaxChars: 3600
+        snapshotMode: project-hybrid
+        autoConsolidate: true
+    - id: nq-cache-guard
+      name: '@deepseek-ai/dsh-nq-cache-guard'
+    - id: nq-docs
+      name: '@deepseek-ai/dsh-nq-docs'
+    - id: nq-skill-store
+      name: '@deepseek-ai/dsh-nq-skill-store'
+    # B3 全局搜索（host 部分）：与 optional-session-search 可选 bundle 相同的
+    # 行 id，默认开启；隔离 sessionQuery 提供者持有惰性 :memory: 全文索引，
+    # 五个只读查询工具注册进全局工具层。UI 类挂载只进 nq-web。
+    - id: optional-session-search
+      name: cordis:group
+      group: true
+      isolate:
+        sessionQuery: true
+      config:
+        - id: optional-session-query-sqlite
+          name: '@deepseek-ai/dsh-session-query-sqlite'
+          config:
+            path: !!js dshHomePath('indexes', 'session-query.sqlite')
+            openAt: first-search
+        - id: optional-tool-session-query
+          name: '@deepseek-ai/dsh-tool-session-query'
+    # B3 自动标题（host 部分）：all-prompts 策略随每条新的人类消息刷新标题；
+    # 省略 provider/model，继承当前会话每次主请求的模型路由。
+    - id: optional-session-title-all-prompts
+      name: '@deepseek-ai/dsh-session-title-all-prompts-llm'
+      config:
+        targetWords: 5
+        targetCjkCharacters: 10
+        maxInputBytes: 4096
+        maxOutputTokens: 64
+        timeoutMs: 60000
+    # B5/D4 用量统计（host 部分）：sessionStats 投影键，供 API/SDK 读取整段
+    # 会话的轮次/步数与 token 计数；浏览器「统计」页只进 nq-web。
+    - id: session-stats
+      name: '@deepseek-ai/dsh-session-stats'
+    # REA 逆向工程集成（host 部分）：默认关闭；启用方式见 nq-rea README。
+    - id: nq-rea
+      name: '@deepseek-ai/dsh-nq-rea'
+      config:
+        enabled: false
+
+- id: storage-domain
+  config:
+    backend: json
+    routes:
+      nq_memory: sqlite
+      nq_memory_project_policy: sqlite
+      nq_memory_automation: sqlite
+
+- id: schedule
+  config:
+    userCreatedOnly: false
+
+# B3 自动标题：停用基座的首条消息标题提供者，由上方 all-prompts 提供者接管。
+- id: session-title-llm
+  disabled: true
+
+# NQ permission display text over the base knob bundles; the sandbox/approval
+# pairs stay identical to base so command-risk behavior is unchanged.
+- id: permission
+  config:
+    presets:
+      read-only:
+        sandbox: read-only
+        approval: ask
+        name: 只读
+        description: 只读检查；任何写入都需要批准。
+      workspace-write:
+        sandbox: workspace-write
+        approval: ask
+        name: 工作区写入
+        description: 可在工作区与允许的临时目录内写入；更大范围的操作需要批准。
+      danger-full-access:
+        sandbox: danger-full-access
+        approval: never
+        name: 完全访问
+        description: 完整文件访问，不再弹出批准提示；仅在可信环境使用。
+    defaultPreset: workspace-write

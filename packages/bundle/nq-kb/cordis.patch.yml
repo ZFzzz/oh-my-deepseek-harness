@@ -1,0 +1,3 @@
+- insert:
+    - id: nq-kb
+      name: '@deepseek-ai/dsh-nq-kb'

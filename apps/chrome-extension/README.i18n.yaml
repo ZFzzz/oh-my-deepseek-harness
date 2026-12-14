@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write apps/chrome-extension/README.md
+/nousquest-for-chrome:
+  en: 08fc63169f88a0dc
+  zh: 443fbc25296696e9
+/nousquest-for-chrome/connect-chrome:
+  en: 7abbc5843037da23
+  zh: cc55345cf2ca2565
+/nousquest-for-chrome/use-the-tools:
+  en: c553431104abdf63
+  zh: b7b5721d8b05a453
+/nousquest-for-chrome/review-a-pull-request-in-batches:
+  en: 30213c4d00815f46
+  zh: fa8f18ef2df324cf
+/nousquest-for-chrome/develop-and-test:
+  en: c0e5b8953a9e5f7f
+  zh: abd427b7f036acf7

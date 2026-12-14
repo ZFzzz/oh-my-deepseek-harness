@@ -1,0 +1,14 @@
+{
+  "name": "lanhu-context-mcp",
+  "version": "1.0.2",
+  "source": "https://github.com/refinist/lanhu-context-mcp",
+  "license": "MIT",
+  "packIntegrity": "sha512-DeLQNLm7LnbzHxGdpQvbhz9kv6V6Z+0mGtknPz9xAJQbBQnO4uhBPd+Zc5ADQzTjIhAi8DvuuGgFtmqOidU7tQ==",
+  "packFileCount": 6,
+  "notes": [
+    "Runtime files were imported from the npm pack output for 1.0.2 (dist/run.mjs, dist/run.d.mts, package.json, LICENSE, README.md, README.en.md).",
+    "The published manifest carries no install hooks; upstream runtime bytes are unchanged.",
+    "The NQ wrapper passes the token through the child environment and keeps the server inert until a token is configured.",
+    "The workspace manifest drops upstream devDependencies and hook configs; runtime dependency ranges and dist bytes are unchanged."
+  ]
+}

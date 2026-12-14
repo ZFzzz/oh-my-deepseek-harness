@@ -1,0 +1,26 @@
+{
+  "upstream": "dsh-notify-me@1.19.0",
+  "sourceRevision": "a5077206ef9559cc78cf025e23d10baed75f279b",
+  "algorithm": "sha256",
+  "manifestNormalization": {
+    "file": "package.json",
+    "upstreamSha256": "90af0f56ecd3a3231132b54ad52ed94483f7b55ee26678a8e7c9a20ce196d78f",
+    "reason": "Peer dependency ranges were mapped to this repository's workspace protocol."
+  },
+  "files": {
+    "LICENSE": "35f4ea2b74df34dbba605d7e45409a9793eb05faa852272f86e29101850f21d8",
+    "cordis.patch.yml": "b9353f861320ba681debccde313cd57546e91c8bc621a4d0f3de48dc6e9dd7e2",
+    "lib/client.js": "f680d20fb4c8c0a15dfe0d2bcfd752a312975071c04796dd35c5853f54d5bc87",
+    "lib/focus-window.ps1": "6e163f7f3b6cbecfcc5a76c2ad0744879525b03abbc0a025ebe691c82f754ac3",
+    "lib/host-fallback.js": "7a469b8a88247b565657619a7a870e33b0ab927dd8f10cb5cd89bec0bf6bab3d",
+    "lib/index.js": "a6b81ce6f0ac744d5192dd0d30a6752df348fe7948b3ce8c62ad3430eb656391",
+    "lib/mac-notify.js": "5476921582ef4d9dd5399d66b88909d9ee6dcd771836a19eb26f38eebcefa5b5",
+    "lib/page-bridge.js": "0e060395ff34bc6947625d2848e9d861008c0480c882b391b26445ef399ecacd",
+    "lib/relay.js": "0fcd4d50bca068c208fd703d82febec5d352c209b8988c38833205e56a599dad",
+    "lib/win-toast.js": "a1874064cb3808c7ec43b38fa3d489d0fa9518ef86b42e824eba1fe37423d5e8",
+    "lib/win-toast.ps1": "289b58c8dfba1ccd5b110f498025a84d8b7701b76004155ff6149ea0b5951eef",
+    "macos/DSHNotify.swift": "4f1de161c992efa43e8860f509e8481d02f853c581f4bb7de6a4458b9c0f5e19",
+    "macos/build.sh": "4c7a1c7de26361a0879b3767dc5d8edf21a2f31505efde3174cd28215bed7698",
+    "package.json": "bd8fb41c827fe3b0e7b7e40a403fd5d0f58869788bc56f4e53adcfe3dad807a3"
+  }
+}

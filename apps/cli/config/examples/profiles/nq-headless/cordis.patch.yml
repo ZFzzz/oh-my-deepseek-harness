@@ -1,0 +1,19 @@
+# Nous·Quest Headless profile 示例覆盖层（非敏感，可随仓库提交）。
+#
+# 用法：把整个 nq-headless/ 目录复制到 ~/.dsh/profiles/nq-headless/。
+# headless 权限也可在启动前 export DSH_PERMISSION_MODE 设置（引导期变量，
+# 不能写进 .env）。模型与 API Key 用 DEEPSEEK_API_KEY。
+#
+# 下面都是“按 id 覆盖已存在条目”的写法：只写需要改的字段，其余沿用默认值。
+
+# 三层记忆：headless 默认渠道为 agent；快照按会话冻结以保证缓存命中。
+- id: nq-memory
+  config:
+    defaultChannel: agent
+    shortTermTtlDays: 14
+    snapshotMode: session
+
+# 权限默认档位：read-only | workspace-write | danger-full-access
+- id: permission
+  config:
+    defaultPreset: workspace-write

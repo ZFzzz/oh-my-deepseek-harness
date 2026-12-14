@@ -1,0 +1,20 @@
+{
+  "name": "nq-web-example",
+  "private": true,
+  "dependencies": {},
+  "dsh": {
+    "profile": {
+      "bundles": [
+        "@deepseek-ai/dsh-base",
+        "@deepseek-ai/dsh-web-app",
+        "@deepseek-ai/dsh-nq-web",
+        "@deepseek-ai/dsh-nq-context",
+        "@deepseek-ai/dsh-nq-notify-me",
+        "@deepseek-ai/dsh-nq-rewind",
+        "@deepseek-ai/dsh-nq-plan-note",
+        "@deepseek-ai/dsh-nq-purge",
+        "@deepseek-ai/dsh-nq-lanhu"
+      ]
+    }
+  }
+}

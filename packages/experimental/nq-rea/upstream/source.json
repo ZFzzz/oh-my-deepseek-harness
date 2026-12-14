@@ -1,0 +1,14 @@
+{
+  "name": "rea-agents",
+  "version": "6.9.0",
+  "source": "https://github.com/morluto/rea",
+  "license": "MIT",
+  "skillVersion": "62",
+  "notes": [
+    "The reverse-engineer-anything skill (SKILL.md body plus references/) was imported from the upstream repository at release 6.9.0; the YAML frontmatter was removed because the NQ skill provider supplies name, description, and invocation metadata itself.",
+    "Six occurrences of the origin label banned by verify-concrete-terms were replaced with concrete terms (origin, origin metadata) in five reference documents; no identifiers, commands, or instructions changed. All other bytes are upstream copies.",
+    "Relative references resolve through the provider resourceBase directory.",
+    "The MCP server itself is not vendored: the wrapper registers npx -y rea-agents@<packageVersion> mcp, so the first enabled use downloads the pinned npm release.",
+    "Upstream LICENSE is retained under upstream/LICENSE; upstream/integrity.json records per-file sha256 digests of the shipped bytes."
+  ]
+}

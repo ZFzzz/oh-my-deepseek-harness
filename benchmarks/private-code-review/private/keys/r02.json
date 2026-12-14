@@ -1,0 +1,8 @@
+{
+  "id": "r02",
+  "host": "Flutter",
+  "split": "development",
+  "kind": "clean",
+  "rationale": "The right operand remains lazy. The dependency is registered only when injected is null, as before.",
+  "findings": []
+}

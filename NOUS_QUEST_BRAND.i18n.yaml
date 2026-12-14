@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for NOUS_QUEST_BRAND.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write NOUS_QUEST_BRAND.md
+/nous-quest-brand-specification:
+  en: 368d4999eda4e87f
+  zh: 448f7ccec97b02ef
+/nous-quest-brand-specification/wordmark:
+  en: 09f39e5ad734d3a2
+  zh: 10889a7874031d3f
+/nous-quest-brand-specification/logo-system:
+  en: cdd0a7655e1f93a5
+  zh: 918b094ade905c1d
+/nous-quest-brand-specification/startup-experience:
+  en: 4a40374939eefe25
+  zh: 83caa82e300fcfe2
+/nous-quest-brand-specification/copy-tone:
+  en: 12c43361d84dfaa3
+  zh: dd4791796cba5011
+/nous-quest-brand-specification/naming-boundaries:
+  en: ad91ee7ef15eb0f7
+  zh: 2efaadb2958a2736

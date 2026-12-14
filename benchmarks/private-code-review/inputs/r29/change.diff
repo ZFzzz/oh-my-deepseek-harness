@@ -1,0 +1,9 @@
+--- a/src/directory.mjs
++++ b/src/directory.mjs
+@@ -1,5 +1,5 @@
+ export function loadPage(service, cursor) {
+   const options = { limit: 40 };
+-  if (cursor !== undefined) options.after = cursor;
++  options.after = cursor ?? null;
+   return service.list(options);
+ }

@@ -1,0 +1,91 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/plan/spec-mode/README.md
+/:
+  en: 284c402079193d7c
+  zh: 0967423a75f09898
+/deepseek-ai-dsh-spec-mode:
+  en: d3ca56de39681714
+  zh: 29024f613de04e19
+/deepseek-ai-dsh-spec-mode/summary:
+  en: fd05de9d429b06e5
+  zh: 4c4172da828e0ecc
+/deepseek-ai-dsh-spec-mode/summary/grill-me-workflow:
+  en: 0d8a815c32a76964
+  zh: acc9622e67637ec1
+/deepseek-ai-dsh-spec-mode/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 725b47765ee8f30b
+/deepseek-ai-dsh-spec-mode/use-this-package:
+  en: 12376cd1102bd321
+  zh: 3273c03133741a3e
+/deepseek-ai-dsh-spec-mode/use-this-package/when-to-choose-it:
+  en: 023e25e7b70e2fec
+  zh: 18e9346bef4ae975
+/deepseek-ai-dsh-spec-mode/use-this-package/mount-and-configure:
+  en: 52f868a6e2a3e18f
+  zh: 81d22130f812a4dd
+/deepseek-ai-dsh-spec-mode/use-this-package/the-switch:
+  en: dd009b98f32f3914
+  zh: cc3f325fd1e7da19
+/deepseek-ai-dsh-spec-mode/use-this-package/an-uninitialized-project:
+  en: ccd7c9dcb9bed62e
+  zh: 2f9ee7daeafca1c2
+/deepseek-ai-dsh-spec-mode/use-this-package/what-is-blocked-while-the-switch-is-off:
+  en: b8ce830d054872c3
+  zh: dfa41ef081a1ef71
+/deepseek-ai-dsh-spec-mode/understand-the-implementation:
+  en: 16370ef642feec6a
+  zh: 8b69ec6d7553c934
+/deepseek-ai-dsh-spec-mode/understand-the-implementation/durable-state:
+  en: 8afa4715e703f31a
+  zh: ac2d78ff929050c0
+/deepseek-ai-dsh-spec-mode/understand-the-implementation/the-spec-command:
+  en: 0ae1e67f16a232f7
+  zh: 59e055c8c49c2f65
+/deepseek-ai-dsh-spec-mode/understand-the-implementation/the-admission-gate:
+  en: be48c05180f55c5c
+  zh: 4b8226e76c295e76
+/deepseek-ai-dsh-spec-mode/understand-the-implementation/session-projection-unit:
+  en: 6f64670a48e80ca0
+  zh: 2826103179305bc2
+/deepseek-ai-dsh-spec-mode/understand-the-implementation/source-map:
+  en: 38645de2ab770bf6
+  zh: 6181d25be6ef998c
+/deepseek-ai-dsh-spec-mode/further-exploration:
+  en: 573f030d59a2364a
+  zh: 026d82220eb3f9a7
+/deepseek-ai-dsh-spec-mode/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/deepseek-ai-dsh-spec-mode/model-experience/the-session-skill-catalog-while-the-switch-is-off:
+  en: 2e4d78608879c424
+  zh: 69c1a765cbd95442
+/deepseek-ai-dsh-spec-mode/model-experience/the-session-skill-catalog-while-the-switch-is-off/what-the-model-sees:
+  en: 296ab471c0577919
+  zh: e0b1551164bf61cf
+/deepseek-ai-dsh-spec-mode/model-experience/the-session-skill-catalog-while-the-switch-is-off/token-effect:
+  en: f415bcef8e862c99
+  zh: 57a84f4a1d2a1f75
+/deepseek-ai-dsh-spec-mode/model-experience/the-session-skill-catalog-while-the-switch-is-off/kv-cache-effect:
+  en: 8be1505c7a2e2976
+  zh: 01b1bdee485a5a4a
+/deepseek-ai-dsh-spec-mode/model-experience/the-session-skill-catalog-while-the-switch-is-on:
+  en: a10bddf8c26ddb70
+  zh: e7f7863379883a17
+/deepseek-ai-dsh-spec-mode/model-experience/the-session-skill-catalog-while-the-switch-is-on/what-the-model-sees:
+  en: baac700eb6e4d57d
+  zh: 5a9e7fde29156e58
+/deepseek-ai-dsh-spec-mode/model-experience/the-session-skill-catalog-while-the-switch-is-on/token-effect:
+  en: deb7cfb32bd53b5b
+  zh: 53e87b48a5a3ed36
+/deepseek-ai-dsh-spec-mode/model-experience/the-session-skill-catalog-while-the-switch-is-on/kv-cache-effect:
+  en: 14e7eb582319d411
+  zh: b6ba06eb3b86d7c5
+/deepseek-ai-dsh-spec-mode/known-limitations-and-deferred-work:
+  en: 32e7fc3f0802cb56
+  zh: d9e1b8227a05575f
+/deepseek-ai-dsh-spec-mode/known-limitations-and-deferred-work/dev-note:
+  en: dee1f95854237cee
+  zh: 7332d97f25c03c9a

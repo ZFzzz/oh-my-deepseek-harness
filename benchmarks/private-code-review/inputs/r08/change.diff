@@ -1,0 +1,17 @@
+--- a/android/Badge.java
++++ b/android/Badge.java
+@@ -1,6 +1,6 @@
+ import java.util.Map;
+ record Badge(String text) {
+     Map<String, String> encode() {
+-        return Map.of("badge", text);
++        return Map.of("label", text);
+     }
+ }
+--- a/web/badge.mjs
++++ b/web/badge.mjs
+@@ -1,3 +1,3 @@
+ export function applyBadge(element, message) {
+-  element.textContent = message.badge;
++  element.textContent = message.badge ?? '';
+ }

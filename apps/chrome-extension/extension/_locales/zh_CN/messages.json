@@ -1,0 +1,913 @@
+{
+  "prTitle": {
+    "message": "PR 分段评审"
+  },
+  "prInstructions": {
+    "message": "打开 PR 的变更页，展开需要评审的文件，再读取已加载的差异。要评审整份 PR，请导入完整的 .diff 或 .patch。不会自动发布评论。"
+  },
+  "prCapture": {
+    "message": "读取网页 diff"
+  },
+  "prImport": {
+    "message": "导入 diff"
+  },
+  "prPreview": {
+    "message": "差异快照预览"
+  },
+  "prConsent": {
+    "message": "允许将这份差异保存在本机，并分批发送给桌面端配置的模型。"
+  },
+  "prStart": {
+    "message": "开始评审"
+  },
+  "prResume": {
+    "message": "继续评审"
+  },
+  "prPause": {
+    "message": "暂停"
+  },
+  "prExport": {
+    "message": "下载报告"
+  },
+  "prProgress": {
+    "message": "已评审 $ARG1$ / $ARG2$ 行差异 · $ARG3$ 批 · 已采集 $ARG4$ 个文件，其中 $ARG5$ 个无文本变更块",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      },
+      "arg4": {
+        "content": "$4"
+      },
+      "arg5": {
+        "content": "$5"
+      }
+    }
+  },
+  "prWorking": {
+    "message": "正在打开评审…"
+  },
+  "prPreviewPage": {
+    "message": "已读取 $ARG1$ · $ARG2$ 个字符。仅包含已加载的差异。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "prPreviewPatch": {
+    "message": "已导入 $ARG1$ · $ARG2$ 个字符。请确认是要评审的补丁。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "prPage": {
+    "message": "请打开 Coding PR 的变更页，或导入补丁。"
+  },
+  "prNoDiff": {
+    "message": "没有找到可读取的差异。请展开文件变更、选中原始 unified diff 文本，或导入补丁。"
+  },
+  "prSize": {
+    "message": "差异超过 2 MiB 或含无效文本。请导出较小的补丁。"
+  },
+  "prInvalidDiff": {
+    "message": "差异格式不正确或变更块不完整，请导入完整的文本补丁。"
+  },
+  "prModel": {
+    "message": "评审模型不可用或未配置上下文大小，请检查桌面端的模型设置。"
+  },
+  "prRowTooLarge": {
+    "message": "单行差异超出模型可用窗口。请增大该模型的上下文，或手动评审该行。"
+  },
+  "prUploadIncomplete": {
+    "message": "快照尚未确认传完，请重新读取或导入同一份差异，继续上传。"
+  },
+  "prUploading": {
+    "message": "正在保存快照 · $ARG1$ / $ARG2$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "prSnapshotChanged": {
+    "message": "本次差异与已保存的快照不一致，请重新采集并开始新评审。"
+  },
+  "prOutcomeUnknown": {
+    "message": "上一批结果尚未确认。可到桌面端查看对应会话；继续时会先核对原请求。"
+  },
+  "prBatchFailed": {
+    "message": "有一批未完成，未计入覆盖范围。请查看对应的桌面会话，再继续评审。"
+  },
+  "prCheckAfterError": {
+    "message": "评审已暂停。重新连接后，可从保存的进度继续。"
+  },
+  "prWaiting": {
+    "message": "正在等待本批模型回复…"
+  },
+  "prReady": {
+    "message": "下一批已就绪。"
+  },
+  "prDone": {
+    "message": "已评审完本次采集的文本。"
+  },
+  "prPausing": {
+    "message": "正在暂停，不会启动下一批。当前模型请求仍可能完成。"
+  },
+  "prPaused": {
+    "message": "已暂停。继续时会检查当前批次，再开始下一批。"
+  },
+  "prFailed": {
+    "message": "PR 评审未能继续，请检查连接和桌面端轨迹。"
+  },
+  "prBatchLimit": {
+    "message": "本次评审已达到批次上限。请下载部分报告，并改用较小的补丁。"
+  },
+  "prOperationBusy": {
+    "message": "连接器正在处理其他操作，请稍后重试或暂停评审。"
+  },
+  "prPageCoverage": {
+    "message": "覆盖范围：仅限网页中已读取的文本。折叠、未加载、被省略或二进制的变更未验证。"
+  },
+  "prPatchCoverage": {
+    "message": "覆盖范围：仅限导入补丁中的文本变更，未与 PR 实际版本核对完整性。"
+  },
+  "prIncompleteReport": {
+    "message": "部分报告：剩余差异尚未评审。"
+  },
+  "dashboardMark": {
+    "message": "标记采集起点"
+  },
+  "dashboardMarked": {
+    "message": "已记录采集起点，请应用筛选后查看已捕获的响应"
+  },
+  "dashboardTitle": {
+    "message": "看板分析"
+  },
+  "dashboardInstructions": {
+    "message": "可以直接读取看板。需要接口正文时，请点击「开始诊断」，再切换或应用筛选条件。核对预览后，把数据随问题一起发送。"
+  },
+  "dashboardRead": {
+    "message": "读取看板"
+  },
+  "dashboardListResponses": {
+    "message": "列出已记录接口"
+  },
+  "dashboardLoadResponse": {
+    "message": "预览 JSON 响应"
+  },
+  "dashboardPageData": {
+    "message": "看板页面数据"
+  },
+  "dashboardResponseData": {
+    "message": "已记录的 JSON 响应"
+  },
+  "dashboardEmpty": {
+    "message": "当前页面没有可读取的看板数据。"
+  },
+  "dashboardPartial": {
+    "message": "预览只包含部分数据。分析前请核对采样范围。"
+  },
+  "dashboardStartDiagnosis": {
+    "message": "请点击「开始诊断」，再切换或重新应用看板筛选条件。"
+  },
+  "dashboardNoResponses": {
+    "message": "暂未记录到可读取的响应。请调整或重新应用筛选，再列出接口。"
+  },
+  "dashboardResponseUnavailable": {
+    "message": "这条响应已无法读取。请保持诊断开启，选择近期的同源 JSON 响应。"
+  },
+  "dashboardResponseLimit": {
+    "message": "这条响应超出预览大小上限。请缩小看板筛选范围后重试。"
+  },
+  "dashboardEvidenceFull": {
+    "message": "对话预览已满。请清除或删减已有内容后再附加。"
+  },
+  "dashboardAttached": {
+    "message": "已附加数据。输入你的分析问题后发送。"
+  },
+  "description": {
+    "message": "将当前网页的证据交给本机 Nous·Quest"
+  },
+  "selection": {
+    "message": "交给 Nous·Quest"
+  },
+  "selectionTitle": {
+    "message": "选中文字"
+  },
+  "newChat": {
+    "message": "新对话"
+  },
+  "currentPageTitle": {
+    "message": "当前页面"
+  },
+  "pageTools": {
+    "message": "网页工具"
+  },
+  "readPage": {
+    "message": "读取网页"
+  },
+  "pageStructure": {
+    "message": "页面结构"
+  },
+  "vueTree": {
+    "message": "Vue 组件树"
+  },
+  "structureAttach": {
+    "message": "附到对话"
+  },
+  "noPageStructure": {
+    "message": "当前主页面没有检测到可见的页面结构。"
+  },
+  "noVueTree": {
+    "message": "当前主页面没有检测到可读取的 Vue 组件。此构建可能省略了组件元数据。"
+  },
+  "vueAnonymous": {
+    "message": "（匿名组件）"
+  },
+  "structureTruncated": {
+    "message": "已达到采集上限，部分节点可能未显示。"
+  },
+  "performance": {
+    "message": "生成性能报告"
+  },
+  "storage": {
+    "message": "存储概况"
+  },
+  "diagnose": {
+    "message": "开始诊断"
+  },
+  "stopDiagnosis": {
+    "message": "停止诊断"
+  },
+  "capture": {
+    "message": "附带诊断记录"
+  },
+  "script": {
+    "message": "读取脚本"
+  },
+  "scriptLabel": {
+    "message": "已加载脚本"
+  },
+  "repository": {
+    "message": "关联本地代码库"
+  },
+  "localSource": {
+    "message": "读取本地代码"
+  },
+  "repositoryName": {
+    "message": "本对话已关联 $1"
+  },
+  "candidateCode": {
+    "message": "本地候选位置，请核对部署版本"
+  },
+  "fill": {
+    "message": "辅助填表"
+  },
+  "pickField": {
+    "message": "选择字段"
+  },
+  "applyField": {
+    "message": "填入字段"
+  },
+  "clickField": {
+    "message": "请在 30 秒内点击网页中的文本字段"
+  },
+  "reviewField": {
+    "message": "输入或粘贴要填入的值"
+  },
+  "fieldApplied": {
+    "message": "字段已填入，提交前请在网页上核对"
+  },
+  "preview": {
+    "message": "预览"
+  },
+  "clear": {
+    "message": "清空证据"
+  },
+  "question": {
+    "message": "问问当前网页"
+  },
+  "send": {
+    "message": "发送"
+  },
+  "connecting": {
+    "message": "正在连接 Nous·Quest…"
+  },
+  "connected": {
+    "message": "已连接本机 Nous·Quest"
+  },
+  "desktopStarting": {
+    "message": "请等 Nous·Quest 桌面端启动完成"
+  },
+  "desktopUnavailable": {
+    "message": "请打开或重启 Nous·Quest 桌面端后重试"
+  },
+  "nativeUnavailable": {
+    "message": "Chrome 无法连接桌面连接器。请在念启中选择「连接 Chrome」后重试。"
+  },
+  "hostTransportUnavailable": {
+    "message": "桌面端连接中断，未确认结果。点击「查看回复」恢复此请求，不要新发一条。"
+  },
+  "hostFailed": {
+    "message": "桌面请求失败，请在 Nous·Quest 查看对应对话"
+  },
+  "conversationExpired": {
+    "message": "当前连接已失效，历史对话可在 Nous·Quest 查看，请新建对话继续"
+  },
+  "turnOutcomeUnknown": {
+    "message": "连接中断，未能确认本轮结果。请先在桌面端查看轨迹，再决定是否重发。"
+  },
+  "connectorVersion": {
+    "message": "请安装此 Chrome 连接器随附的桌面端版本。"
+  },
+  "desktopSession": {
+    "message": "桌面对话：$1"
+  },
+  "nextSession": {
+    "message": "发送第一条消息后会建立桌面对话。"
+  },
+  "chooseGitRoot": {
+    "message": "请选择本地 Git 仓库的根目录"
+  },
+  "noRepository": {
+    "message": "请先重新关联本地仓库"
+  },
+  "pickerActive": {
+    "message": "请先关闭桌面端已打开的文件选择器"
+  },
+  "sourceOutside": {
+    "message": "请选择关联仓库内支持的源码文件"
+  },
+  "sourceUnavailable": {
+    "message": "所选源码不可读取或超过大小限制"
+  },
+  "pageChanged": {
+    "message": "网页已切换，请核对侧栏顶部显示的网页后重试。"
+  },
+  "operationFailed": {
+    "message": "操作失败，请重试"
+  },
+  "pageAccess": {
+    "message": "请在普通网页点击 Chrome 工具栏中的 Nous·Quest 图标授权后重试"
+  },
+  "diagnosisFailed": {
+    "message": "无法开始诊断，请关闭此标签页的 DevTools 后重试"
+  },
+  "reproduce": {
+    "message": "复现问题后点击「附带诊断记录」，录制两分钟后自动停止"
+  },
+  "nothingCaptured": {
+    "message": "暂未采集到相关记录"
+  },
+  "waiting": {
+    "message": "等待 Nous·Quest 回复…"
+  },
+  "turnPending": {
+    "message": "请等上一轮请求完成"
+  },
+  "emptyReply": {
+    "message": "本轮没有文本回复"
+  },
+  "turnFailed": {
+    "message": "本轮结束状态为 $1，详情见桌面端轨迹"
+  },
+  "pollTimeout": {
+    "message": "正在处理，可重新打开侧栏或查看桌面端对话"
+  },
+  "unavailablePage": {
+    "message": "当前页面无法授权读取"
+  },
+  "sourceMapMatch": {
+    "message": "Source map 位置"
+  },
+  "checkReply": {
+    "message": "查看回复"
+  },
+  "reportNavigation": {
+    "message": "页面加载"
+  },
+  "reportTTFB": {
+    "message": "首字节时间"
+  },
+  "reportFCP": {
+    "message": "首次内容绘制"
+  },
+  "reportDOM": {
+    "message": "DOM 内容加载完成"
+  },
+  "reportLoad": {
+    "message": "页面加载完成"
+  },
+  "reportUnavailable": {
+    "message": "暂无数据"
+  },
+  "reportMilliseconds": {
+    "message": "$1 毫秒"
+  },
+  "reportBytes": {
+    "message": "传输 $1 字节"
+  },
+  "reportResources": {
+    "message": "最慢资源（已记录 $1 条，最多展示 15 条）"
+  },
+  "reportNonHttp": {
+    "message": "非 HTTP 资源"
+  },
+  "reportCached": {
+    "message": "Chrome 报告为缓存"
+  },
+  "reportLimit": {
+    "message": "报告使用当前页面已记录的数据。传输大小为零可能源于缓存或浏览器限制。本报告未采集 LCP、CLS 和 INP。"
+  },
+  "reportCopy": {
+    "message": "复制报告"
+  },
+  "reportSave": {
+    "message": "下载报告"
+  },
+  "reportAttach": {
+    "message": "附到对话"
+  },
+  "reportCopied": {
+    "message": "报告已复制。"
+  },
+  "connectionHelp": {
+    "message": "如何连接"
+  },
+  "connectionInstructions": {
+    "message": "在 Nous·Quest 桌面端的应用菜单中选择「连接 Chrome」，然后重新打开此侧栏。"
+  },
+  "planRequest": {
+    "message": "生成填表方案"
+  },
+  "planReview": {
+    "message": "请先核对字段和值。有些网页在字段更改时会自动保存。"
+  },
+  "planApply": {
+    "message": "确认填写"
+  },
+  "planDiscard": {
+    "message": "放弃"
+  },
+  "planNoFields": {
+    "message": "当前页没有可填写的文本字段。"
+  },
+  "planNoActions": {
+    "message": "Agent 未找到可以填写的字段。"
+  },
+  "planReady": {
+    "message": "填表方案已生成，请核对。"
+  },
+  "planInvalid": {
+    "message": "Agent 返回的填表方案无法用于当前网页，请试着明确字段名称和值。"
+  },
+  "planEmptyValue": {
+    "message": "（清空字段）"
+  },
+  "planApplied": {
+    "message": "已填写 $1 个字段，请在网页上核对后提交。"
+  },
+  "planPartial": {
+    "message": "修改 $1 个字段后已停止，请核对网页再重试。"
+  },
+  "planTaskTooLong": {
+    "message": "请缩短填表要求后重试。"
+  },
+  "h5Test": {
+    "message": "H5 测试报告"
+  },
+  "h5Steps": {
+    "message": "测试步骤"
+  },
+  "h5Example": {
+    "message": "查询 | 查询结果\n查看详情"
+  },
+  "h5Instructions": {
+    "message": "自动设计会替换当前步骤草稿，生成后可编辑。手动编辑时每行填一个控件名，最多 8 步。可用 | 添加预期出现的文字。请核对步骤并在测试环境中运行。"
+  },
+  "h5Suggest": {
+    "message": "自动设计步骤"
+  },
+  "h5Suggesting": {
+    "message": "正在读取当前页面的控件…"
+  },
+  "h5SuggestionsReady": {
+    "message": "已生成测试草稿。可以补充预期结果，核对后再运行"
+  },
+  "h5NoSuggestions": {
+    "message": "未找到可推荐的控件，请手动填写步骤"
+  },
+  "h5SuggestFailed": {
+    "message": "读取控件失败，请在当前网页重新打开侧栏后重试"
+  },
+  "h5Run": {
+    "message": "运行测试"
+  },
+  "h5Abort": {
+    "message": "停止测试"
+  },
+  "h5Export": {
+    "message": "下载 HTML 报告"
+  },
+  "h5Starting": {
+    "message": "正在准备测试…"
+  },
+  "h5Busy": {
+    "message": "请等待当前对话操作完成，或先停止网页诊断。"
+  },
+  "h5InvalidSteps": {
+    "message": "请输入 1 至 8 步，每步包含按钮名和可选的预期文字，每项最多 120 字。"
+  },
+  "h5Progress": {
+    "message": "正在运行第 $1 步，共 $2 步…"
+  },
+  "h5StepCount": {
+    "message": "已运行到第 $1 步，共 $2 步"
+  },
+  "h5RequestCount": {
+    "message": "观测到 $1 条 Fetch/XHR，其中 $2 条异常"
+  },
+  "h5TestReport": {
+    "message": "H5 测试报告"
+  },
+  "h5Done": {
+    "message": "测试步骤已执行完毕。"
+  },
+  "h5Failed": {
+    "message": "测试在失败步骤停止。"
+  },
+  "h5Stopped": {
+    "message": "已手动停止。"
+  },
+  "h5PageChanged": {
+    "message": "标签页切换或页面重新加载，测试已停止。"
+  },
+  "h5Detached": {
+    "message": "Chrome 调试连接已断开，测试已停止。"
+  },
+  "h5Debugger": {
+    "message": "无法启动 Chrome 调试。请关闭此标签页的开发者工具或停止其他诊断后重试。"
+  },
+  "h5Error": {
+    "message": "测试已中断。请检查页面和已记录的步骤。"
+  },
+  "h5Clicked": {
+    "message": "已点击"
+  },
+  "h5Passed": {
+    "message": "已出现预期文字"
+  },
+  "h5ExpectationMissing": {
+    "message": "未出现预期文字"
+  },
+  "h5ButtonMissing": {
+    "message": "未找到按钮"
+  },
+  "h5ButtonAmbiguous": {
+    "message": "存在多个同名按钮"
+  },
+  "h5ButtonBlocked": {
+    "message": "按钮不可用或被遮挡"
+  },
+  "h5TooManyButtons": {
+    "message": "按钮数量超出检查上限"
+  },
+  "h5Interrupted": {
+    "message": "已中断"
+  },
+  "h5ClickUnknown": {
+    "message": "点击结果未知，重试前请先检查页面。"
+  },
+  "h5NotAttempted": {
+    "message": "尚未尝试点击。"
+  },
+  "h5Expected": {
+    "message": "预期文字 $1"
+  },
+  "h5NoRequests": {
+    "message": "这一步未观测到 Fetch/XHR。"
+  },
+  "h5Unfinished": {
+    "message": "采集结束时仍未完成"
+  },
+  "h5RequestLimit": {
+    "message": "已达到单步请求采集上限。"
+  },
+  "h5Screenshot": {
+    "message": "步骤截图"
+  },
+  "h5ImageLimit": {
+    "message": "截图超出大小上限。"
+  },
+  "h5ImageUnavailable": {
+    "message": "这一步没有截图。"
+  },
+  "design": {
+    "message": "设计稿"
+  },
+  "designAttributes": {
+    "message": "设计标注"
+  },
+  "designPaste": {
+    "message": "粘贴从设计工具复制的参数或 CSS"
+  },
+  "designRead": {
+    "message": "读取选中文字"
+  },
+  "designTextAttach": {
+    "message": "附加标注"
+  },
+  "designCapture": {
+    "message": "截取可见区域"
+  },
+  "designCropNote": {
+    "message": "在预览图中拖动框选画板。"
+  },
+  "designViewport": {
+    "message": "当前网页截图"
+  },
+  "designReference": {
+    "message": "裁剪后的设计稿参考图"
+  },
+  "designImageAttach": {
+    "message": "附加裁剪图"
+  },
+  "designUnsupported": {
+    "message": "请先在 Chrome 打开蓝湖或 Figma 设计稿。"
+  },
+  "designUnannotated": {
+    "message": "蓝湖显示该设计图无标注，可截取画板作为视觉参考。"
+  },
+  "designNoSelection": {
+    "message": "请在设计页面选中标注文字，或粘贴复制的设计参数。"
+  },
+  "designTextReady": {
+    "message": "已读取选中的文字，请核对后附加。"
+  },
+  "designTextLimit": {
+    "message": "标注文字过多，请减少本次附加的参数或清除其他证据。"
+  },
+  "designCaptureFailed": {
+    "message": "未能截图。请打开设计稿，再点击 Chrome 工具栏里的扩展图标。"
+  },
+  "designCropSmall": {
+    "message": "请框选更大的截图区域。"
+  },
+  "designImageLimit": {
+    "message": "裁剪图超过大小限制，请缩小选区。"
+  },
+  "designImageReady": {
+    "message": "已裁剪：$1 × $2 像素（$3）。"
+  },
+  "designImageInvalid": {
+    "message": "桌面端拒绝了这张设计图。请重新截图、裁剪后发送。"
+  },
+  "designImageModel": {
+    "message": "当前模型不支持图片。请切换到视觉模型，或在预览中清除图片。"
+  },
+  "designEvidence": {
+    "message": "$1 设计标注（来源文字，非推断）"
+  },
+  "designCompare": {
+    "message": "选择实现截图（PNG）对比"
+  },
+  "designReferenceSize": {
+    "message": "参考图：$1 × $2 像素。"
+  },
+  "designCompareInvalid": {
+    "message": "请选择 32 MB 以内的有效 PNG，并将参考图裁至 800 万像素以内。"
+  },
+  "designCompareSize": {
+    "message": "参考图：$1 × $2；实现图：$3 × $4。请使用相同的像素尺寸。"
+  },
+  "designCompareResult": {
+    "message": "差异像素：$1 / $2。"
+  },
+  "designFrameRead": {
+    "message": "自动读取设计稿"
+  },
+  "designFrameJSON": {
+    "message": "Figma 画板原始 JSON"
+  },
+  "designFrameAttach": {
+    "message": "附加画板数据"
+  },
+  "designFrameAttached": {
+    "message": "已附加 Figma 画板数据"
+  },
+  "figmaSelectFrame": {
+    "message": "请在 Figma 选中要读取的画板，使链接包含图层 ID。"
+  },
+  "figmaLoading": {
+    "message": "正在读取 Figma 画板数据…"
+  },
+  "figmaNotConfigured": {
+    "message": "请在桌面端启动环境配置 FIGMA_TOKEN，再重启桌面端。"
+  },
+  "figmaDenied": {
+    "message": "Figma 拒绝访问，请核对只读令牌和文件权限。"
+  },
+  "figmaNodeMissing": {
+    "message": "Figma 未找到文件或选中的画板。"
+  },
+  "figmaRateLimit": {
+    "message": "Figma 请求达到限额，请在限额恢复后重试。"
+  },
+  "figmaTooLarge": {
+    "message": "画板超过连接器大小限制，请选择较小的画板。"
+  },
+  "figmaUnavailable": {
+    "message": "未能从 Figma 读取设计数据，请检查连接后重试。"
+  },
+  "lanhuLoading": {
+    "message": "正在读取蓝湖整稿并在本机渲染…"
+  },
+  "lanhuOpenCode": {
+    "message": "请在蓝湖打开「代码」，等待预览加载后重试"
+  },
+  "lanhuDebuggerBusy": {
+    "message": "未能访问 Chrome 标签页。请关闭开发者工具或停止诊断后重试"
+  },
+  "lanhuPreviewUnavailable": {
+    "message": "蓝湖还没有可读的画板预览，请等预览加载后重试"
+  },
+  "lanhuAssetUnavailable": {
+    "message": "有设计素材无法读取，请重新加载蓝湖代码预览后重试"
+  },
+  "lanhuDesignLimit": {
+    "message": "画板数据超出本地导出大小上限"
+  },
+  "lanhuReferenceSize": {
+    "message": "原稿图片尺寸与画板比例不匹配"
+  },
+  "lanhuLayoutUnsupported": {
+    "message": "预览包含当前无法保留的图层格式"
+  },
+  "lanhuReadFailed": {
+    "message": "未能读取蓝湖代码预览，请重新加载后重试"
+  },
+  "lanhuRenderFailed": {
+    "message": "未能在本机渲染画板"
+  },
+  "lanhuSummary": {
+    "message": "画板 $1 × $2 CSS 像素，素材 $3 项。以原稿 $7 × $8 分辨率对比，$4 / $5 像素有差异（$6%）。"
+  },
+  "lanhuSaveHTML": {
+    "message": "保存 HTML 和素材"
+  },
+  "lanhuSaveDiff": {
+    "message": "保存像素差异图"
+  },
+  "lanhuSaveRender": {
+    "message": "保存本地渲染图"
+  },
+  "designReadFailed": {
+    "message": "读取设计稿失败，请确认画板已选中后重试。"
+  },
+  "lanhuAssetOrigin": {
+    "message": "部分素材来自不支持的地址。"
+  },
+  "lanhuAssetCache": {
+    "message": "部分素材不在预览缓存中。请重新打开蓝湖代码预览。"
+  },
+  "lanhuAssetContent": {
+    "message": "Chrome 未返回素材原始数据。请重新打开蓝湖代码预览。"
+  },
+  "lanhuAssetDecode": {
+    "message": "部分预览图片尚未成功加载。请重新打开蓝湖代码预览。"
+  },
+  "lanhuSaveReference": {
+    "message": "保存蓝湖原图"
+  },
+  "companyReports": {
+    "message": "公司 Word 测试报告"
+  },
+  "companyInstructions": {
+    "message": "先在上方填写并核对测试步骤。点击运行后将操作当前网页并按步骤截图。请使用测试环境和测试账号。"
+  },
+  "companyTemplates": {
+    "message": "选择三份公司 .docx 模板"
+  },
+  "companyForget": {
+    "message": "清除已保存模板"
+  },
+  "companySavePlan": {
+    "message": "保存测试方案"
+  },
+  "companySavedPlans": {
+    "message": "当前页面的测试方案"
+  },
+  "companyUnnamedPlan": {
+    "message": "未命名测试方案"
+  },
+  "companyPlanSaved": {
+    "message": "已保存当前页面的测试方案"
+  },
+  "companyLoadPlan": {
+    "message": "加载已保存方案"
+  },
+  "companyProject": {
+    "message": "项目或需求名称"
+  },
+  "companyProjectId": {
+    "message": "项目或需求编号"
+  },
+  "companyEnvironment": {
+    "message": "测试环境"
+  },
+  "companyRun": {
+    "message": "运行并生成三份 Word"
+  },
+  "companyExport": {
+    "message": "重新下载报告 ZIP"
+  },
+  "companyTemplatesReady": {
+    "message": "三份公司模板已保存在本机。"
+  },
+  "companyTemplatesInvalid": {
+    "message": "请选择技能目录中的性能、技术和用户验收报告三份 .docx 模板。"
+  },
+  "companyTemplatesStorage": {
+    "message": "模板仍可用于本次侧栏，请检查 Chrome 本地存储。"
+  },
+  "companyPlanLoaded": {
+    "message": "已加载已保存方案。核对后再运行。"
+  },
+  "companyPlanMissing": {
+    "message": "当前网页没有可恢复的上次方案。"
+  },
+  "companyGenerating": {
+    "message": "正在测试并生成 Word 报告…"
+  },
+  "companyRunUnavailable": {
+    "message": "测试无法开始。请查看上方的测试状态。"
+  },
+  "companyReportReady": {
+    "message": "三份 Word 初稿、截图和原始记录已打包。核对截图中的业务信息后再分享。"
+  },
+  "companyReportReadyWithoutPlan": {
+    "message": "报告已打包。方案未保存，可在本次侧栏重新下载。"
+  },
+  "companyReportFailed": {
+    "message": "Word 报告生成失败。已完成的测试记录可在上方下载为 HTML。"
+  },
+  "replicaTitle": {
+    "message": "复刻网页为 Vue 3"
+  },
+  "replicaInstructions": {
+    "message": "导出当前页面和本地模拟接口。要记录请求方法，可先开始诊断，再操作网页。"
+  },
+  "replicaAuthorized": {
+    "message": "保留原样式和可用图片。我拥有设计或已获授权。"
+  },
+  "replicaExport": {
+    "message": "导出 Vue 3 工程"
+  },
+  "replicaLimited": {
+    "message": "已导出工程和 $1 个接口。页面采集达到大小上限。"
+  },
+  "replicaReady": {
+    "message": "已导出 Vue 3 工程和 $1 个接口。"
+  },
+  "replicaFailed": {
+    "message": "网页导出失败。请在目标网页点击扩展图标后重试。"
+  },
+  "nativeMissing": {
+    "message": "Chrome 找不到连接器。请在念启中选择「连接 Chrome」，为当前用户重新注册。"
+  },
+  "nativeStartFailed": {
+    "message": "Chrome 找到了连接器，但无法启动。请重新选择「连接 Chrome」；如果仍失败，请让管理员检查是否拦截了连接器。"
+  },
+  "nativeForbidden": {
+    "message": "Chrome 拒绝了连接器访问。请从念启显示的目录重新加载扩展，或请管理员检查放行策略。"
+  },
+  "nativeDisconnected": {
+    "message": "桌面连接器已中断。请重新打开侧栏；如果有待确认的消息，点击「查看回复」。"
+  },
+  "evidenceFull": {
+    "message": "待发送预览已满，未加入本次报告。请删减预览内容后重新附加。"
+  },
+  "evidencePreview": {
+    "message": "待发送的网页证据"
+  },
+  "h5Attach": {
+    "message": "附加文本结果"
+  }
+}

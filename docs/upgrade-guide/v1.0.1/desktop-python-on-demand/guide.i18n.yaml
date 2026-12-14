@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v1.0.1/desktop-python-on-demand/guide.md
+/:
+  en: a4a9ec024dd0a674
+  zh: 183ce15956fcf3f8
+/desktop-python-on-demand:
+  en: 6b878350ec5afda9
+  zh: a6e0aacd5aa3bce5
+/desktop-python-on-demand/change:
+  en: 6fb12175b44cc812
+  zh: e43e933977f649cd
+/desktop-python-on-demand/migration:
+  en: c51f3c1c3533a275
+  zh: f65b5d7ecca7d2e9

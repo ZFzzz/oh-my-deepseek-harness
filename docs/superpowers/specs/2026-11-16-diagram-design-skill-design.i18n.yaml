@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for 2026-11-16-diagram-design-skill-design.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/superpowers/specs/2026-11-16-diagram-design-skill-design.md
+/diagram-design-skill-integration:
+  en: 8e339eda8b4c1556
+  zh: d80d4224f25c4596
+/diagram-design-skill-integration/goal:
+  en: f8363002e00e6711
+  zh: 5d7a376ebe4a3597
+/diagram-design-skill-integration/design:
+  en: 2ba281ede5c5ea74
+  zh: f5296ec90d59efd1
+/diagram-design-skill-integration/verification:
+  en: 2bf8ae255a6b58b7
+  zh: daefdb0f6d87593c

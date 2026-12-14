@@ -1,0 +1,11 @@
+- banner:
+  - navigation "Session hierarchy": Delegate a background job.
+  - button "Request log"
+  - 'button "Subagents: 1 total, 1 running, limit 8"'
+  - button "1 background job"
+  - button "More actions"
+  - button "Open right sidebar"
+  - tablist:
+    - tab "Chat" [selected]
+    - tab "Trajectory"
+  - button "More conversation views"

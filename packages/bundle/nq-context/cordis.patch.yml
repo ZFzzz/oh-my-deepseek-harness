@@ -1,0 +1,5 @@
+# Mount the vendored dsh-context plugin as a managed NQ bundle. The row id matches
+# the upstream bundle patch so a later profile patch can override it by id.
+- insert:
+    - id: 'dsh-context'
+      name: 'dsh-context'
