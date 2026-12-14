@@ -1,0 +1,61 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-sidebar/README.md
+/:
+  en: 8409fc3978baee82
+  zh: e6d7199a9bb2f0f8
+/deepseek-ai-dsh-client-ui-sidebar:
+  en: e357f49fb1d1710e
+  zh: 2e61922b104f77eb
+/deepseek-ai-dsh-client-ui-sidebar/summary:
+  en: 9ab194854ca0c024
+  zh: 6f7730dd5f9b4fed
+/deepseek-ai-dsh-client-ui-sidebar/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/deepseek-ai-dsh-client-ui-sidebar/use-this-package:
+  en: 428a3c5d03daab78
+  zh: 30770101a320b4cd
+/deepseek-ai-dsh-client-ui-sidebar/use-this-package/brand-and-new-session:
+  en: e52135c1d3bf8959
+  zh: 2cafe25a6af34bf3
+/deepseek-ai-dsh-client-ui-sidebar/use-this-package/brand-and-new-session~2:
+  en: 4e84a4ddbb7b34aa
+  zh: f542d3937b0b0224
+/deepseek-ai-dsh-client-ui-sidebar/use-this-package/global-panel-entries:
+  en: 8a23eab217042cc6
+  zh: 2d760de4c83f996c
+/deepseek-ai-dsh-client-ui-sidebar/use-this-package/collapse-behavior:
+  en: 10381cbac96069a3
+  zh: c5849741a0be2f00
+/deepseek-ai-dsh-client-ui-sidebar/use-this-package/macos-desktop:
+  en: 08247315cbb0fc65
+  zh: fb9a4692d4d28a7d
+/deepseek-ai-dsh-client-ui-sidebar/use-this-package/scrollbars:
+  en: 9e7b31acee759f2b
+  zh: 3a6beb63b23d26ae
+/deepseek-ai-dsh-client-ui-sidebar/use-this-package/click-analytics:
+  en: 2bb7c82bdfa3907f
+  zh: 8d6e1ba20c00a4af
+/deepseek-ai-dsh-client-ui-sidebar/understand-the-implementation:
+  en: 1b4500a3f1dc5fb0
+  zh: 936c560439375be1
+/deepseek-ai-dsh-client-ui-sidebar/understand-the-implementation/slot-discipline:
+  en: 6eefc5c45abe8a8f
+  zh: 20b651e48a0ea903
+/deepseek-ai-dsh-client-ui-sidebar/further-exploration:
+  en: 5083bbf74e47bb67
+  zh: 0236e569178756a2
+/deepseek-ai-dsh-client-ui-sidebar/model-experience:
+  en: 3120df665299c634
+  zh: 1d9f365d091d0d2a
+/deepseek-ai-dsh-client-ui-sidebar/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: de54f3467ef3b9be
+/deepseek-ai-dsh-client-ui-sidebar/known-limitations-and-deferred-work:
+  en: 9738f4cd887876d0
+  zh: 95a646deba4a6489
+/deepseek-ai-dsh-client-ui-sidebar/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

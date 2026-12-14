@@ -1,0 +1,138 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`NQ project column snapshots > renders the project list shell > nq project column 1`] = `
+<div
+  class="_root_318e93 _quietBars_318e93"
+  style="width: 344px;"
+>
+  <div
+    class="_brandHeader_318e93"
+    data-window-drag="true"
+  >
+    <span
+      class="_brandLogo_318e93"
+    >
+      <svg
+        aria-hidden="true"
+        focusable="false"
+        height="20"
+        viewBox="0 0 512 512"
+        width="20"
+      >
+        <defs>
+          <lineargradient
+            id="nq-dawn-r0"
+            x1="0%"
+            x2="100%"
+            y1="100%"
+            y2="0%"
+          >
+            <stop
+              offset="0%"
+              stop-color="#E8993F"
+            />
+            <stop
+              offset="100%"
+              stop-color="#F6CB5C"
+            />
+          </lineargradient>
+        </defs>
+        <rect
+          fill="#0D1526"
+          height="512"
+          rx="104"
+          width="512"
+        />
+        <g
+          transform="translate(252,262) scale(1.45) translate(-120,-124)"
+        >
+          <path
+            d="M 186.8 97 A 72 72 0 1 1 147 57.2"
+            fill="none"
+            stroke="#EAE3D2"
+            stroke-linecap="round"
+            stroke-width="21"
+          />
+          <circle
+            cx="120"
+            cy="124"
+            fill="url(#nq-dawn-r0)"
+            r="12.5"
+          />
+          <line
+            stroke="url(#nq-dawn-r0)"
+            stroke-linecap="round"
+            stroke-width="21"
+            x1="176.6"
+            x2="214.8"
+            y1="67.4"
+            y2="29.2"
+          />
+          <polyline
+            fill="none"
+            points="191.6,35.5 214.8,29.2 208.6,52.4"
+            stroke="url(#nq-dawn-r0)"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="21"
+          />
+        </g>
+      </svg>
+    </span>
+    <span
+      class="_brandName_318e93"
+    >
+      Nous·Quest
+    </span>
+  </div>
+  <button
+    aria-label="New session"
+    class="_newSession_318e93"
+    type="button"
+  >
+    <span
+      class="_newSessionLabelMask_318e93"
+    >
+      <span
+        class="_newSessionContent_318e93"
+      >
+        <svg
+          aria-hidden="true"
+          data-icon="dsw-icon-new-chat-outline-medium"
+          height="14"
+          width="14"
+        >
+          <use
+            href="#dsw-icon-new-chat-outline-medium"
+          />
+        </svg>
+        <span
+          class="_newSessionLabel_318e93"
+        >
+          New Session
+        </span>
+      </span>
+    </span>
+  </button>
+  <div
+    class="_scrollRegion_318e93"
+  >
+    <div
+      class="_scrollArea_318e93"
+      data-sidebar-scrollport=""
+    >
+      <div
+        class="_regionArea_318e93"
+      >
+        <div
+          data-testid="workspace-region"
+        />
+      </div>
+    </div>
+    <span
+      aria-hidden="true"
+      class="_scrollFade_318e93"
+    />
+  </div>
+</div>
+`;

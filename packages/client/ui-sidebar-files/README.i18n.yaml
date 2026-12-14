@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-sidebar-files/README.md
+/:
+  en: d7dbdeee1744fac0
+  zh: 35dc07a9e797f855
+/deepseek-ai-dsh-client-ui-sidebar-files:
+  en: ae5625c23b3a864f
+  zh: 20cf48a229e806bf
+/deepseek-ai-dsh-client-ui-sidebar-files/summary:
+  en: 48cffe379bb28993
+  zh: e4155a65fbcaac96
+/deepseek-ai-dsh-client-ui-sidebar-files/table-of-contents:
+  en: 94e520881bd8666e
+  zh: 869ed79bd370c8b3
+/deepseek-ai-dsh-client-ui-sidebar-files/what-it-registers:
+  en: 2143547bc8b653ac
+  zh: 4d09736544a8d1de
+/deepseek-ai-dsh-client-ui-sidebar-files/the-navigator:
+  en: 803d10142360264b
+  zh: 042568a8ba293037
+/deepseek-ai-dsh-client-ui-sidebar-files/the-tree:
+  en: 72d1bec4cac695d8
+  zh: d0533b5a8fee0121
+/deepseek-ai-dsh-client-ui-sidebar-files/reusable-tree-factory:
+  en: 0a3e9645426b4203
+  zh: 0478669e4157f15c
+/deepseek-ai-dsh-client-ui-sidebar-files/model-experience:
+  en: a18a43f6842f1371
+  zh: 69f2a2b35f06dfc7
+/deepseek-ai-dsh-client-ui-sidebar-files/model-experience/kv-cache-effect:
+  en: 5a6febb45089991a
+  zh: b17ed755fd098b83
+/deepseek-ai-dsh-client-ui-sidebar-files/known-limitations-and-deferred-work:
+  en: 1e2c13e5e80ce3c6
+  zh: 140262239d8afe71
+/deepseek-ai-dsh-client-ui-sidebar-files/known-limitations-and-deferred-work/dev-note:
+  en: 1ec99e9fb6b4c948
+  zh: c4f7883934307c3c

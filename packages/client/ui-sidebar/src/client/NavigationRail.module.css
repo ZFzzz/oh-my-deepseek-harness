@@ -1,0 +1,88 @@
+/* macOS: the hiddenInset traffic lights own the window's top-left corner.
+   Start the rail below them instead of painting controls underneath; the
+   lights disappear in fullscreen, so the extra gap is dropped there. */
+:global(html[data-platform='darwin']:not([data-fullscreen])) .rail {
+  padding-top: 34px;
+}
+
+.rail {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 56px;
+  height: 100%;
+  box-sizing: border-box;
+  padding: 12px 0 14px;
+  gap: 10px;
+  background: var(--dsw-specific-sidebar-fill);
+  border-right: 0.5px solid var(--dsw-alias-border-l3);
+}
+
+.railButton {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: var(--dsw-radius-md);
+  background: transparent;
+  box-shadow: none;
+  color: var(--dsw-alias-label-secondary);
+  cursor: pointer;
+}
+
+.railButton:focus-visible,
+.railButton[aria-expanded='true'] {
+  background: var(--dsw-alias-fill-hover);
+  box-shadow: none;
+  color: var(--dsw-alias-label-primary);
+}
+
+@media (hover: hover) {
+  .railButton:hover {
+    background: var(--dsw-alias-fill-hover);
+    box-shadow: none;
+    color: var(--dsw-alias-label-primary);
+  }
+}
+
+.railButton.active {
+  background: var(--dsw-alias-fill-selected);
+  color: var(--dsw-alias-label-primary);
+}
+
+.railPanels {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding-top: 8px;
+  gap: 10px;
+  overflow: hidden auto;
+  scrollbar-width: none;
+}
+
+.railPanels::-webkit-scrollbar {
+  display: none;
+}
+
+.railPanels > nav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.railFoot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  gap: 10px;
+}
+
+.moreAnchor {
+  position: relative;
+}
